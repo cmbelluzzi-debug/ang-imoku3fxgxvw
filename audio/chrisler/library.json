@@ -1,0 +1,19 @@
+{
+  "schema": "angolon.chrisler-library.v1",
+  "note": "Chrisler (Voice A, frozen identity). Add a track here to show it on the site: no code change or redesign needed. Only files listed here are played. Status 'review' means private review, not yet approved for production. The website never substitutes another voice or browser speech for these tracks.",
+  "tracks": [
+    {
+      "id": "welcome-long-v1",
+      "title": {"en": "Chrisler welcomes you to Angolon", "hu": "Chrisler üdvözöl az Angolonon"},
+      "lang": "en-US",
+      "src": "welcome-long-v1.mp3",
+      "transcript": "welcome-long-v1.txt",
+      "duration": 206,
+      "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+      "voice": "Voice A (Chrisler Voice V2, frozen)",
+      "status": "review",
+      "source": "Codex long-form render 2026-12-04; QA: Whisper matched all 707 words; pronunciation of Angolon and stapler still awaiting Chris's approval",
+      "slot": "home-welcome"
+    }
+  ]
+}

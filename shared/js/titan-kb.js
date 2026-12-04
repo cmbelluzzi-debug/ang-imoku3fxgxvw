@@ -25,6 +25,9 @@ window.TITAN_KB = {
  },
  "pageSuggestions": {
   "home": [
+   "mini.q.practice",
+   "mini.q.encourage",
+   "mini.q.explain",
    "mini.q.where",
    "mini.q.which",
    "mini.q.nav",

@@ -46,16 +46,18 @@
   /* Navigation: the four main choices (Test my English, Learn and practise, Play and explore, My Progress), then Parents and Services. Everything else lives under More.
      The same menu is used on every page. Items marked 'chrisler' show only in Chrisler mode (a view, not a login). */
   const NAV = [
-    ['home','','nav.home2'], ['test','test/','pillar.test'], ['learn','learn/','pillar.learn'], ['play','play/','pillar.play'], ['progress','progress/','pillar.progress'],
-    ['parents','parents/','nav.parents'], ['services','services/','nav.services']
+    ['home','','nav2.home'], ['learn','learn/','nav2.learn'], ['play','play/','nav2.games'], ['words','words/','nav2.words'], ['test','test/','nav2.tests'], ['plus','plus/','nav2.plus']
   ];
-  const MORE = [
-    ['teacher','test/assessment/teacher/','pl.test.chr','chrisler'], ['words','words/','nav.words.tab'], ['plus','plus/','nav.plus'], ['exam','exam/','pl.test.exam'], ['worlds','worlds/','pl.play.games'], ['lab','lab/','pl.play.lab'],
-    ['media','media/','nav.media'], ['about','about/','nav.about'], ['methodology','methodology/','nav.methodology'], ['flowpoint','flowpoint/','nav.flowpoint'],
-    ['prime-kids','prime-kids/','nav.primekids'], ['adventure','ext:adventurePortal','nav.adventure'], ['create','create/','nav.create'], ['install','install/','more.install'], ['contact','about/#contact','nav.contact']
+  /* The hamburger drawer lists every destination on the site, in groups. Items marked 'chrisler' are not hidden in the drawer, they simply say who they are for. */
+  const DRAWER = [
+    ['dr.g.learn', [['learn/','nav.lessons'], ['words/','nav.words'], ['learn/textbook/index.html#/fixit','pl.learn.fix'], ['learn/textbook/index.html#/sound','pl.learn.sound'], ['learn/textbook/index.html#/lab','pl.learn.lab'], ['plus/','nav.plus'], ['levels/','nav.levels'], ['start/','pl.learn.plan'], ['ext:learnHub','nav.hub']]],
+    ['dr.g.tests', [['test/','dr.test.main'], ['test/assessment/','dr.test.center'], ['test/assessment/teacher/','pl.test.chr'], ['test/assessment/early/','pl.test.early'], ['exam/','pl.test.exam'], ['progress/','pillar.progress']]],
+    ['dr.g.play', [['play/','pillar.play'], ['worlds/','dr.worlds'], ['ext:lightOfNovara','pl.play.light'], ['ext:titanAwakensLatest','pl.play.titan'], ['ext:adventurePortal','nav.adventure'], ['novara-prime/','play.book.t'], ['lab/','dr.lab'], ['create/','dr.studio'], ['make/','nav.make'], ['media/','nav.media']]],
+    ['dr.g.people', [['parents/','nav.parents'], ['prime-kids/','nav.primekids'], ['flowpoint/','nav.flowpoint'], ['camps/','nav.camps'], ['kids/','dr.kids'], ['adults/','dr.adults'], ['services/','nav.services']]],
+    ['dr.g.about', [['about/','nav.about'], ['methodology/','nav.methodology'], ['about/#contact','nav.contact'], ['titan/','nav.titan'], ['install/','more.install']]]
   ];
   /* Pages that belong to a main choice keep that choice highlighted. */
-  const GROUP = {worlds:'play', lab:'play', create:'play', words:'learn', plus:'learn', levels:'test', exam:'test', start:'test', results:'progress', assessment:'test'};
+  const GROUP = {worlds:'play', lab:'play', create:'play', make:'play', levels:'test', exam:'test', start:'test', results:'test', assessment:'test', progress:'learn'};
   const CURRENT = GROUP[PAGE] || PAGE;
   A.href = (p) => {
     const hash = p.includes('#') ? p.slice(p.indexOf('#')) : ''; const path = hash ? p.slice(0, p.indexOf('#')) : p;
@@ -63,40 +65,43 @@
   };
   const FB_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4V10.5H7.8v3h2.6V21h3.1z"/></svg>';
   A.fbIcon = FB_SVG;
-  function link(id, p, k, cls, only){
-    const m = only ? ` data-mode-only="${only}"` : '';
-    if (p.startsWith('ext:')) { const u = (CFG.external||{})[p.slice(4)]; return `<a class="${cls||''}" href="${u||'#'}" target="_blank" rel="noopener" data-i18n="${k}"${m}></a>`; }
-    return `<a class="${cls||''}" href="${A.href(p)}" ${id===CURRENT||id===PAGE?'aria-current="page"':''} data-i18n="${k}"${m}></a>`;
+  function link(id, p, k, cls){
+    return `<a class="${cls||''}" href="${A.href(p)}" ${id===CURRENT||id===PAGE?'aria-current="page"':''} data-i18n="${k}"></a>`;
+  }
+  function dlink(p, k){
+    if (p.startsWith('ext:')) { const u = (CFG.external||{})[p.slice(4)]; return u ? `<a href="${u}" target="_blank" rel="noopener"><span data-i18n="${k}"></span> <span aria-hidden="true">↗</span></a>` : ''; }
+    return `<a href="${A.href(p)}"><span data-i18n="${k}"></span></a>`;
   }
   function header(){
+    if (!document.getElementById('ag-nav2-css')) { const l = document.createElement('link'); l.id = 'ag-nav2-css'; l.rel = 'stylesheet'; l.href = ROOT + 'shared/css/nav2.css'; document.head.append(l); }
     const h = document.createElement('header'); h.className = 'ag-header';
     const fb = (CFG.external||{}).facebook;
-    const inMore = MORE.some(m => m[0] === PAGE) && !NAV.some(n => n[0] === CURRENT);
     h.innerHTML = `<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a><div class="wrap">
       <a class="ag-brand" href="${A.href('')}" aria-label="AngolOn"><img src="${ROOT}shared/media/angolon-logo-v3-sm.webp" alt="AngolOn" width="204" height="68"></a>
-      <nav class="ag-nav" id="ag-nav" aria-label="Main">
-        ${NAV.map(([id,p,k,o]) => link(id,p,k,'ag-nl',o)).join('')}
-        <div class="ag-more">
-          <button class="ag-nl ag-more-btn" aria-expanded="false" aria-haspopup="true" ${inMore?'data-current="1"':''}><span data-i18n="nav.more"></span> <span aria-hidden="true">▾</span></button>
-          <div class="ag-more-menu" role="menu">${MORE.map(([id,p,k,o]) => link(id,p,k,'',o)).join('')}</div>
-        </div>
-        <a class="ag-nl ag-fb-m" href="${fb||'#'}" target="_blank" rel="noopener">${FB_SVG}<span>Facebook</span></a>
-      </nav>
+      <nav class="ag-nav" id="ag-nav" aria-label="Main">${NAV.map(([id,p,k]) => link(id,p,k,'ag-nl')).join('')}</nav>
       <div class="ag-top-actions">
-        <a class="ag-fb" href="${fb||'#'}" target="_blank" rel="noopener" aria-label="AngolOn Facebook" title="AngolOn Facebook">${FB_SVG}</a>
         <div class="ag-lang" role="group" aria-label="Language / Nyelv">
           <button data-setlang="en" aria-pressed="false" title="English">EN</button>
           <button data-setlang="hu" aria-pressed="false" title="Magyar">HU</button>
         </div>
-        <button class="ag-menu" aria-expanded="false" aria-controls="ag-nav" data-i18n-attr="aria-label:ui.menu"><span></span><span></span><span></span></button>
-      </div></div>`;
+        <button class="ag-menu" aria-expanded="false" aria-controls="ag-drawer" data-i18n-attr="aria-label:ui.menu"><span></span><span></span><span></span></button>
+      </div></div>
+      <div class="ag-scrim" hidden></div>
+      <aside class="ag-drawer" id="ag-drawer" aria-label="All of AngolOn" hidden>
+        <div class="ag-dr-head"><b data-i18n="dr.title"></b><button type="button" class="ag-dr-x" aria-label="Close menu">✕</button></div>
+        <div class="ag-dr-main">${NAV.map(([id,p,k]) => link(id,p,k,'ag-dr-pri')).join('')}</div>
+        <div class="ag-dr-grid">${DRAWER.map(([gk, items]) => `<section><h3 data-i18n="${gk}"></h3>${items.map(([p,k]) => dlink(p,k)).join('')}</section>`).join('')}</div>
+        <div class="ag-dr-foot"><a class="ag-dr-fb" href="${fb||'#'}" target="_blank" rel="noopener">${FB_SVG}<span>Facebook</span></a></div>
+      </aside>`;
     document.body.prepend(h);
-    const m = h.querySelector('.ag-menu'), n = h.querySelector('.ag-nav');
-    m.addEventListener('click', () => { n.classList.toggle('open'); m.setAttribute('aria-expanded', n.classList.contains('open')); document.body.classList.toggle('nav-open', n.classList.contains('open')); });
-    const mb = h.querySelector('.ag-more-btn'), mm = h.querySelector('.ag-more');
-    mb.addEventListener('click', e => { e.stopPropagation(); mm.classList.toggle('open'); mb.setAttribute('aria-expanded', mm.classList.contains('open')); });
-    document.addEventListener('click', e => { if (!mm.contains(e.target)) { mm.classList.remove('open'); mb.setAttribute('aria-expanded','false'); } });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') { mm.classList.remove('open'); mb.setAttribute('aria-expanded','false'); n.classList.remove('open'); m.setAttribute('aria-expanded','false'); document.body.classList.remove('nav-open'); } });
+    const m = h.querySelector('.ag-menu'), dr = h.querySelector('.ag-drawer'), sc = h.querySelector('.ag-scrim');
+    document.body.append(sc, dr);  /* outside the header: its backdrop filter would otherwise clip fixed children */
+    const setOpen = o => { dr.hidden = !o; sc.hidden = !o; m.setAttribute('aria-expanded', String(o)); document.body.classList.toggle('nav-open', o); if (o) { const f = dr.querySelector('a'); f && f.focus({preventScroll:true}); } else m.focus({preventScroll:true}); };
+    A.drawer = {open: () => setOpen(true), close: () => setOpen(false)};
+    m.addEventListener('click', () => setOpen(dr.hidden));
+    sc.addEventListener('click', () => setOpen(false)); dr.querySelector('.ag-dr-x').addEventListener('click', () => setOpen(false));
+    dr.addEventListener('click', e => { if (e.target.closest('a') && e.target.closest('a').getAttribute('href') === '#') e.preventDefault(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dr.hidden) setOpen(false); });
   }
   function back(){
     if (PAGE === 'home' || document.querySelector('[data-no-back]')) return;
@@ -205,11 +210,11 @@
   }
   A.setMode = m => { try { localStorage.setItem(MODE_KEY, m); } catch(e){} applyMode(); window.dispatchEvent(new CustomEvent('angolon:mode', {detail:{mode:m}})); };
   function modeUi(){
-    const top = document.querySelector('.ag-top-actions'); if (!top || document.getElementById('ag-mode')) return;
+    const top = document.querySelector('.ag-dr-foot'); if (!top || document.getElementById('ag-mode')) return;
     const wrap = document.createElement('div'); wrap.className = 'ag-modewrap';
     wrap.innerHTML = `<button type="button" class="ag-modebtn" id="ag-mode" aria-haspopup="true" aria-expanded="false"><span class="ml" data-i18n="mode.label"></span><b></b><span aria-hidden="true">▾</span></button>
       <div class="ag-modepop" role="menu"><button type="button" data-modeopt="independent" role="menuitemradio"><strong data-i18n="mode.ind.t"></strong><small data-i18n="mode.ind.d"></small></button><button type="button" data-modeopt="chrisler" role="menuitemradio"><strong data-i18n="mode.chr.t"></strong><small data-i18n="mode.chr.d"></small></button></div>`;
-    top.prepend(wrap); const b = wrap.querySelector('#ag-mode');
+    top.prepend(wrap); wrap.classList.add('in-drawer'); const b = wrap.querySelector('#ag-mode');
     b.addEventListener('click', e => { e.stopPropagation(); const o = wrap.classList.toggle('open'); b.setAttribute('aria-expanded', String(o)); });
     wrap.querySelectorAll('[data-modeopt]').forEach(o => o.addEventListener('click', () => { A.setMode(o.dataset.modeopt); wrap.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }));
     document.addEventListener('click', e => { if (!wrap.contains(e.target)) { wrap.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); } });

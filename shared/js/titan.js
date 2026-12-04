@@ -47,7 +47,7 @@
       links.forEach(([label, href]) => { const a = document.createElement('a');
         a.textContent = label.startsWith('t:') ? A.t(label.slice(2)) : label;
         if (href.startsWith('ext:')) { const k = href.slice(4).split('.'); let v = (window.ANGOLON_CONFIG||{}).external||{}; k.forEach(x => v = v && v[x]); if (!v) return; href = v; }
-        if (href === '#feedback') { a.href = '#feedback'; a.addEventListener('click', e => { e.preventDefault(); if (A.feedback) A.feedback.open(); }); d.append(a); return; } a.href = /^https?:/.test(href) ? href : A.href(href); if (/^https?:/.test(href)) { a.target='_blank'; a.rel='noopener'; } d.append(a); });
+        if (href === '#practice') { a.href = '#practice'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.titan.practice(); }); d.append(a); return; } if (href === '#feedback') { a.href = '#feedback'; a.addEventListener('click', e => { e.preventDefault(); if (A.feedback) A.feedback.open(); }); d.append(a); return; } a.href = /^https?:/.test(href) ? href : A.href(href); if (/^https?:/.test(href)) { a.target='_blank'; a.rel='noopener'; } d.append(a); });
       m.append(d);
     }
     if (prompt) {
@@ -58,7 +58,7 @@
     }
     log.append(m); if (who === 'bot' && log.children.length > 1) log.scrollTop = Math.max(0, m.offsetTop - log.offsetTop - 6); else log.scrollTop = log.scrollHeight;
   }
-  function ask(q){ if (!q.trim()) return; panel.classList.add('answering'); panel.classList.remove('sugg-open'); const mo = panel.querySelector('.titan-more'); if (mo) { mo.hidden = false; mo.setAttribute('aria-expanded','false'); } add('me', q); const r = answer(q); setTimeout(() => add('bot', r.text, r.links, r.prompt), 200); }
+  function ask(q){ if (!q.trim()) return; panel.classList.add('answering'); panel.classList.remove('sugg-open'); const mo = panel.querySelector('.titan-more'); if (mo) { mo.hidden = false; mo.setAttribute('aria-expanded','false'); } add('me', q); if (window.AngolonMiniTeach && window.AngolonMiniTeach.handle(q, {add, log: () => log})) return; const r = answer(q); setTimeout(() => add('bot', r.text, r.links, r.prompt), 200); }
 
   function build(){
     const fab = document.createElement('div'); fab.className = 'mini-pop'; fab.id = 'titan-fab';
@@ -119,7 +119,7 @@
     if (open && !(window.matchMedia && matchMedia('(pointer:coarse)').matches)) input.focus(); else if (!open) A.stop();
   }
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel && panel.classList.contains('open')) toggle(false); });
-  window.Angolon.titan = {open: () => toggle(true), ask, answer};
+  window.Angolon.titan = {open: () => toggle(true), ask, answer, add, practice: () => { toggle(true); panel.classList.add('answering'); if (window.AngolonMiniTeach) window.AngolonMiniTeach.start({add, log: () => log}); }};
   window.addEventListener('angolon:ready', build);
   if (document.querySelector('.ag-header')) build();
 })();

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="A pink pencil eraser rubbing out a pencil line">
+<title>Pencil eraser</title>
+<path d="M8 66 Q30 60 52 64" fill="none" stroke="#6b7078" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M8 58 Q22 53 36 57" fill="none" stroke="#6b7078" stroke-width="3.2" stroke-linecap="round" opacity=".55"/>
+<g transform="rotate(-14 70 48)">
+<rect x="40" y="30" width="62" height="34" rx="7" fill="#F2A7B5"/>
+<path d="M40 37a7 7 0 0 1 7-7h12v34H47a7 7 0 0 1-7-7z" fill="#EE8FA2"/>
+<rect x="64" y="28" width="40" height="38" rx="5" fill="#3B6FB6"/>
+<rect x="64" y="28" width="40" height="9" rx="4" fill="#4F86D1"/>
+<rect x="72" y="42" width="24" height="5" rx="2.5" fill="#fff" opacity=".85"/>
+<rect x="72" y="51" width="24" height="5" rx="2.5" fill="#fff" opacity=".6"/>
+<path d="M44 33h12" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+</g>
+<g fill="#EE8FA2"><circle cx="30" cy="72" r="2.2"/><circle cx="38" cy="76" r="1.8"/><circle cx="24" cy="76" r="1.6"/><circle cx="46" cy="74" r="1.5"/></g>
+</svg>

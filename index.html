@@ -6,67 +6,45 @@
 <meta name="theme-color" content="#F6EFDF">
 <link rel="icon" href="./shared/img/portal.webp">
 <link rel="stylesheet" href="./shared/css/angolon.css">
-<link rel="stylesheet" href="./shared/css/home5.css">
 <link rel="stylesheet" href="shared/css/identity.css?v=7">
 <link rel="stylesheet" href="shared/css/platform.css">
+<link rel="stylesheet" href="shared/css/home-v2.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="shared/icons/apple-touch-icon.png">
 </head>
-<body class="h6">
+<body class="hv2">
 <main id="main">
-<section class="h6-hero h6-hero-banner" data-no-back>
-  <div class="wrap h6-bannerwrap"><div class="h6-banner"><img src="shared/media/hero-banner-approved.jpeg" alt="AngolOn English Portal. The Chrisler with Mini the cat, a castle on a hill and a glowing portal at the end of a stone path." width="1536" height="512" fetchpriority="high"></div></div>
-  <div class="wrap h6-tag"><h1 class="h6-serif"><span data-i18n="home3.h1a"></span> <span class="alt" data-i18n="home3.h1b"></span></h1><button type="button" class="btn h6-askmini" id="mini-bubble"><img data-guide src="shared/img/cini-mini-guide.jpg" alt="" width="36" height="36"><span data-i18n="titan.ask"></span></button></div>
-  <div class="wrap h6-stage"><div class="h6-test"><a class="txt" data-href="start/">🧭 <span data-i18n="st.cta.home"></span></a></div></div>
-</section>
-
-<section class="section tight h6-askwrap">
-  <div class="wrap">
-    <div class="titan-band h6-ask">
-      <img data-guide src="shared/img/mini-mascot-s.png" alt="" width="609" height="646">
-      <div><h2 class="h6-serif" data-i18n="home3.titan.t"></h2><p data-i18n="home3.titan.d"></p><p class="caption" style="margin:4px 0 0" data-i18n="home3.titan.note"></p></div>
-      <form id="titan-home" autocomplete="off"><input type="text" id="titan-home-q" data-i18n-attr="placeholder:home3.titan.ph;aria-label:home3.titan.ph"><button type="submit" aria-label="Ask Mini">➤</button></form>
-      <div class="h6-chips" role="group" aria-label="Quick questions"><button type="button" class="h6-chip" data-titan-ask="t:titan.q.start" data-i18n="titan.q.start"></button><button type="button" class="h6-chip" data-titan-ask="t:titan.q.whichtest" data-i18n="titan.q.whichtest"></button><button type="button" class="h6-chip" data-titan-ask="t:titan.q.activity" data-i18n="titan.q.activity"></button></div>
+<section class="hv-hero" id="top" data-no-back>
+  <div class="hv-land" aria-hidden="true"></div>
+  <a class="hv-logo" data-href="" aria-label="AngolOn"><img src="shared/media/angolon-logo-original.webp" alt="AngolOn: Get your Angol On!" width="842" height="380" fetchpriority="high"></a>
+  <button type="button" class="hv-char hv-chris" id="hv-chris" aria-label="Chrisler: listen to his welcome"><img src="shared/media/chrisler-original.webp" alt="Chrisler, your teacher, holding a glowing torch" width="760" height="1140" fetchpriority="high"></button>
+  <div class="hv-center">
+    <h1><span class="hv-h1" data-i18n="home3.h1a"></span><span class="hv-h1b" data-i18n="home3.h1b"></span></h1>
+    <button type="button" class="hv-cta" id="hv-guide" aria-expanded="false" aria-controls="hv-choice"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-i18n="hv.cta"></span></button>
+    <div class="hv-choice" id="hv-choice" hidden role="group" aria-label="Choose a guide">
+      <button type="button" class="hv-opt" id="hv-listen"><b data-i18n="hv.listen"></b><small data-i18n="hv.listen.d"></small></button>
+      <button type="button" class="hv-opt" id="hv-chat"><b data-i18n="hv.chat"></b><small data-i18n="hv.chat.d"></small></button>
     </div>
+    <p class="hv-note"><span aria-hidden="true">🐾</span> <a href="#" id="hv-notsure" data-i18n="st.cta.home"></a></p>
   </div>
+  <button type="button" class="hv-char hv-mini" id="hv-mini" aria-label="Mini: chat with Mini"><img src="shared/media/mini-original.webp" alt="Mini, the cat who guides you and helps you practise" width="620" height="657" fetchpriority="high"></button>
+  <a class="hv-chev" href="#paths" aria-label="Scroll to the main choices"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l7 6 7-6M5 13l7 6 7-6"/></svg></a>
 </section>
-
-<section class="section tight" id="pillars"><div class="wrap">
-  <div class="pl-wrap">
-    <article class="pl-card t1"><div class="pl-top"><span class="pl-ic" aria-hidden="true">🧭</span><div><h3 data-i18n="pillar.test"></h3><p data-i18n="pillar.test.d"></p></div></div>
-      <a class="pl-main" data-href="test/" data-i18n="pl.test.self"></a>
-      <details class="pl-more"><summary data-i18n="pillar.more"></summary><ul>
-        <li data-mode-only="chrisler"><a data-href="test/assessment/teacher/" data-i18n="pl.test.chr"></a></li>
-        <li><a data-href="test/assessment/early/" data-i18n="pl.test.early"></a></li>
-        <li><a data-href="exam/" data-i18n="pl.test.exam"></a></li>
-        <li><a data-href="test/assessment/" data-i18n="pl.test.all"></a></li></ul></details></article>
-    <article class="pl-card t2"><div class="pl-top"><span class="pl-ic" aria-hidden="true">📚</span><div><h3 data-i18n="pillar.learn"></h3><p data-i18n="pillar.learn.d"></p></div></div>
-      <a class="pl-main" data-href="learn/" data-i18n="pl.learn.lessons"></a>
-      <details class="pl-more"><summary data-i18n="pillar.more"></summary><ul>
-        <li><a data-href="words/" data-i18n="pl.learn.words"></a></li>
-        <li><a data-href="learn/textbook/index.html#/fixit" data-i18n="pl.learn.fix"></a></li>
-        <li><a data-href="learn/textbook/index.html#/sound" data-i18n="pl.learn.sound"></a></li>
-        <li><a data-href="learn/textbook/index.html#/lab" data-i18n="pl.learn.lab"></a></li>
-        <li><a data-href="plus/" data-i18n="pl.learn.plus"></a></li>
-        <li><a data-href="start/" data-i18n="pl.learn.plan"></a></li></ul></details></article>
-    <article class="pl-card t3"><div class="pl-top"><span class="pl-ic" aria-hidden="true">🎮</span><div><h3 data-i18n="pillar.play"></h3><p data-i18n="pillar.play.d"></p></div></div>
-      <a class="pl-main" data-href="play/" data-i18n="pillar.play"></a>
-      <details class="pl-more"><summary data-i18n="pillar.more"></summary><ul>
-        <li><a data-ext="lightOfNovara" data-i18n="pl.play.light"></a></li>
-        <li><a data-ext="titanAwakensLatest" data-i18n="pl.play.titan"></a></li>
-        <li><a data-href="worlds/" data-i18n="pl.play.games"></a></li>
-        <li><a data-ext="adventurePortal" data-i18n="pl.play.adv"></a></li>
-        <li><a data-href="lab/" data-i18n="pl.play.lab"></a></li></ul></details></article>
-    <article class="pl-card t4"><div class="pl-top"><span class="pl-ic" aria-hidden="true">📈</span><div><h3 data-i18n="pillar.progress"></h3><p data-i18n="pillar.progress.d"></p></div></div>
-      <a class="pl-main" data-href="progress/" data-i18n="pillar.progress"></a></article>
+<section class="hv-paths" id="paths"><div class="hv-wrap">
+  <h2 class="hv-h2" data-i18n="hv.paths"></h2>
+  <div class="hv-grid">
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13.5"/></svg></span><h3 data-i18n="hv.learn.t"></h3><p data-i18n="hv.learn.d"></p><a class="hv-btn" data-href="learn/" data-i18n="hv.learn.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="5"/><path d="M8 11v4M6 13h4"/><circle cx="15.5" cy="12" r=".8"/><circle cx="17.8" cy="14" r=".8"/></svg></span><h3 data-i18n="hv.games.t"></h3><p data-i18n="hv.games.d"></p><a class="hv-btn" data-href="play/" data-i18n="hv.games.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h12v13H7a2 2 0 0 0-2 2z"/><path d="M9 8h6M9 11h4"/></svg></span><h3 data-i18n="hv.words.t"></h3><p data-i18n="hv.words.d"></p><a class="hv-btn" data-href="words/" data-i18n="hv.words.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><h3 data-i18n="hv.tests.t"></h3><p data-i18n="hv.tests.d"></p><a class="hv-btn" data-href="test/" data-i18n="hv.tests.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/><circle cx="12" cy="12" r="9"/></svg></span><h3 data-i18n="hv.plus.t"></h3><p data-i18n="hv.plus.d"></p><a class="hv-btn" data-href="plus/" data-i18n="hv.plus.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M6 16l4-5 3 3 5-7"/></svg></span><h3 data-i18n="hv.progress.t"></h3><p data-i18n="hv.progress.d"></p><a class="hv-btn" data-href="progress/" data-i18n="hv.progress.b"></a></article>
   </div>
-  <div class="pl-two">
-    <div class="pl-panel" id="pl-continue"><h3 data-i18n="cont.t"></h3><p id="pl-cont-d"></p><a class="pl-btn" id="pl-cont-go" hidden data-i18n="cont.go"></a></div>
-    <div class="pl-panel" id="pl-daily"><h3 data-i18n="daily.t"></h3><p id="pl-daily-d"></p><p class="caption" data-i18n="daily.d"></p><a class="pl-btn" id="pl-daily-go" data-i18n="daily.go"></a> <button type="button" class="btn btn-light btn-small" id="pl-daily-done"></button></div>
+  <div class="hv-two">
+    <div class="hv-panel" id="pl-continue"><h3 data-i18n="cont.t"></h3><p id="pl-cont-d"></p><a class="hv-btn sm" id="pl-cont-go" hidden data-i18n="cont.go"></a></div>
+    <div class="hv-panel" id="pl-daily"><h3 data-i18n="daily.t"></h3><p id="pl-daily-d"></p><p class="hv-cap" data-i18n="daily.d"></p><a class="hv-btn sm" id="pl-daily-go" data-i18n="daily.go"></a> <button type="button" class="hv-ghost" id="pl-daily-done"></button></div>
   </div>
 </div></section>
-<section class="section tight"><div class="wrap"><h2 class="h6-serif" data-i18n="more.t"></h2>
-  <nav class="pl-ways" aria-label="More about AngolOn"><a data-href="parents/" data-i18n="nav.parents"></a><a data-href="services/" data-i18n="nav.services"></a><a data-href="flowpoint/" data-i18n="nav.flowpoint"></a><a data-href="prime-kids/" data-i18n="nav.primekids"></a><a data-href="methodology/" data-i18n="nav.methodology"></a><a data-href="about/" data-i18n="nav.about"></a><a data-href="install/" data-i18n="more.install"></a></nav></div></section>
 </main>
 <script src="./config/site.config.js"></script>
 <script src="./i18n/i18n.bundle.js"></script>
@@ -74,15 +52,18 @@
 <script src="./shared/js/angolon.js"></script>
 <script src="./shared/js/titan-kb.js"></script>
 <script src="./shared/js/titan.js"></script>
+<script src="./shared/js/mini-teach.js"></script>
+<script src="./shared/js/chrisler-voice.js"></script>
 <script>
-(function(){ const A = window.Angolon; const mb = document.getElementById("mini-bubble"); if (mb) mb.addEventListener("click", () => { if (A.titan) A.titan.open(); });
-  document.querySelectorAll(".fbi,.fb-round").forEach(e => e.innerHTML = A.fbIcon);
-  const f = document.getElementById("titan-home"), q = document.getElementById("titan-home-q");
-  f.addEventListener("submit", e => { e.preventDefault(); const v = q.value.trim(); if (!A.titan) return; A.titan.open(); if (v) A.titan.ask(v); q.value = ""; });
-})();
-(function(){ const A = window.Angolon;
-  /* Continue where you left off, and one useful activity for today. Local to this device. */
-  const T = k => A.t(k), $ = id => document.getElementById(id);
+(function(){ const A = window.Angolon, $ = id => document.getElementById(id), T = k => A.t(k);
+  const guide = $('hv-guide'), choice = $('hv-choice');
+  guide.onclick = () => { const o = choice.hidden; choice.hidden = !o; guide.setAttribute('aria-expanded', String(o)); if (o) $('hv-listen').focus({preventScroll:true}); };
+  const listen = () => A.chrisler && A.chrisler.open(), chat = () => A.titan && A.titan.open();
+  $('hv-listen').onclick = listen; $('hv-chris').onclick = listen; $('hv-chat').onclick = chat; $('hv-mini').onclick = chat;
+  $('hv-notsure').onclick = e => { e.preventDefault(); chat(); setTimeout(() => A.titan.ask(T('mini.q.start')), 150); };
+  /* Mini's floating button would duplicate the cat in the hero: hide it while the hero is on screen. */
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => document.body.classList.toggle('hero-in', es[0].intersectionRatio > .35), {threshold:[0,.35,.7]}).observe($('top'));
+  document.querySelectorAll('a[href="#paths"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); $('paths').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'}); }));
   function panels(){
     let last = null; try { last = JSON.parse(localStorage.getItem('angolon.last') || 'null'); } catch(e){}
     if (last && last.rel) { $('pl-cont-d').textContent = last.title || last.rel; const g = $('pl-cont-go'); g.href = A.href(last.rel); g.hidden = false; } else { $('pl-cont-d').textContent = T('cont.none'); $('pl-cont-go').hidden = true; }
@@ -92,7 +73,8 @@
     const b = $('pl-daily-done'); const paint = () => { b.textContent = done ? '✓ ' + (A.lang() === 'en' ? 'Done today' : 'Ma kész') : (A.lang() === 'en' ? 'Mark as done' : 'Kész'); b.setAttribute('aria-pressed', String(done)); };
     b.onclick = () => { done = !done; try { done ? localStorage.setItem('angolon.daily', key) : localStorage.removeItem('angolon.daily'); } catch(e){} paint(); }; paint();
   }
-  panels(); window.addEventListener('angolon:lang', panels); })();
+  panels(); window.addEventListener('angolon:lang', panels);
+})();
 </script>
 </body>
 </html>

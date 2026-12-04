@@ -1,0 +1,15 @@
+.cv-modal{position:fixed;inset:0;z-index:2500;display:flex;align-items:center;justify-content:center;padding:12px}.cv-modal[hidden]{display:none}
+.cv-bd{position:absolute;inset:0;background:rgba(15,50,55,.5)}
+.cv-panel{position:relative;width:min(560px,100%);max-height:94dvh;overflow:auto;background:#FFFBF2;color:#0F4A52;border:1px solid #E3D3AE;border-radius:22px;padding:16px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 22px 60px rgba(0,0,0,.3)}
+.cv-head{display:flex;gap:12px;align-items:center}.cv-head img{width:48px;height:auto;mix-blend-mode:multiply;flex:0 0 auto}.cv-head h2{margin:0;font-family:var(--serif,Georgia,serif);font-size:1.3rem;line-height:1.2}.cv-sub{margin:2px 0 0;font-size:.85rem;color:#6a604a}.cv-head>div{flex:1;min-width:0}
+.cv-x{min-width:44px;min-height:44px;border-radius:12px;border:1.5px solid #D9C79B;background:#fff;font-size:1.05rem;cursor:pointer;color:#0F4A52}
+.cv-badge{margin:10px 0 0;padding:8px 12px;border-radius:12px;background:#F6EBCB;color:#5b4310;font-size:.9rem}
+.cv-tracks{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cv-tracks button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #CBB98F;background:#fff;color:#0F4A52;font:inherit;font-weight:700;cursor:pointer}.cv-tracks button[aria-pressed=true]{background:#1F7A74;color:#fff;border-color:#1F7A74}
+.cv-ctl{display:flex;align-items:center;gap:10px;margin-top:14px}
+.cv-play{width:60px;height:60px;border-radius:50%;border:0;background:#1F7A74;color:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 14px rgba(23,95,91,.3)}.cv-play:disabled,.cv-replay:disabled{opacity:.4;cursor:not-allowed}
+.cv-replay{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #1F7A74;background:#fff;color:#175F5B;font:inherit;font-weight:800;cursor:pointer}
+.cv-bar{flex:1;min-width:0}.cv-bar input{width:100%;accent-color:#1F7A74;height:28px}.cv-time{display:flex;justify-content:space-between;font-size:.8rem;color:#6a604a;font-variant-numeric:tabular-nums}
+.cv-status{min-height:1.3em;margin:8px 0 0;color:#8a3a2a;font-weight:600}
+.cv-tr{margin-top:8px;border-top:1px solid #E3D3AE;padding-top:8px}.cv-tr summary{cursor:pointer;font-weight:800;min-height:40px;display:flex;align-items:center}
+.cv-trtext{max-height:34dvh;overflow:auto;line-height:1.55;padding-right:6px}.cv-trtext p{margin:0 0 10px}
+.cv-foot{margin:10px 0 0;font-size:.82rem;color:#6a604a}body.cv-open{overflow:hidden}
