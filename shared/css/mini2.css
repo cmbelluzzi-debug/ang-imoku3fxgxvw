@@ -9,3 +9,4 @@
 .titan-in{padding:8px 10px}.titan-foot{padding:0 12px 8px;font-size:.72rem}
 .titan-more{font-weight:700}
 @media(max-width:640px){.titan-panel{left:8px;right:8px;width:auto;bottom:8px;max-height:58vh}.titan-top{padding:8px 10px}}
+@media(max-width:640px){.titan-panel{max-height:62vh}.titan-sugg{gap:5px;padding:0 10px 8px}.titan-sugg button{min-height:38px;padding:5px 12px;font-size:.9rem}.titan-log{min-height:120px}.titan-msg{padding:8px 11px}}
