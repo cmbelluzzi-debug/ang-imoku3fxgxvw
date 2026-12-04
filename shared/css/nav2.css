@@ -39,3 +39,8 @@ body.hv2 .ag-header .ag-nav{margin-left:0}
 html.present-view{font-size:142%}
 html.present-view .hv-btn,html.present-view .cv-chip,html.present-view .ag-dr-grid a{min-height:56px}
 html.present-view .ag-header .ag-nav .ag-nl{font-size:1.1rem}
+html.present-view .ag-header .ag-nav .ag-nx{display:none!important}
+html.present-view .ag-header .ag-nav .ag-nl{padding:10px 8px;font-size:.98rem}
+html.present-view .ag-header .wrap{gap:8px}
+html.present-view .ag-lang button{padding-left:10px;padding-right:10px}
+@media(max-width:1180px){html.present-view .ag-header .ag-nav{display:none!important}}
