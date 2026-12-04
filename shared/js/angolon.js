@@ -48,6 +48,8 @@
   const NAV = [
     ['home','','nav2.home'], ['learn','learn/','nav2.learn'], ['play','play/','nav2.games'], ['words','words/','nav2.words'], ['test','test/','nav2.tests'], ['plus','plus/','nav2.plus']
   ];
+  /* Extra direct links that appear only when the header is wide enough (they are always in the drawer). */
+  const NAVX = [['parents','parents/','nav.parents','ag-nx1'], ['services','services/','nav.services','ag-nx1'], ['methodology','methodology/','nav.methodology','ag-nx1'], ['about','about/','nav.about','ag-nx2']];
   /* The hamburger drawer lists every destination on the site, in groups. Items marked 'chrisler' are not hidden in the drawer, they simply say who they are for. */
   const DRAWER = [
     ['dr.g.learn', [['learn/','nav.lessons'], ['words/','nav.words'], ['learn/textbook/index.html#/fixit','pl.learn.fix'], ['learn/textbook/index.html#/sound','pl.learn.sound'], ['learn/textbook/index.html#/lab','pl.learn.lab'], ['plus/','nav.plus'], ['levels/','nav.levels'], ['start/','pl.learn.plan'], ['ext:learnHub','nav.hub']]],
@@ -78,7 +80,7 @@
     const fb = (CFG.external||{}).facebook;
     h.innerHTML = `<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a><div class="wrap">
       <a class="ag-brand" href="${A.href('')}" aria-label="AngolOn"><img src="${ROOT}shared/media/angolon-logo-v3-sm.webp" alt="AngolOn" width="204" height="68"></a>
-      <nav class="ag-nav" id="ag-nav" aria-label="Main">${NAV.map(([id,p,k]) => link(id,p,k,'ag-nl')).join('')}</nav>
+      <nav class="ag-nav" id="ag-nav" aria-label="Main">${NAV.map(([id,p,k]) => link(id,p,k,'ag-nl')).join('')}${NAVX.map(([id,p,k,c]) => link(id,p,k,'ag-nl ag-nx ' + c)).join('')}</nav>
       <div class="ag-top-actions">
         <div class="ag-lang" role="group" aria-label="Language / Nyelv">
           <button data-setlang="en" aria-pressed="false" title="English">EN</button>
@@ -220,6 +222,17 @@
     document.addEventListener('click', e => { if (!wrap.contains(e.target)) { wrap.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); } });
     A.apply(wrap); applyMode();
   }
+
+  /* Shared-screen view: larger text and controls for a TV or projector. A display preference only, stored on this device. */
+  const PRES_KEY = 'angolon.present';
+  A.present = () => { try { return localStorage.getItem(PRES_KEY) === '1'; } catch(e){ return false; } };
+  function applyPresent(){ const on = A.present(); document.documentElement.classList.toggle('present-view', on); const b = document.getElementById('ag-present'); if (b) { b.setAttribute('aria-pressed', String(on)); b.querySelector('span').textContent = A.t(on ? 'present.on' : 'present.off'); } }
+  A.setPresent = on => { try { localStorage.setItem(PRES_KEY, on ? '1' : '0'); } catch(e){} applyPresent(); };
+  function presentUi(){
+    const foot = document.querySelector('.ag-dr-foot'); if (!foot || document.getElementById('ag-present')) return;
+    const b = document.createElement('button'); b.type = 'button'; b.id = 'ag-present'; b.className = 'ag-present'; b.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span></span>';
+    b.onclick = () => A.setPresent(!A.present()); foot.append(b); applyPresent();
+  }
   /* Last visit and active days: kept in this browser only; used for "Continue where you left off" and the habits panel. No identifiers, nothing is sent. */
   function trackVisit(){
     try {
@@ -281,7 +294,7 @@
 
   function init(){
     /* data-bare on <html>: an isolated page (the private teacher assessment) shows no site header, footer or back link. Other pages are unchanged. */
-    A.bare = document.documentElement.hasAttribute('data-bare'); if (!A.bare) { header(); back(); footer(); modeUi(); feedbackUi(); } externalLinks(); partProbe(); applyMode(); pwa(); trackVisit();
+    A.bare = document.documentElement.hasAttribute('data-bare'); if (!A.bare) { header(); back(); footer(); modeUi(); presentUi(); feedbackUi(); } externalLinks(); partProbe(); applyMode(); pwa(); trackVisit();
     document.addEventListener('click', e => { const b = e.target.closest('[data-setlang]'); if (b) A.setLang(b.dataset.setlang); });
     apply(); audioButtons();
     window.dispatchEvent(new CustomEvent('angolon:ready', {detail:{lang}}));

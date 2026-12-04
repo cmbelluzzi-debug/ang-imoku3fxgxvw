@@ -23,3 +23,19 @@
 .ag-dr-fb{display:inline-flex;align-items:center;gap:8px;color:var(--ag-ink);font-weight:700;text-decoration:none}
 .ag-modewrap.in-drawer{position:relative}.ag-modewrap.in-drawer .ag-modepop{position:static;display:none;margin-top:6px;width:100%;box-shadow:none}.ag-modewrap.in-drawer.open .ag-modepop{display:block}
 body.nav-open{overflow:hidden}
+
+/* Refinement: the navigation uses the whole header width and extra destinations appear on wide screens */
+.ag-header .ag-nav{flex:1 1 auto;justify-content:space-evenly;margin:0 10px;gap:2px}
+.ag-header .ag-nav .ag-nl{padding:10px 14px}
+.ag-header .ag-nav .ag-nx{display:none;font-weight:600;color:#3d6a6a}
+.ag-header .ag-nav .ag-nx[aria-current=page]{font-weight:800;color:var(--ag-green-d)}
+@media(min-width:1380px){.ag-header .ag-nav .ag-nx1{display:inline-flex}}
+@media(min-width:1700px){.ag-header .ag-nav .ag-nx2{display:inline-flex}}
+body.hv2 .ag-header .ag-brand{display:none}
+body.hv2 .ag-header .ag-nav{margin-left:0}
+
+.ag-present{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid #CBB98F;background:#fff;color:var(--ag-ink);font:inherit;font-weight:700;cursor:pointer}.ag-present[aria-pressed=true]{background:var(--ag-green);color:#fff;border-color:var(--ag-green)}
+/* Shared-screen view: larger text and controls for a TV or projector */
+html.present-view{font-size:142%}
+html.present-view .hv-btn,html.present-view .cv-chip,html.present-view .ag-dr-grid a{min-height:56px}
+html.present-view .ag-header .ag-nav .ag-nl{font-size:1.1rem}

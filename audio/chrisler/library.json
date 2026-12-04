@@ -1,19 +1,379 @@
 {
-  "schema": "angolon.chrisler-library.v1",
-  "note": "Chrisler (Voice A, frozen identity). Add a track here to show it on the site: no code change or redesign needed. Only files listed here are played. Status 'review' means private review, not yet approved for production. The website never substitutes another voice or browser speech for these tracks.",
-  "tracks": [
-    {
-      "id": "welcome-long-v1",
-      "title": {"en": "Chrisler welcomes you to Angolon", "hu": "Chrisler üdvözöl az Angolonon"},
-      "lang": "en-US",
-      "src": "welcome-long-v1.mp3",
-      "transcript": "welcome-long-v1.txt",
-      "duration": 206,
-      "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
-      "voice": "Voice A (Chrisler Voice V2, frozen)",
-      "status": "review",
-      "source": "Codex long-form render 2026-12-04; QA: Whisper matched all 707 words; pronunciation of Angolon and stapler still awaiting Chris's approval",
-      "slot": "home-welcome"
-    }
-  ]
+ "schema": "angolon.chrisler-library.v2",
+ "note": "Chrisler (Voice A, frozen identity; recordings by Codex). TO ADD A RECORDING: put the MP3 in this folder and add one entry to tracks. No code change, no redesign. A track may be a whole file or a playback range (start/end seconds) of one file. Only files listed here are ever played. status review = private review, approved = approved for production. The website never uses another voice or browser speech for Chrisler.",
+ "pronunciation": {
+  "owner": "Codex",
+  "status": "pending",
+  "note": "Chris approved A2 for AngolOn and S1 for stapler (Voice A Pronunciation Comparison). Codex applies them through the permanent synthesis pronunciation dictionary and re-renders; written spellings are never changed. The current welcome recording still has the old pronunciation."
+ },
+ "categories": [
+  {
+   "id": "welcome",
+   "title": {
+    "en": "Welcome",
+    "hu": "Köszöntő"
+   }
+  },
+  {
+   "id": "stories",
+   "title": {
+    "en": "Personal stories",
+    "hu": "Személyes történetek"
+   }
+  },
+  {
+   "id": "advice",
+   "title": {
+    "en": "Practical English advice",
+    "hu": "Gyakorlati angoltanácsok"
+   }
+  },
+  {
+   "id": "encouragement",
+   "title": {
+    "en": "Encouragement",
+    "hu": "Bátorítás"
+   }
+  },
+  {
+   "id": "guidance",
+   "title": {
+    "en": "Guidance about learning English",
+    "hu": "Útmutató az angoltanuláshoz"
+   }
+  },
+  {
+   "id": "mistakes",
+   "title": {
+    "en": "Common English mistakes",
+    "hu": "Gyakori angol hibák"
+   }
+  },
+  {
+   "id": "grammar",
+   "title": {
+    "en": "Grammar mini lessons",
+    "hu": "Nyelvtani mini leckék"
+   }
+  },
+  {
+   "id": "pronunciation",
+   "title": {
+    "en": "Pronunciation explained",
+    "hu": "A kiejtés magyarázata"
+   }
+  },
+  {
+   "id": "vocabulary",
+   "title": {
+    "en": "Vocabulary distinctions",
+    "hu": "Szókincs: apró különbségek"
+   }
+  }
+ ],
+ "tracks": [
+  {
+   "id": "hello",
+   "category": "welcome",
+   "title": {
+    "en": "Hello, I'm Chris",
+    "hu": "Szia, Chris vagyok"
+   },
+   "ask": {
+    "en": "Say hello",
+    "hu": "Köszönj"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 0.12,
+   "end": 6.43,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "how-i-started",
+    "mistakes",
+    "habit",
+    "mini"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited.",
+   "slot": "home-welcome"
+  },
+  {
+   "id": "how-i-started",
+   "category": "stories",
+   "title": {
+    "en": "How I ended up teaching English",
+    "hu": "Hogyan lettem angoltanár"
+   },
+   "ask": {
+    "en": "How did you start?",
+    "hu": "Hogyan kezdtél?"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 6.68,
+   "end": 44.16,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "living-in-hungary",
+    "mistakes"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "living-in-hungary",
+   "category": "stories",
+   "title": {
+    "en": "Living in Hungary",
+    "hu": "Élet Magyarországon"
+   },
+   "ask": {
+    "en": "Life in Hungary?",
+    "hu": "Élet Magyarországon?"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 44.67,
+   "end": 59.81,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "ukulele",
+    "mistakes"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "ukulele",
+   "category": "stories",
+   "title": {
+    "en": "The ukulele interview",
+    "hu": "A ukulele-s állásinterjú"
+   },
+   "ask": {
+    "en": "The ukulele story",
+    "hu": "A ukulele-sztori"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 60.17,
+   "end": 79.95,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "mistakes",
+    "habit"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "mistakes",
+   "category": "encouragement",
+   "title": {
+    "en": "Why I want you to make mistakes",
+    "hu": "Miért szeretném, ha hibáznál"
+   },
+   "ask": {
+    "en": "Why make mistakes?",
+    "hu": "Miért hibázzak?"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 80.26,
+   "end": 108.2,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "habit",
+    "interests"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "habit",
+   "category": "advice",
+   "title": {
+    "en": "Make English the Habit Over Duty",
+    "hu": "Az angol legyen szokás, ne kötelesség"
+   },
+   "ask": {
+    "en": "Habit over Duty?",
+    "hu": "Szokás vagy kötelesség?"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 108.63,
+   "end": 126.66,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "interests",
+    "your-turn"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "interests",
+   "category": "advice",
+   "title": {
+    "en": "Start with something you like",
+    "hu": "Kezdd azzal, amit szeretsz"
+   },
+   "ask": {
+    "en": "Start with what I like",
+    "hu": "Kezdjem azzal, amit szeretek"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 126.83,
+   "end": 141.96,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "technology",
+    "explore"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "technology",
+   "category": "advice",
+   "title": {
+    "en": "How technology can help",
+    "hu": "Hogyan segíthet a technológia"
+   },
+   "ask": {
+    "en": "How can tech help?",
+    "hu": "Hogyan segít a tech?"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 142.37,
+   "end": 156.96,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "explore",
+    "mini"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "explore",
+   "category": "guidance",
+   "title": {
+    "en": "Have a look around the site",
+    "hu": "Nézz körül az oldalon"
+   },
+   "ask": {
+    "en": "What can I do here?",
+    "hu": "Mit csinálhatok itt?"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 157.39,
+   "end": 174.07,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "mini",
+    "your-turn"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "mini",
+   "category": "guidance",
+   "title": {
+    "en": "Meet Mini",
+    "hu": "Ismerd meg Minit"
+   },
+   "ask": {
+    "en": "Who is Mini?",
+    "hu": "Ki az a Mini?"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 174.26,
+   "end": 188.15,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "your-turn",
+    "full"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "your-turn",
+   "category": "advice",
+   "title": {
+    "en": "Your turn: look around the room",
+    "hu": "Te jössz: nézz körül a szobában"
+   },
+   "ask": {
+    "en": "Something to try now",
+    "hu": "Valami, amit kipróbálok"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 188.28,
+   "end": 206.19,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "habit",
+    "full"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+  },
+  {
+   "id": "full",
+   "category": "welcome",
+   "title": {
+    "en": "The whole welcome (3:26)",
+    "hu": "A teljes köszöntő (3:26)"
+   },
+   "ask": {
+    "en": "Play the whole welcome",
+    "hu": "A teljes köszöntő"
+   },
+   "lang": "en-US",
+   "src": "welcome-long-v1.mp3",
+   "start": 0.12,
+   "end": 206.19,
+   "timing": "welcome-long-v1.timing.json",
+   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "follow": [
+    "hello"
+   ],
+   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited.",
+   "transcript": "welcome-long-v1.txt"
+  }
+ ]
 }

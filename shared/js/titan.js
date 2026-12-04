@@ -47,7 +47,7 @@
       links.forEach(([label, href]) => { const a = document.createElement('a');
         a.textContent = label.startsWith('t:') ? A.t(label.slice(2)) : label;
         if (href.startsWith('ext:')) { const k = href.slice(4).split('.'); let v = (window.ANGOLON_CONFIG||{}).external||{}; k.forEach(x => v = v && v[x]); if (!v) return; href = v; }
-        if (href === '#practice') { a.href = '#practice'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.titan.practice(); }); d.append(a); return; } if (href === '#feedback') { a.href = '#feedback'; a.addEventListener('click', e => { e.preventDefault(); if (A.feedback) A.feedback.open(); }); d.append(a); return; } a.href = /^https?:/.test(href) ? href : A.href(href); if (/^https?:/.test(href)) { a.target='_blank'; a.rel='noopener'; } d.append(a); });
+        if (/^#chrisler/.test(href)) { const cid = href.split(':')[1]; a.href = '#chrisler'; a.addEventListener('click', e => { e.preventDefault(); if (window.Angolon.chrisler) window.Angolon.chrisler.open(cid); }); d.append(a); return; } if (href === '#mode:chrisler') { a.href = '#mode'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.setMode('chrisler'); a.textContent = '✓ ' + a.textContent; }); d.append(a); return; } if (href === '#practice') { a.href = '#practice'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.titan.practice(); }); d.append(a); return; } if (href === '#feedback') { a.href = '#feedback'; a.addEventListener('click', e => { e.preventDefault(); if (A.feedback) A.feedback.open(); }); d.append(a); return; } a.href = /^https?:/.test(href) ? href : A.href(href); if (/^https?:/.test(href)) { a.target='_blank'; a.rel='noopener'; } d.append(a); });
       m.append(d);
     }
     if (prompt) {
@@ -56,7 +56,7 @@
       const c = document.createElement('button'); c.className = 'btn btn-gold btn-small'; c.textContent = A.t('ui.copy'); c.style.marginTop='6px';
       c.onclick = () => A.copy(prompt, c); p.append(c); m.append(p);
     }
-    log.append(m); if (who === 'bot' && log.children.length > 1) log.scrollTop = Math.max(0, m.offsetTop - log.offsetTop - 6); else log.scrollTop = log.scrollHeight;
+    log.append(m); if (who === 'bot' && log.children.length > 1) log.scrollTop = Math.max(0, m.offsetTop - log.offsetTop - 6); else if (log.children.length === 1) log.scrollTop = 0; else log.scrollTop = log.scrollHeight;
   }
   function ask(q){ if (!q.trim()) return; panel.classList.add('answering'); panel.classList.remove('sugg-open'); const mo = panel.querySelector('.titan-more'); if (mo) { mo.hidden = false; mo.setAttribute('aria-expanded','false'); } add('me', q); if (window.AngolonMiniTeach && window.AngolonMiniTeach.handle(q, {add, log: () => log})) return; const r = answer(q); setTimeout(() => add('bot', r.text, r.links, r.prompt), 200); }
 
@@ -110,6 +110,7 @@
   }
   function renderSugg(){
     const s = panel.querySelector('.titan-sugg'); s.innerHTML = '';
+    if (window.AngolonMiniTeach && window.AngolonMiniTeach.root) { window.AngolonMiniTeach.root().forEach(n => { const b = document.createElement('button'); b.type = 'button'; b.textContent = n.label; b.onclick = () => { panel.classList.add('answering'); panel.classList.remove('sugg-open'); add('me', n.label); window.AngolonMiniTeach.choose(n.id, {add, log: () => log}); }; s.append(b); }); return; }
     const page = (KB.pageSuggestions||{})[A.page] || KB.pageSuggestions.home;
     page.forEach(k => { const b = document.createElement('button'); b.type='button'; b.textContent = A.t(k); b.onclick = () => ask(b.textContent); s.append(b); });
   }

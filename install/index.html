@@ -23,6 +23,7 @@
 <script src="../shared/js/angolon.js"></script>
 <script src="../shared/js/titan-kb.js"></script>
 <script src="../shared/js/titan.js"></script>
+<script src="../shared/js/mini-teach.js"></script>
 <script>(function(){ const A = window.Angolon, b = document.getElementById('ins-go'), s = document.getElementById('ins-state');
   const sync = () => { b.hidden = !A.install.available(); s.textContent = A.install.available() ? '✓' : (matchMedia('(display-mode: standalone)').matches ? (A.lang() === 'en' ? 'already installed' : 'már telepítve') : '—'); };
   b.onclick = () => A.install.prompt().then(sync); window.addEventListener('angolon:installable', sync); sync(); })();</script>

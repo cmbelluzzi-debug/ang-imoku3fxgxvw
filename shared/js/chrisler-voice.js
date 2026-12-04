@@ -1,69 +1,146 @@
-/* Chrisler voice player. Plays ONLY the recordings listed in audio/chrisler/library.json (Voice A, frozen identity, made by Codex).
-   - No autoplay. Play/pause, replay, seek bar, transcript. A missing file shows "not available", the transcript still works.
-   - Never substitutes another voice or browser speech. Add a track to library.json and it appears here: no redesign needed.
-   - Tracks whose status is not "approved" are labelled as a review version. */
+/* Chrisler's speaking bubble.
+   - Plays ONLY the recordings listed in audio/chrisler/library.json (Voice A, frozen identity, produced by Codex). No other voice, no browser speech.
+   - A tap starts the recording at once (the library is loaded in advance so playback begins inside the tap).
+   - The words appear as he speaks (timing file per recording; estimated alignment, replaced when Codex supplies word timings).
+   - Compact bubble near him: pause, stop, replay, close, follow-up questions and a "More from Chrisler" library menu. Never a full-screen panel.
+   - New recordings: add a file and an entry to library.json (a track may be a whole file or a start/end range of one file). No code change.
+   Public API: Angolon.chrisler.open([trackId]), .play(id), .close(), .state(), .tracks() */
 (function(){
   const A = window.Angolon; if (!A) return;
   const L = (en, hu) => A.lang() === 'hu' ? hu : en;
+  const pick = o => o ? (o[A.lang()] || o.en || '') : '';
   const base = () => A.root + 'audio/chrisler/';
-  let lib = null, dlg, audio, cur = 0, built = false, loadErr = false;
-  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
-  const title = t => (t.title && (t.title[A.lang()] || t.title.en)) || t.id;
-  async function load(){
-    if (lib || loadErr) return;
-    try { const r = await fetch(base() + 'library.json', {cache:'no-cache'}); if (!r.ok) throw 0; lib = (await r.json()).tracks || []; } catch(e){ loadErr = true; lib = []; }
+  let lib = null, loadP = null, timing = {}, texts = {}, box, audio, cur = null, cues = [], raf = 0, ready = false, menu = null, showAll = false, opener = null, rangeEnd = 0, armed = false;
+  const $ = s => box.querySelector(s);
+  function load(){
+    if (loadP) return loadP;
+    loadP = fetch(base() + 'library.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : Promise.reject()).then(j => { lib = j; return j; }).catch(() => { lib = {tracks:[], categories:[]}; return lib; });
+    return loadP;
   }
+  const getJson = (f) => timing[f] ? Promise.resolve(timing[f]) : fetch(base() + f).then(r => r.ok ? r.json() : Promise.reject()).then(j => (timing[f] = j)).catch(() => null);
+  const getText = (f) => texts[f] ? Promise.resolve(texts[f]) : fetch(base() + f).then(r => r.ok ? r.text() : Promise.reject()).then(t => (texts[f] = t)).catch(() => null);
+  const tracks = () => (lib && lib.tracks) || [];
+  const byId = id => tracks().find(t => t.id === id);
+
   function build(){
-    if (built) return; built = true;
-    dlg = document.createElement('div'); dlg.className = 'cv-modal'; dlg.hidden = true; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-labelledby', 'cv-title');
-    dlg.innerHTML = `<div class="cv-bd"></div><div class="cv-panel">
-      <div class="cv-head"><img src="${A.root}shared/media/chrisler-original.webp" alt="" width="56" height="84"><div><h2 id="cv-title"></h2><p class="cv-sub"></p></div><button type="button" class="cv-x" aria-label="Close">✕</button></div>
-      <p class="cv-badge" hidden></p>
-      <div class="cv-tracks" hidden></div>
-      <div class="cv-ctl"><button type="button" class="cv-play" aria-label="Play"></button><button type="button" class="cv-replay"></button>
-        <div class="cv-bar"><input type="range" min="0" max="1000" value="0" aria-label="Position"><div class="cv-time"><span class="cv-t0">0:00</span><span class="cv-t1">0:00</span></div></div></div>
-      <p class="cv-status" role="status" aria-live="polite"></p>
-      <details class="cv-tr"><summary></summary><div class="cv-trtext" tabindex="0"></div></details>
-      <p class="cv-foot"></p></div>`;
-    document.body.append(dlg);
-    audio = new Audio(); audio.preload = 'none';
-    const $ = s => dlg.querySelector(s), play = $('.cv-play'), rng = $('input[type=range]');
-    const paintPlay = () => { const on = !audio.paused && !audio.ended; play.innerHTML = on ? '<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>' : '<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'; play.setAttribute('aria-label', on ? L('Pause', 'Szünet') : L('Play', 'Lejátszás')); play.setAttribute('aria-pressed', String(on)); };
-    audio.addEventListener('play', paintPlay); audio.addEventListener('pause', paintPlay); audio.addEventListener('ended', () => { paintPlay(); $('.cv-status').textContent = L('Finished. Press replay to listen again.', 'Vége. A visszajátszással újra meghallgathatod.'); });
-    audio.addEventListener('timeupdate', () => { if (audio.duration) rng.value = Math.round(1000 * audio.currentTime / audio.duration); $('.cv-t0').textContent = fmt(audio.currentTime); });
-    audio.addEventListener('loadedmetadata', () => { $('.cv-t1').textContent = fmt(audio.duration); });
+    if (box) return;
+    box = document.createElement('div'); box.className = 'cv-bubble'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Chrisler');
+    box.innerHTML = `<div class="cv-top"><span class="cv-title"></span></div>
+      <div class="cv-say" aria-live="off"><span class="cv-prev"></span> <span class="cv-now"></span></div>
+      <div class="cv-prog" aria-hidden="true"><i></i></div>
+      <div class="cv-ctl"><button type="button" class="cv-btn cv-pp" aria-label="Pause"></button><button type="button" class="cv-btn cv-stop" aria-label="Stop"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button><button type="button" class="cv-btn cv-rep" aria-label="Replay"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/></svg></button><span class="cv-time"></span><button type="button" class="cv-txbtn" aria-expanded="false"></button><button type="button" class="cv-btn cv-x" aria-label="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <p class="cv-status" role="status"></p>
+      <div class="cv-full" hidden tabindex="0"></div>
+      <div class="cv-follow"></div>
+      <div class="cv-menu" hidden></div>`;
+    document.body.append(box);
+    audio = new Audio(); audio.preload = 'auto'; audio.playsInline = true;
+    $('.cv-x').onclick = close; $('.cv-pp').onclick = toggle; $('.cv-stop').onclick = stop; $('.cv-rep').onclick = replay;
+    $('.cv-txbtn').onclick = () => { showAll = !showAll; paintFull(); };
+    audio.addEventListener('play', paint); audio.addEventListener('pause', paint);
+    audio.addEventListener('error', () => { $('.cv-status').textContent = L('This recording is not available right now. You can read the words below.', 'Ez a felvétel most nem érhető el. Az alábbi szöveget elolvashatod.'); showAll = true; paintFull(); paint(); });
     audio.addEventListener('waiting', () => { $('.cv-status').textContent = L('Loading…', 'Betöltés…'); }); audio.addEventListener('playing', () => { $('.cv-status').textContent = ''; });
-    audio.addEventListener('error', () => { $('.cv-status').textContent = L('This recording is not available right now. You can still read the transcript below.', 'Ez a felvétel most nem érhető el. Az alábbi átiratot el tudod olvasni.'); paintPlay(); });
-    play.onclick = () => { if (!audio.src) return; if (audio.paused) audio.play().catch(() => audio.dispatchEvent(new Event('error'))); else audio.pause(); };
-    $('.cv-replay').onclick = () => { if (!audio.src) return; audio.currentTime = 0; audio.play().catch(() => audio.dispatchEvent(new Event('error'))); };
-    rng.oninput = () => { if (audio.duration) audio.currentTime = audio.duration * rng.value / 1000; };
-    $('.cv-x').onclick = close; $('.cv-bd').onclick = close;
-    document.addEventListener('keydown', e => { if (dlg.hidden) return; if (e.key === 'Escape') close(); if (e.key === 'Tab') { const f = [...dlg.querySelectorAll('button,input,summary,[tabindex="0"],select')].filter(x => x.offsetParent); if (!f.length) return; const a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } } });
-    window.addEventListener('angolon:lang', () => { if (!dlg.hidden) show(cur, true); });
+    audio.addEventListener('loadedmetadata', () => { if (armed && cur) { try { audio.currentTime = cur.start || 0; } catch(e){} armed = false; } });
+    document.addEventListener('keydown', e => { if (box.hidden) return; if (e.key === 'Escape') close(); });
+    window.addEventListener('resize', place); window.addEventListener('scroll', place, {passive:true});
+    window.addEventListener('angolon:lang', () => { if (!box.hidden && cur) { renderStatic(); } });
   }
-  async function show(i, keep){
-    const $ = s => dlg.querySelector(s), t = lib[i]; cur = i;
-    $('.cv-replay').textContent = L('Replay', 'Újra'); $('.cv-tr summary').textContent = L('Transcript', 'Átirat');
-    $('.cv-foot').textContent = L('Chrisler speaks with his own approved voice identity (Voice A). Mini only types.', 'Chrisler a saját, jóváhagyott hangidentitásán (A hang) szólal meg. Mini csak ír.');
-    const tr = $('.cv-tracks'); tr.hidden = lib.length < 2; tr.innerHTML = ''; if (lib.length > 1) lib.forEach((x, k) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = title(x); b.setAttribute('aria-pressed', String(k === i)); b.onclick = () => show(k); tr.append(b); });
-    if (!t) { $('#cv-title').textContent = L('Chrisler', 'Chrisler'); $('.cv-sub').textContent = ''; $('.cv-status').textContent = L('No recording is available yet. New recordings will appear here.', 'Még nincs elérhető felvétel. Az új felvételek itt jelennek meg.'); $('.cv-play').disabled = true; $('.cv-replay').disabled = true; $('.cv-trtext').textContent = ''; return; }
-    $('#cv-title').textContent = title(t); $('.cv-sub').textContent = t.lang ? (t.lang === 'en-US' ? 'American English' : t.lang) : '';
-    const badge = $('.cv-badge'); badge.hidden = t.status === 'approved'; badge.textContent = L('Review version. This recording is not yet approved for production: Chris is still checking pronunciation.', 'Átnézési változat. Ez a felvétel még nincs jóváhagyva: Chris még ellenőrzi a kiejtést.');
-    $('.cv-play').disabled = false; $('.cv-replay').disabled = false;
-    if (!keep || !audio.src) { audio.pause(); $('.cv-status').textContent = ''; audio.src = base() + t.src; audio.load(); dlg.querySelector('input[type=range]').value = 0; $('.cv-t0').textContent = '0:00'; $('.cv-t1').textContent = t.duration ? fmt(t.duration) : '0:00'; }
-    const box = $('.cv-trtext'); box.textContent = L('Loading transcript…', 'Átirat betöltése…');
-    if (t.transcript) fetch(base() + t.transcript).then(r => r.ok ? r.text() : Promise.reject()).then(x => { box.innerHTML = ''; x.trim().split(/\n\s*\n/).forEach(p => { const e = document.createElement('p'); e.textContent = p; box.append(e); }); }).catch(() => { box.textContent = L('The transcript is not available.', 'Az átirat nem érhető el.'); });
-    else box.textContent = L('No transcript for this recording.', 'Ehhez a felvételhez nincs átirat.');
-    play_paint();
+  const ICON_PLAY = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>', ICON_PAUSE = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
+  function paint(){
+    const on = audio && !audio.paused && !audio.ended; const b = $('.cv-pp'); b.innerHTML = on ? ICON_PAUSE : ICON_PLAY; b.setAttribute('aria-label', on ? L('Pause', 'Szünet') : L('Play', 'Lejátszás')); b.setAttribute('aria-pressed', String(on));
+    $('.cv-stop').setAttribute('aria-label', L('Stop', 'Leállítás')); $('.cv-rep').setAttribute('aria-label', L('Replay', 'Újra')); $('.cv-x').setAttribute('aria-label', L('Close', 'Bezárás'));
+    const h = document.getElementById('hv-chris'); if (h) h.classList.toggle('speaking', on);
+    cancelAnimationFrame(raf); if (on) raf = requestAnimationFrame(tick);
   }
-  function play_paint(){ audio.dispatchEvent(new Event('pause')); }
-  let opener = null;
-  async function open(i){
-    build(); opener = document.activeElement; await load(); dlg.hidden = false; document.body.classList.add('cv-open');
-    const home = lib.findIndex(x => x.slot === 'home-welcome'); await show(typeof i === 'number' ? i : Math.max(0, home)); dlg.querySelector('.cv-play').focus({preventScroll:true});
+  const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  function tick(){
+    if (!cur || audio.paused) return;
+    const t = audio.currentTime, end = rangeEnd;
+    if (end && t >= end - 0.02) { audio.pause(); finish(); return; }
+    sync(t); raf = requestAnimationFrame(tick);
   }
-  function close(){ if (!dlg || dlg.hidden) return; audio.pause(); dlg.hidden = true; document.body.classList.remove('cv-open'); if (opener && opener.focus) opener.focus({preventScroll:true}); }
-  A.chrisler = {open, close, tracks: () => lib, state: () => audio ? {src: audio.src, duration: audio.duration, time: audio.currentTime, paused: audio.paused, error: !!audio.error} : null};
-  document.addEventListener('click', e => { const b = e.target.closest('[data-chrisler-open]'); if (b) { e.preventDefault(); open(); } });
-  if (!document.getElementById('cv-css')) { const l = document.createElement('link'); l.id = 'cv-css'; l.rel = 'stylesheet'; l.href = A.root + 'shared/css/chrisler-voice.css'; document.head.append(l); }
+  function sync(t){
+    if (!cues.length) return;
+    let i = cues.findIndex(c => t < c.t1); if (i < 0) i = cues.length - 1;
+    const c = cues[i], words = c.text.split(/\s+/), f = Math.max(0, Math.min(1, (t - c.t0) / Math.max(.3, c.t1 - c.t0 - .15)));
+    $('.cv-now').textContent = words.slice(0, Math.max(1, Math.ceil(words.length * f))).join(' ');
+    $('.cv-prev').textContent = i > 0 ? cues[i - 1].text : '';
+    const a = cur.start || 0, b = cur.end || audio.duration || 1; $('.cv-prog i').style.width = Math.max(0, Math.min(100, 100 * (t - a) / (b - a))) + '%'; $('.cv-time').textContent = fmt(Math.max(0, t - a)) + ' / ' + fmt(b - a);
+  }
+  function finish(){ const last = cues[cues.length - 1]; if (last) { $('.cv-now').textContent = last.text; $('.cv-prev').textContent = cues.length > 1 ? cues[cues.length - 2].text : ''; } $('.cv-prog i').style.width = '100%'; $('.cv-status').textContent = L('Finished. Pick something else, or replay.', 'Vége. Válassz mást, vagy játszd le újra.'); paint(); }
+  function toggle(){ if (!cur) return; if (audio.paused) { if (rangeEnd && audio.currentTime >= rangeEnd - .05) return replay(); audio.play().catch(() => audio.dispatchEvent(new Event('error'))); } else audio.pause(); }
+  function stop(){ if (!cur) return; audio.pause(); try { audio.currentTime = cur.start || 0; } catch(e){} cancelAnimationFrame(raf); $('.cv-status').textContent = ''; $('.cv-prog i').style.width = '0%'; if (cues.length) { $('.cv-now').textContent = cues[0].text.split(/\s+/).slice(0, 1).join(' '); $('.cv-prev').textContent = ''; } paint(); }
+  function replay(){ if (!cur) return; $('.cv-status').textContent = ''; try { audio.currentTime = cur.start || 0; } catch(e){} audio.play().catch(() => audio.dispatchEvent(new Event('error'))); }
+  /* Cues: from the timing file (absolute seconds) restricted to the track range; otherwise the transcript text spread evenly over the range. */
+  async function makeCues(t){
+    let out = [];
+    if (t.timing) { const j = await getJson(t.timing); if (j && j.cues) out = j.cues.filter(c => c.t1 > (t.start || 0) && c.t0 < (t.end || 1e9)).map(c => ({t0:c.t0, t1:c.t1, text:c.text})); }
+    if (!out.length && t.transcript) { const x = await getText(t.transcript); if (x) { const ss = x.replace(/\s+/g, ' ').trim().split(/(?<=[.!?])\s+/), a = t.start || 0, b = t.end || t.duration || 60, tw = ss.reduce((n, s) => n + s.split(' ').length, 0); let c = a; out = ss.map(s => { const d = (b - a) * s.split(' ').length / tw; const r = {t0:c, t1:c + d, text:s}; c += d; return r; }); } }
+    return out;
+  }
+  function renderStatic(){
+    $('.cv-title').textContent = pick(cur.title); $('.cv-txbtn').textContent = showAll ? L('Hide words', 'Elrejt') : L('Words', 'Szöveg'); $('.cv-txbtn').setAttribute('aria-expanded', String(showAll));
+    paintFollow(); paintFull(); paint();
+  }
+  function paintFull(){ const f = $('.cv-full'); f.hidden = !showAll; $('.cv-txbtn').textContent = showAll ? L('Hide words', 'Elrejt') : L('Words', 'Szöveg'); $('.cv-txbtn').setAttribute('aria-expanded', String(showAll)); if (showAll) { f.innerHTML = ''; const p = document.createElement('p'); p.textContent = cues.map(c => c.text).join(' '); f.append(p); } place(); }
+  function paintFollow(){
+    const f = $('.cv-follow'); f.innerHTML = ''; const mk = (label, fn, cls) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-chip' + (cls ? ' ' + cls : ''); b.textContent = label; b.onclick = fn; f.append(b); return b; };
+    (cur.follow || []).map(byId).filter(Boolean).slice(0, 3).forEach(n => mk(pick(n.ask) || pick(n.title), () => play(n.id)));
+    if (tracks().length > 3) mk(L('More from Chrisler', 'Még Chrisler tollából') + ' ▾', () => toggleMenu(), 'cv-more');
+  }
+  function toggleMenu(cat){
+    const m = $('.cv-menu'); if (!m.hidden && cat === undefined) { m.hidden = true; place(); return; }
+    m.hidden = false; m.innerHTML = '';
+    const cats = ((lib && lib.categories) || []).filter(c => tracks().some(t => t.category === c.id && t.id !== 'full'));
+    if (!cat) {
+      cats.forEach(c => { const n = tracks().filter(t => t.category === c.id && t.id !== 'full').length, b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i></i>'; b.firstChild.textContent = pick(c.title); b.lastChild.textContent = n; b.onclick = () => toggleMenu(c.id); m.append(b); });
+      const full = byId('full'); if (full) { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i>▶</i>'; b.firstChild.textContent = pick(full.title); b.onclick = () => play('full'); m.append(b); }
+      const s = document.createElement('p'); s.className = 'cv-soon'; s.textContent = L('More lessons are on the way: grammar, pronunciation, vocabulary and common mistakes.', 'További leckék érkeznek: nyelvtan, kiejtés, szókincs és gyakori hibák.'); m.append(s);
+    } else {
+      const back = document.createElement('button'); back.type = 'button'; back.className = 'cv-cat back'; back.textContent = '‹ ' + L('Back', 'Vissza'); back.onclick = () => toggleMenu(''); m.append(back);
+      tracks().filter(t => t.category === cat && t.id !== 'full').forEach(t => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i>▶</i>'; b.firstChild.textContent = pick(t.title); b.onclick = () => play(t.id); m.append(b); });
+    }
+    place();
+  }
+  /* Place the bubble near Chrisler. Home page at the top: beside him (desktop) or between the button and his head (phone). Anywhere else: a compact card at the lower left. */
+  function place(){
+    if (!box || box.hidden) return; const W = innerWidth, H = innerHeight, ch = document.getElementById('hv-chris'), hero = document.getElementById('top');
+    const cr = ch && ch.getBoundingClientRect(), inHero = cr && hero && hero.getBoundingClientRect().bottom > H * .55 && cr.bottom > 0 && cr.top < H;
+    box.classList.remove('is-fixed', 'is-side', 'is-top'); box.style.cssText = ''; document.body.classList.remove('cv-near');
+    if (!inHero) { box.classList.add('is-fixed'); return; }
+    const ch2 = document.getElementById('hv-choice'); if (ch2 && !ch2.hidden) { ch2.hidden = true; const g = document.getElementById('hv-guide'); if (g) g.setAttribute('aria-expanded', 'false'); }
+    const above = [document.getElementById('hv-guide')].filter(e => e && e.offsetParent !== null).map(e => e.getBoundingClientRect().bottom);
+    const topY = Math.max(...above, 0) + 12;
+    if (W <= 900) {
+      /* On a phone, Chrisler and Mini step back a little while he speaks so the bubble fits between the button and his head. */
+      document.body.classList.add('cv-near'); const c2 = ch.getBoundingClientRect(), limit = c2.top + 16, avail = limit - topY - 4;
+      box.classList.add('is-top'); box.style.cssText = `left:10px;right:10px;top:${Math.round(topY)}px;max-height:none`; box.style.setProperty('--tail', Math.round(c2.left + c2.width * .42) + 'px');
+      if (box.scrollHeight > avail + 6) { box.style.cssText = ''; box.classList.remove('is-top'); box.classList.add('is-fixed'); }
+      else box.style.maxHeight = Math.round(avail + 6) + 'px';
+      return;
+    } else {
+      const left = Math.round(cr.right - 56), w = Math.min(350, W - left - 16); if (w < 280) { box.classList.add('is-fixed'); return; }
+      const maxH = H - topY - 14; box.classList.add('is-side'); box.style.cssText = `left:${left}px;top:${Math.round(Math.min(topY, H - 250))}px;width:${w}px;max-height:${Math.max(220, maxH)}px`;
+    }
+  }
+  async function play(id){
+    build(); if (!lib) await load(); const t = byId(id) || byId('hello') || tracks()[0];
+    const wasHidden = box.hidden; box.hidden = false; document.body.classList.add('cv-open');
+    if (!t) { cur = null; $('.cv-title').textContent = 'Chrisler'; $('.cv-status').textContent = L('No recording is available yet. New recordings will appear here.', 'Még nincs elérhető felvétel. Az új felvételek itt jelennek meg.'); $('.cv-follow').innerHTML = ''; place(); return; }
+    cur = t; rangeEnd = t.end || 0; showAll = false; menu = null; $('.cv-menu').hidden = true;
+    const url = base() + t.src, same = audio.src && audio.src.endsWith(t.src);
+    /* start playback inside the tap: load the file and ask to play before any asynchronous work */
+    if (!same) { audio.src = url; armed = true; audio.load(); } else { try { audio.currentTime = t.start || 0; } catch(e){} }
+    $('.cv-status').textContent = ''; $('.cv-now').textContent = ''; $('.cv-prev').textContent = ''; $('.cv-prog i').style.width = '0%'; $('.cv-time').textContent = '0:00 / ' + fmt((t.end || 0) - (t.start || 0));
+    audio.play().catch(() => audio.dispatchEvent(new Event('error')));
+    renderStatic(); place();
+    cues = await makeCues(t); if (cur !== t) return; if (cues.length && audio.paused === false) sync(audio.currentTime); else if (cues.length) { $('.cv-now').textContent = cues[0].text.split(/\s+/)[0]; }
+    paintFull(); paint(); const pp = $('.cv-pp'); if (wasHidden) { opener = document.activeElement; }
+  }
+  function open(id){ return play(typeof id === 'string' ? id : undefined); }
+  function close(){ if (!box || box.hidden) return; audio.pause(); cancelAnimationFrame(raf); box.hidden = true; document.body.classList.remove('cv-open', 'cv-near'); const h = document.getElementById('hv-chris'); if (h) h.classList.remove('speaking'); if (opener && opener.focus) opener.focus({preventScroll:true}); }
+  A.chrisler = {open, play: id => play(id), close, tracks, state: () => audio ? {src: audio.src, duration: audio.duration, time: audio.currentTime, paused: audio.paused, error: !!audio.error, track: cur && cur.id, start: cur && cur.start, end: cur && cur.end} : null};
+  load();   /* ready before the first tap, so the tap itself can start the audio */
+  document.addEventListener('click', e => { const b = e.target.closest('[data-chrisler-open]'); if (b) { e.preventDefault(); open(b.dataset.chrislerOpen || undefined); } });
+  if (!document.getElementById('cv-css')) { const l = document.createElement('link'); l.id = 'cv-css'; l.rel = 'stylesheet'; l.href = A.root + 'shared/css/chrisler-voice.css?v=2'; document.head.append(l); }
 })();
