@@ -30,7 +30,7 @@
       if (pick) u.voice = pick; u.onend = () => { setPlaying(false); onEnd && onEnd(); }; ui(title || text); setPlaying(true); speechSynthesis.speak(u);
     },
     play(src, text, title, onEnd){
-      if (!AP.studio()) return;
+      if (!AP.studio()) { return window.AngolonAuthentic ? AngolonAuthentic.playEdu(text || title, onEnd) : false; }   /* recordings only outside Sound Lab */
       return AP.audio.speak(text || title, title, onEnd);
     },
     _oldPlay(src, text, title, onEnd){
@@ -54,7 +54,7 @@
     },
     letterSeq(text){ const t = String(text||'').trim(); if (!/^[A-Za-z](\s*,\s*[A-Za-z])+$/.test(t)) return null; const m = window.ANGOLON_AUDIO||{}; const f = t.split(/\s*,\s*/).map(L => m[AngolonAudio.fnv('en|'+L.toUpperCase())]); return f.every(Boolean) ? f : null; },
 
-    has(src, text){ return AP.studio() ? !!text : false &&  !!(src || AP.audio.letterSeq(text) || AP.audio.resolve(src, text)); },
+    has(src, text){ return AP.studio() ? !!text : !!(window.AngolonAuthentic && AngolonAuthentic.hasText(text)) || false &&  !!(src || AP.audio.letterSeq(text) || AP.audio.resolve(src, text)); },
     stop(){ el.pause(); try { speechSynthesis.cancel(); } catch(e){} setPlaying(false); }
   };
   el.ontimeupdate = () => { const f = document.getElementById('ab-fill'); if (el.duration) f.style.width = (100*el.currentTime/el.duration)+'%'; };

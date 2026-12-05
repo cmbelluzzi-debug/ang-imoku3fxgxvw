@@ -44,7 +44,9 @@
   const allTracks = () => ((lib && lib.tracks) || []).filter(t => !gated(t)), tracks = () => allTracks().filter(t => t.status !== 'superseded');   /* superseded = kept only as a fallback (e.g. the synthetic version of a recording that now has an authentic one) */
   const mTracks = () => tracks().filter(t => t.menu !== false);   /* menu:false = findable by id, slot or target but not listed (letters, isolated sounds) */
   const byId = id => allTracks().find(t => t.id === id), bySlot = n => n ? tracks().find(t => t.slot === n) : undefined;
-  const target = (type, key) => { key = String(key || '').trim().toLowerCase(); return tracks().find(t => (t.targets || []).some(x => x.type === type && String(x.key).trim().toLowerCase() === key)); };
+  const nrm = x => String(x || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d"]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9' -]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const target = (type, key) => { const k0 = String(key || '').trim().toLowerCase(); const hit = tracks().find(t => (t.targets || []).some(x => x.type === type && String(x.key).trim().toLowerCase() === k0)); if (hit || type !== 'word') return hit;
+    const k = nrm(key); if (!k) return hit; const c = tracks().filter(t => (t.targets || []).some(x => x.type === 'word' && nrm(x.key) === k) || (t.edu && t.title && nrm(t.title.en) === k)); return c.find(t => /authentic/i.test(t.voice || '')) || c[0]; };
 
   function build(){
     if (box) return;

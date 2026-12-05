@@ -25,9 +25,21 @@
   function warm(){ ready.then(() => { if (!lib) return; 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(c => { const t = find('letter-name', c); if (t) { const x = new Audio(); x.preload = 'auto'; x.src = base + t.src; } }); }); }
   /* Educational Voice A clips (word targets) for Sound Lab vocabulary: only approved ones, or review ones when ?audioreview=1 is on. Authentic recordings always win (play() is tried first by the caller). */
   const reviewOn = () => { try { if (/[?&]audioreview=1\b/.test(location.search)) localStorage.setItem('angolon.audio.review', '1'); if (/[?&]audioreview=0\b/.test(location.search)) localStorage.removeItem('angolon.audio.review'); return localStorage.getItem('angolon.audio.review') === '1'; } catch(e){ return false; } };
-  const findEdu = text => { if (!lib) return null; const k = String(text || '').trim().toLowerCase(); return lib.tracks.find(t => t.edu && t.status !== 'superseded' && (t.status === 'approved' || reviewOn()) && (t.targets || []).some(g => g.type === 'word' && String(g.key).trim().toLowerCase() === k)) || null; };
-  function playEdu(text, onEnd){ const t = findEdu(text); if (!t) return false; try { if (a) a.pause(); } catch(e){} try { speechSynthesis.cancel(); } catch(e){} clearTimeout(seqTimer); a = new Audio(base + t.src); a.onended = () => { onEnd && onEnd(); }; a.onerror = () => { onEnd && onEnd(); }; a.play().catch(() => { onEnd && onEnd(); }); return true; }
+  /* Text resolver: any English string, matched by normalised text, authentic first, then Voice A (approved, or review with ?audioreview=1). Silent playback, no bubble, no caption.
+     Multi-sentence strings play as a sequence when every sentence has a recording; otherwise the caller falls back (browser voice) as before. */
+  const nrm = s => String(s || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d"]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9' -]+/g, ' ').replace(/\s+/g, ' ').trim();
+  let tidx = null;
+  const buildIdx = () => { tidx = new Map(); if (!lib) return; const on = reviewOn(); const ok = t => t.status !== 'superseded' && (!t.edu || t.status === 'approved' || on);
+    const put = (k, t, pri) => { k = nrm(k); if (!k) return; const o = tidx.get(k); if (!o || pri > o.pri) tidx.set(k, {t, pri}); };
+    lib.tracks.filter(ok).forEach(t => { const au = /authentic/i.test(t.voice || ''); (t.targets || []).forEach(g => { if (g.type === 'word' || g.type === 'letter-name') put(g.key, t, au ? 3 : 2); }); if (t.edu && t.title && t.title.en) put(t.title.en, t, 1); }); };
+  const findText = text => { if (!lib) return null; if (!tidx) buildIdx(); const o = tidx.get(nrm(text)); return o ? o.t : null; };
+  const sentences = text => (String(text || '').match(/[^.!?]+[.!?]*/g) || []).map(x => x.trim()).filter(Boolean);
+  const plan = text => { const w = findText(text); if (w) return [w]; const ss = sentences(text); if (ss.length < 2) return null; const ts = ss.map(findText); return ts.every(Boolean) ? ts : null; };
+  function playEdu(text, onEnd){ const ts = plan(text); if (!ts) return false; try { if (a) a.pause(); } catch(e){} try { speechSynthesis.cancel(); } catch(e){} clearTimeout(seqTimer);
+    let i = 0; const step = () => { if (i >= ts.length) { onEnd && onEnd(); return; } const t = ts[i++]; a = new Audio(base + t.src); a.onended = () => { if (i < ts.length) seqTimer = setTimeout(step, 260); else onEnd && onEnd(); }; a.onerror = () => { onEnd && onEnd(); }; a.play().catch(() => { onEnd && onEnd(); }); }; step(); return true; }
+  const findEdu = text => { const ts = plan(text); return ts ? ts[0] : null; };
+  ready.then(() => { tidx = null; });
   window.addEventListener('pagehide', () => { try { a && a.pause(); } catch(e){} });
-  window.AngolonAuthentic = {play, playSeq, playEdu, findEdu, warm, ready: () => ready, loaded: () => !!lib, find, has: (text, type) => !!find(type || 'word', text), stop: () => { try { a && a.pause(); } catch(e){} }};
+  window.AngolonAuthentic = {play, playSeq, playEdu, findEdu, hasText: text => !!plan(text), nrm, warm, ready: () => ready, loaded: () => !!lib, find, has: (text, type) => !!find(type || 'word', text), stop: () => { try { a && a.pause(); } catch(e){} }};
   (window.Angolon = window.Angolon || {}).authentic = window.AngolonAuthentic;
 })();

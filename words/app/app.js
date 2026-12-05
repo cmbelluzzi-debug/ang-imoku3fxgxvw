@@ -536,6 +536,12 @@ function alphabetLesson() {
 
 function speakLetter(letter) {
   const status = $('#alphabet-current');
+  /* Chrisler's recorded letter names first; the browser voice is only the fallback. */
+  if (window.AngolonAuthentic && /^[A-Za-z]$/.test(String(letter).trim())) { const say = () => AngolonAuthentic.play(letter); if (AngolonAuthentic.loaded() ? say() : (AngolonAuthentic.ready().then(() => { if (!say()) speakLetterFallback(letter); }), true)) { status.innerHTML = `<strong>${letter}</strong> · ${textFor(i18n('Listen and repeat.','Hallgasd meg és ismételd.'))}`; return; } }
+  speakLetterFallback(letter);
+}
+function speakLetterFallback(letter) {
+  const status = $('#alphabet-current');
   if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) { status.textContent = textFor(i18n('Speech is not available in this browser.','A beszédhang nem érhető el ebben a böngészőben.')); return; }
   const utterance = new SpeechSynthesisUtterance(letter); utterance.lang = 'en-US'; utterance.rate = .72; utterance.pitch = 1.05;
   const voice = speechSynthesis.getVoices().find(item => /^en[-_]/i.test(item.lang)); if (voice) utterance.voice = voice;

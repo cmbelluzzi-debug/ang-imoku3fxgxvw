@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
@@ -7089,7 +7089,7 @@ function __eqA(p) { return (window.EQ_ASSETS && window.EQ_ASSETS[p]) || p; }
     VV.cur = it; VV.speaking = true; v8Duck(true); v8VoiceHud();
     try { if (speechSynthesis.paused) speechSynthesis.resume(); speechSynthesis.speak(u); } catch (e) { VV.speaking = false; VV.cur = null; }
   }
-  function v8Stop() { VV.gen++; VV.q = []; VV.cur = null; VV.speaking = false; if (V8TTS) try { speechSynthesis.cancel(); } catch (e) {} v8Duck(false); v8VoiceHud(); }
+  function v8Stop() { VV.gen++; VV.q = []; VV.cur = null; VV.speaking = false; try { if (window.AngolonAuthentic) AngolonAuthentic.stop(); } catch (e) {} if (V8TTS) try { speechSynthesis.cancel(); } catch (e) {} v8Duck(false); v8VoiceHud(); }
   function speak(text) { v8Speak(text, { kind:'listen' }); } // the old 🔊 buttons (dialogue sentences, reading texts, items) use the same queue
   // iOS/Safari: speech needs a first user gesture -> one silent utterance on the first tap/click unlocks it
   function v8Unlock() { if (VV.unlocked || !V8TTS) return; VV.unlocked = true; try { if (!VV.speaking) { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } } catch (e) {} }
@@ -8597,6 +8597,8 @@ function __eqA(p) { return (window.EQ_ASSETS && window.EQ_ASSETS[p]) || p; }
   function v8Next() {
     var it = VV.q.shift();
     if (!it) { VV.speaking = false; VV.cur = null; v8Duck(false); v8VoiceHud(); return; }
+    /* Chrisler's recording for this exact chunk first (silent playback); the computer voice only when none exists. */
+    if (window.AngolonAuthentic && AngolonAuthentic.hasText(it.t)) { VV.cur = it; VV.speaking = true; v8Duck(true); v8VoiceHud(); var fin = false; var fend = function () { if (fin) return; fin = true; if (it.gen !== VV.gen) return; VV.cur = null; if (it.last && it.o.onend) try { it.o.onend(); } catch (e) {} v8Next(); }; if (AngolonAuthentic.playEdu(it.t, fend)) return; VV.cur = null; VV.speaking = false; }
     var u; try { u = new SpeechSynthesisUtterance(it.t); } catch (e) { VV.speaking = false; return; }
     var v = v8PickVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
     u.rate = VV.set.rate; u.volume = VV.set.vol; u.pitch = 1;
@@ -8806,5 +8808,6 @@ function __eqA(p) { return (window.EQ_ASSETS && window.EQ_ASSETS[p]) || p; }
 })();
 
 </script>
+<script src="../shared/js/authentic-audio.js"></script>
 </body>
 </html>

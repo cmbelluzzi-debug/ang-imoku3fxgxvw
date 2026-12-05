@@ -9,7 +9,8 @@
     download(name, obj){ const u = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], {type:'application/json'})); const a = document.createElement('a'); a.href = u; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000); },
     /* Recorded audio only (no text-to-speech). Looks the exact text up in the approved registry. */
     fnv(s){ let h = 0x811c9dc5; const b = new TextEncoder().encode(s); for (const x of b) { h ^= x; h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0'); },
-    clip(text, lang){ const m = window.ANGOLON_AUDIO || {}; const f = m[C.fnv((lang||'en') + '|' + text)]; return f ? (A.root + f) : null; },
+    /* Chrisler's recording for this exact English text first (authentic, then Voice A); the legacy synthetic clip only if none exists. */
+    clip(text, lang){ if ((lang || 'en') === 'en' && window.AngolonAuthentic && AngolonAuthentic.loaded()) { const t = AngolonAuthentic.findEdu(text); if (t) return A.root + 'audio/chrisler/' + t.src; } const m = window.ANGOLON_AUDIO || {}; const f = m[C.fnv((lang||'en') + '|' + text)]; return f ? (A.root + f) : null; },
     play(src, statusEl, onPlayed){ try { const au = new Audio(src); au.onerror = () => { statusEl.textContent = C.tr('Audio file could not be loaded. An adult can read the prompt.', 'A hangfájl nem tölthető be. Egy felnőtt felolvashatja.'); };
         au.onplaying = () => { statusEl.textContent = C.tr('Playing recorded audio.', 'A felvétel szól.'); onPlayed && onPlayed(); }; au.onended = () => { statusEl.textContent = ''; };
         const p = au.play(); if (p && p.catch) p.catch(() => { statusEl.textContent = C.tr('Audio could not start. Tap Listen again or ask an adult to read.', 'A hang nem indult el. Koppints újra, vagy kérj meg egy felnőttet az olvasásra.'); }); } catch(e) { statusEl.textContent = C.tr('Audio unavailable.', 'A hang nem érhető el.'); } },

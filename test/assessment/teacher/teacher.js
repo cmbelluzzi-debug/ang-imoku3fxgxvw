@@ -316,12 +316,17 @@ const SW = {red:'#e0302b', blue:'#2a62d6', yellow:'#f6cf1d', green:'#2b9a48', or
     else if (it.kind === 'skill') { const k = it.area.slice(6); if (k === 'read') Object.assign(o, {label:T_('Read this aloud.','Olvasd fel hangosan.'), text:it.stim.textContent.replace(/\s+/g, ' ').trim() === '📖' ? it.say : it.stim.querySelector('.ta-bigq').textContent, skipStim:true}); else if (k === 'listen') Object.assign(o, {label:T_('Listen, then answer.','Hallgasd meg, majd válaszolj.'), text:it.say, speak:sayable(it.say), listen:true, hide:true, skipStim:true}); else if (k === 'speak') Object.assign(o, {label:T_('Speak in English.','Beszélj angolul.'), text:noParen(it.say), speak:noParen(it.say), skipStim:true}); else Object.assign(o, {label:T_('Write your answer.','Írd le a válaszodat.'), text:noParen(it.say), speak:noParen(it.say), skipStim:true}); }
     else if (it.kind === 'custom') Object.assign(o, {label:T_('Answer in English.','Válaszolj angolul.'), text:it.say, speak:it.say, skipStim:true});
     o.clip = it.clip || null; o.hidden = it.key && ui.qShow[it.key] !== undefined ? !ui.qShow[it.key] : o.hide; o.canHide = !!o.text && o.listen;
-    o.canSpeak = !!(o.clip || (o.speak && PREFS().voice !== false && window.speechSynthesis && hasVoice(o.lang)));
+    const rec = !!(o.speak && /^en/i.test(o.lang) && window.AngolonAuthentic && AngolonAuthentic.hasText(o.speak));   /* recorded Chrisler voice available for this exact text */
+    o.canSpeak = !!(o.clip || rec || (o.speak && PREFS().voice !== false && window.speechSynthesis && hasVoice(o.lang)));
     return o;
   }
   /* Speaker: a recorded clip when one exists, otherwise the browser voice (setting in the menu). Needs a tap, as iPhone Safari requires. */
   function speakIt(it){
-    const o = qInfo(it); if (o.clip) { C.play(o.clip, h('span')); return; }
+    const o = qInfo(it);
+    /* Chrisler first (even before the legacy synthetic clip) */
+    if (o.speak && /^en/i.test(o.lang) && window.AngolonAuthentic && AngolonAuthentic.playEdu(o.speak)) return;
+    if (o.clip) { C.play(o.clip, h('span')); return; }
+    /* Chrisler's recorded voice (authentic, then Voice A) for exactly this English text, played silently: no bubble, no caption, so nothing is revealed that the teacher's own voice would not reveal. Browser voice only when no recording exists. */
     if (!o.speak || !window.speechSynthesis) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(o.speak); u.lang = o.lang; u.rate = 0.9; const v = speechSynthesis.getVoices().find(x => x.lang && x.lang.toLowerCase().indexOf(o.lang.slice(0, 2).toLowerCase()) === 0 && (o.lang.length < 4 || x.lang.toLowerCase() === o.lang.toLowerCase())) || speechSynthesis.getVoices().find(x => x.lang && x.lang.toLowerCase().indexOf(o.lang.slice(0, 2).toLowerCase()) === 0); if (v) u.voice = v; speechSynthesis.speak(u); } catch(e){}
   }
   const toggleQ = it => { if (!it.key) return; const o = qInfo(it); ui.qShow[it.key] = o.hidden; render(); };
@@ -955,4 +960,6 @@ const SW = {red:'#e0302b', blue:'#2a62d6', yellow:'#f6cf1d', green:'#2b9a48', or
   let started = false; const begin = async () => { if (started) return; started = true; const sp = savedPass(); if (sp) ui.unlocked = await decryptGuidance(sp); start(); }; window.addEventListener('angolon:ready', begin); window.addEventListener('load', () => setTimeout(begin, 50)); window.addEventListener('angolon:lang', render);
   window.addEventListener('beforeunload', () => { if (S && S.status === 'active') { closeSeg(now()); closeSec(now()); savePos(); S.status = 'active'; try { S.updatedAt = now(); DB.sessions[S.id] = S; localStorage.setItem(KEY, JSON.stringify(DB)); } catch(e){} } });
   if (window.Angolon && window.Angolon.root !== undefined && document.readyState !== 'loading') setTimeout(begin, 0);
+  /* when the recorded-voice list arrives, repaint once so speaker buttons reflect the recordings */
+  if (window.AngolonAuthentic) AngolonAuthentic.ready().then(() => { if (started) { try { render(); } catch(e){} } });
 })();

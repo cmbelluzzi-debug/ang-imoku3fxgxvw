@@ -1610,7 +1610,7 @@
    "duration": 0.77,
    "sha256": "7165275d8ce304f71372bc0bf326cdf1859ecbc1481881f4ae5dbb18175933b3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1620,7 +1620,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-10deb8bab98c9e",
@@ -1638,7 +1639,7 @@
    "duration": 0.98,
    "sha256": "4fadaba178ffc913d5160e2f5d7bc59a1ca4598a2e3b364623ff4a6e2dbf63f7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1648,7 +1649,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2eeb356d3e7190",
@@ -1666,7 +1668,7 @@
    "duration": 0.77,
    "sha256": "dc10750c15a647a427de89ec587064e29069eef633ea8f8316a79ad16ec4c5d1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1676,7 +1678,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8bf325276c0ab8",
@@ -1694,7 +1697,7 @@
    "duration": 0.72,
    "sha256": "d27b9c82a8a1694906ba9bfd3853a9d878e6044e23dae426b55ed42d849b9bd8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1704,7 +1707,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9d09578cc60c96",
@@ -1722,7 +1726,7 @@
    "duration": 1.6,
    "sha256": "7fae834a52156cc19da22b9e5db76e7553e9e2b8de1e4ab9e5f0dc19edd727de",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1732,7 +1736,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-14ca2d5b6237c2",
@@ -1750,7 +1755,7 @@
    "duration": 1.65,
    "sha256": "bdbc5182a61a1c99ccc7a68b3f2ce46975b8a7466284c46d51131a3e823bb76c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1760,7 +1765,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-df5688fe4f4a8e",
@@ -1778,7 +1784,7 @@
    "duration": 1.01,
    "sha256": "b3bd65d56785e772171bca7893ad50430d89d557b469fa4d7fdba3df95bd3c1d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1788,7 +1794,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d427648d5023e4",
@@ -1806,7 +1813,7 @@
    "duration": 1.09,
    "sha256": "4e6211382a5cb26213b72a261565bf4d9f8911078ce566e6f431d700237c95ea",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1816,7 +1823,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-f8c57afc38b5f0",
@@ -1834,7 +1842,7 @@
    "duration": 0.76,
    "sha256": "a323d260ccce525aa097e7b78df884df1984b24b6e573b5a69002e2e7106fd49",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1844,7 +1852,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-4ee628bd667291",
@@ -1862,7 +1871,7 @@
    "duration": 1.17,
    "sha256": "8b3ce8ffa5637512655cfae46299fb7b39fc95439bd8bdddcd1fcf634520793a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1872,7 +1881,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8c3ab2cab2a5ff",
@@ -1890,7 +1900,7 @@
    "duration": 1.04,
    "sha256": "49203319e7c914aa9b1a2f118ebfbd414221411958bb246a766b47fa2a2b0a08",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1900,7 +1910,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1be1bd9f799261",
@@ -1918,7 +1929,7 @@
    "duration": 2.27,
    "sha256": "04ee5b61d2f09868340399416cc95e20ff638c3e33c4525bd0a97f1596b409ad",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1928,7 +1939,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a0c80773cb5813",
@@ -1946,7 +1958,7 @@
    "duration": 1.44,
    "sha256": "3a8903e9fcd209590ef752c113b17f5f8479f70525e37747434975b73f1dfb38",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1956,7 +1968,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-bbab30a11afef5",
@@ -1974,7 +1987,7 @@
    "duration": 1.42,
    "sha256": "117277709c415f0691aa777228e0b8ecb7e8e52f9129b17427a9fa4044bb4258",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -1984,7 +1997,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-43da55415830e1",
@@ -2002,7 +2016,7 @@
    "duration": 0.86,
    "sha256": "e9e97a723492fe33653f2b77958bf629ef9bf09f64fb440d14f123526a5dfd18",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2016,7 +2030,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b10 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1a41b38d3eba14",
@@ -2034,7 +2049,7 @@
    "duration": 1.53,
    "sha256": "29d8df7265bb776f6cbee64f8f612b99376f1d37885e355fb37ffdab084b9f85",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2044,7 +2059,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3759acaca9643c",
@@ -2062,7 +2078,7 @@
    "duration": 1.16,
    "sha256": "cb76fa6d1ab01f5f7931927aa83aaa00bcded26ef237cfe7eee124e4f47fc976",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2072,7 +2088,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-420e9fe4228634",
@@ -2090,7 +2107,7 @@
    "duration": 1.32,
    "sha256": "def6d07739f85b8e5e6ebf148f02a12bea0e8a1f6ee335fd47bc9d706297a819",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2100,7 +2117,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-68d84ed0408743",
@@ -2118,7 +2136,7 @@
    "duration": 1.35,
    "sha256": "a89834dd16f7a4dbcd3056f03dd660afeddd7f489c8e1546dae2a3139b0337d8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2128,7 +2146,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b35a2bd0fa62f1",
@@ -2146,7 +2165,7 @@
    "duration": 0.88,
    "sha256": "90d25801cb0867ee3a0fc8692fd803585c9838e2afc4b340633a1995bcb25d43",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2156,7 +2175,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6247755cd19dbe",
@@ -2174,7 +2194,7 @@
    "duration": 1.42,
    "sha256": "c605051136db364b2ad3a7089e14a4c80a5766dda461bb46dc7c6175df797011",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2184,7 +2204,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e4b0d8e66a4293",
@@ -2202,7 +2223,7 @@
    "duration": 1.33,
    "sha256": "937f868aefb75af3e1901d2ea0c4eb93a483c88c84fe1a4daaa62399371578b0",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2212,7 +2233,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8cb589aea3af86",
@@ -2230,7 +2252,7 @@
    "duration": 1.0,
    "sha256": "4dcd7115668139e78d514629a9f6e077807494e40510f834a6c781fa10282b48",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2240,7 +2262,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-def443018134bf",
@@ -2258,7 +2281,7 @@
    "duration": 0.97,
    "sha256": "ddd8fb8093069a1962b697631f6a6866697541dbbe97acd2db99e2e717a6fc06",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2268,7 +2291,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9be894c4ad3ba5",
@@ -2286,7 +2310,7 @@
    "duration": 1.0,
    "sha256": "a481d0ddc653cba35988b2faa04810c34d4c24a4e99291c09d3623b64bfe6fd4",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2296,7 +2320,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-528e4aa251b7db",
@@ -2314,7 +2339,7 @@
    "duration": 1.48,
    "sha256": "210b2b579ce4981aa9f4743dd18126692fd49581b045228790e0bf65653b4c97",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2324,7 +2349,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b7e7ef1b1cc1be",
@@ -2342,7 +2368,7 @@
    "duration": 1.4,
    "sha256": "450ff0092ef8b732eeb1d4d6ced30f7fbc6d897356b88e22fc23033d89c4c921",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2352,7 +2378,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a4fa61b4e1b984",
@@ -2370,7 +2397,7 @@
    "duration": 1.04,
    "sha256": "354a6cfd8321cb42cb7cfe67b7c376b26746bbbc48da28ecf287ebd19a36a640",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2380,7 +2407,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-902db3b70ddefa",
@@ -2398,7 +2426,7 @@
    "duration": 1.44,
    "sha256": "f12581ebe74ccb1b66c3379cab3b9506c8ce1476354c867ec468f38cc802328b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2408,7 +2436,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ae3425c18ac6ce",
@@ -2426,7 +2455,7 @@
    "duration": 1.41,
    "sha256": "8af162499203081a15430012cda3ee2deb086dba4fa51bae42b387185ae17b59",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2436,7 +2465,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b09 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d56dd10b775a66",
@@ -2454,7 +2484,7 @@
    "duration": 1.13,
    "sha256": "a8ba4121d7f774e74910b7b5b68b1ff0b8bf97303ad682787468e120e51cf025",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2464,7 +2494,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c70348eca1f5e3",
@@ -2482,7 +2513,7 @@
    "duration": 1.33,
    "sha256": "4abe8927a8d724564e80019dd9bc0dc369eaf0a517968bc89588e5b0f59eef7e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2492,7 +2523,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3ee27553d0693e",
@@ -2510,7 +2542,7 @@
    "duration": 1.25,
    "sha256": "f24ab2dd6cd8533df28e185066d62e5dcce6f6d8762d65be3848c53aa229d6b9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2520,7 +2552,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-efecb2575270ad",
@@ -2538,7 +2571,7 @@
    "duration": 1.41,
    "sha256": "37c2ece354f62a9d1763502927764e38b770626e95e3669c7aff4c7dc0eb6431",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2548,7 +2581,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-84aca75c6cf191",
@@ -2566,7 +2600,7 @@
    "duration": 1.11,
    "sha256": "a4a67cd1d499fbcad52445baf9ff950ee31101baf7c506818811f4327c336c25",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2576,7 +2610,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-39d104f62cd84d",
@@ -2594,7 +2629,7 @@
    "duration": 1.08,
    "sha256": "ae5047ad81bbe4e1b60227eae42baa78fefd8ceecdd9af35b256121cf6178e68",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2604,7 +2639,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d9d444eab097fa",
@@ -2622,7 +2658,7 @@
    "duration": 0.92,
    "sha256": "a4dc39b911fe687dcabd61edab9c7201e99b348ac90ce4a3b8a5a61b2dd06fbb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2632,7 +2668,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7f9a20e064731b",
@@ -2650,7 +2687,7 @@
    "duration": 1.97,
    "sha256": "76fbb9f4553d96bf0f4d47a3bf68eef30fd07eaf1dc6f67b32f7e81b8c886ce3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2660,7 +2697,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fd00447bbb71e2",
@@ -2678,7 +2716,7 @@
    "duration": 1.58,
    "sha256": "ad924b52794700eb7855a97996e062ee8ec4a002a58fc16d0811636e1b4cae9e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2688,7 +2726,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0d1331f0ab60a3",
@@ -2706,7 +2745,7 @@
    "duration": 1.49,
    "sha256": "7abf33a1351e2730703684d3ba24eaf38a505ca2bbb34f23a870fd67f058e17f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2716,7 +2755,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b9b039e2b372fa",
@@ -2734,7 +2774,7 @@
    "duration": 1.65,
    "sha256": "5b361132b6f5f09a6d65e9a201bf1c57535a35310d36255be7f138e5f98d23c2",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2744,7 +2784,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8107d0329f4431",
@@ -2762,7 +2803,7 @@
    "duration": 1.81,
    "sha256": "0aca2d06bd4b486429a091587c7d400f6038453378b747e0b6882a67f691de7f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2772,7 +2813,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2aa60acde1f4ec",
@@ -2790,7 +2832,7 @@
    "duration": 1.95,
    "sha256": "f805fa1f7156e5dfa2466e8fb475a997290e0393b5f041a9853ad55c4764b6c2",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2800,7 +2842,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1be5c762034ad3",
@@ -2818,7 +2861,7 @@
    "duration": 1.18,
    "sha256": "f393f22ca9bce8de88529c3536f50dbb49adb4224e0643114504193a406312df",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2828,7 +2871,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9d16b83a9de91f",
@@ -2846,7 +2890,7 @@
    "duration": 1.57,
    "sha256": "29427c29af02906c34597cb7dc8c3ffb3a1574c7b4c5369d2b4b7b7316305b9e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2856,7 +2900,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-4a517ca12ad7c1",
@@ -2874,7 +2919,7 @@
    "duration": 1.65,
    "sha256": "7326376e9d4987e4e8b52554bf7186e5b50faf002cca0edfe5777ed2c2c608a0",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2884,7 +2929,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-83e1bb75999c32",
@@ -2902,7 +2948,7 @@
    "duration": 1.25,
    "sha256": "9417fee5acde7c0a78a3c69ca6439a8f0e7da9a143f31b20bc18aeb1dbc24370",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2912,7 +2958,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9e1aa0ffd71186",
@@ -2930,7 +2977,7 @@
    "duration": 0.77,
    "sha256": "4c7b3d835f5ed70772274ff30d6af02e3a4c1273303c285b2fdbab1f33f9deb8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2940,7 +2987,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-23b227c01593df",
@@ -2958,7 +3006,7 @@
    "duration": 1.33,
    "sha256": "911444a87a9a39ddb89397e90871a493d80333bb562de2096fc9a026a6a25cd2",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2968,7 +3016,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7b56b333f9abe2",
@@ -2986,7 +3035,7 @@
    "duration": 1.45,
    "sha256": "bb27bf2d46265725699801ea151f8ce1b700c3be0685319cd64917d43744a880",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -2996,7 +3045,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d779e299d2d1a7",
@@ -3014,7 +3064,7 @@
    "duration": 1.02,
    "sha256": "3f00e3c19b0fa8a13703eb1eb9726f958f057af2ea67f79b8973adc3371bef90",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3024,7 +3074,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-01e7d62ad94e18",
@@ -3042,7 +3093,7 @@
    "duration": 0.73,
    "sha256": "f3b2b76d90e48bf3dd412acd6df32d1a82cc72864e13953b86b5b6640d844a5c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3052,7 +3103,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-40551b2180166c",
@@ -3070,7 +3122,7 @@
    "duration": 1.34,
    "sha256": "138fa2e99c853f2dda96c0436465a192c21a4fcc01da629b23faeab5afbf15d9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3080,7 +3132,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8b9fb729bb5398",
@@ -3098,7 +3151,7 @@
    "duration": 0.62,
    "sha256": "66e95100f9103bda31b738d443e9b9bea94c2d6fbe7cf7b0058b294124d7ff15",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3108,7 +3161,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b08 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ae59ce44e0e4b8",
@@ -3126,7 +3180,7 @@
    "duration": 0.665,
    "sha256": "dd421de213342e3bf19f86629d02cafc6e994f685d156bbf3f98716162f7487d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3136,7 +3190,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b01 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a4d06f0c9e3ac3",
@@ -3154,7 +3209,7 @@
    "duration": 1.01,
    "sha256": "d89a29b78ad4d000b8db80fff6b4e8029d6b7c3632ab234ab706d1fbcc9aa7e1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "lesson",
@@ -3164,7 +3219,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b01 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-73e4fb8dc0db95",
@@ -3182,7 +3238,7 @@
    "duration": 1.27,
    "sha256": "8d15fe35ba16f537d10688c5ed2b1dbf45bc6c0e56e8ccb4d7e99fe6a88bcdd0",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3192,7 +3248,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b01 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-40749e59c92074",
@@ -3210,7 +3267,7 @@
    "duration": 1.34,
    "sha256": "14ac8a1cd15e429f519c9496f84e061c2bd01bfdd616d9ec7cbf8a24ede9a17c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "grammar",
@@ -3224,7 +3281,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b01 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-03b3565f48c3b2",
@@ -3242,7 +3300,7 @@
    "duration": 1.98,
    "sha256": "903e8e05f83a05f5def7c878a4c69b6dc2d476d86f049c0d557eeadfcfe39137",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "grammar",
@@ -3256,7 +3314,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b01 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0c31b72208a42b",
@@ -3274,7 +3333,7 @@
    "duration": 1.5,
    "sha256": "4e23273717fceee8c41e3baf469392f2832afbe696c644f0d12d6c95f3198c7f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3284,7 +3343,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-36977d3e35a645",
@@ -3302,7 +3362,7 @@
    "duration": 1.5,
    "sha256": "c07f11e2840ba6b35736d026bae2428e33e167bbcd1145c22c11fe4306b6c08f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3312,7 +3372,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b086fd26d7a321",
@@ -3330,7 +3391,7 @@
    "duration": 1.1,
    "sha256": "48e55b000ed58db31575af8c35eeb687ac90c043282e925f9d33e591463430e7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3340,7 +3401,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c2b2431cdba78c",
@@ -3358,7 +3420,7 @@
    "duration": 0.94,
    "sha256": "5e31f81e0512e57f58b0428534ffa6c2710f25a544374664cdb52a4c6b8f096a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3368,7 +3430,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-62f357b79c9485",
@@ -3386,7 +3449,7 @@
    "duration": 1.01,
    "sha256": "23ca35a9bc2509e66aac2df3f3da79dd6f1e3b926953d8cb95eb8dec5a78c9fb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3396,7 +3459,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7e354952fed937",
@@ -3414,7 +3478,7 @@
    "duration": 0.77,
    "sha256": "a7d84a25a7f870665aca68f36708b1be42bc487428f1ec73b2adc6e133f8ff5f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3424,7 +3488,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-987c22769964b4",
@@ -3442,7 +3507,7 @@
    "duration": 1.35,
    "sha256": "7164138ce933ce4268977bbef21db1ea9d6d330c309d0b01d29f353ac93c62e8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3452,7 +3517,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-66ab653f0f8ff4",
@@ -3470,7 +3536,7 @@
    "duration": 1.18,
    "sha256": "50841e247681e2a881e686a3a3ed374bdd8a5c2697e1e7127e92e050d4f5acd9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3480,7 +3546,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8e80e9ba54e4e6",
@@ -3498,7 +3565,7 @@
    "duration": 1.09,
    "sha256": "e2dae16bd95da723b5f2461577b86226672f92bcdf8b8e4c37ea3c357944b9f1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3508,7 +3575,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b95c34187e1e45",
@@ -3526,7 +3594,7 @@
    "duration": 0.85,
    "sha256": "809f710574ecdc3bf70bd60aaf87e2c97877e999e007c242d066fd9a120807e7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3536,7 +3604,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-cbe6a7a766eddb",
@@ -3554,7 +3623,7 @@
    "duration": 1.25,
    "sha256": "d39ff074d04f68607be5f8b22b2218f830a633cfc661b65447b6575d4185122e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3564,7 +3633,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c9999be55c82ca",
@@ -3582,7 +3652,7 @@
    "duration": 1.58,
    "sha256": "1e33d39dca3d9954ebea4f3d81bff002c77b6243b5eb0e5d60a1426e8299d327",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3592,7 +3662,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b11 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b74ef2406b3929",
@@ -3610,7 +3681,7 @@
    "duration": 1.98,
    "sha256": "cc58abbde651609c98af25782ec9536ca8449012c313dcd9038dee816355ea3f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3626,7 +3697,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1027f64e5cfbca",
@@ -3644,7 +3716,7 @@
    "duration": 1.65,
    "sha256": "78a1d6f9d89b5a16740894a447a57df8894291a33c460fb6100b64e6fd75f918",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3660,7 +3732,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-91df919eadf71b",
@@ -3678,7 +3751,7 @@
    "duration": 1.4,
    "sha256": "eadd32656c831f2bab825f003e5ba4a98d104d4b8713630b7b83aab9c8743510",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3694,7 +3767,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3eeb1aba66b410",
@@ -3712,7 +3786,7 @@
    "duration": 2.2,
    "sha256": "c2db067b8dc6539f8738cc74fb51337f557f8f1fc5b67e40ca4f548141a5a764",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3728,7 +3802,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-64944d43258b53",
@@ -3746,7 +3821,7 @@
    "duration": 2.52,
    "sha256": "9de0d18332819d968e8558d2724ef4354467a999ac0f7aafd4ff32608a6df48e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3762,7 +3837,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-189fc3db8dcae3",
@@ -3780,7 +3856,7 @@
    "duration": 2.84,
    "sha256": "15ccef69781f6c61f0ba2ab87cae03964920016ace60ceb323e39ad774b1c1cf",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3796,7 +3872,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-20d844554b6238",
@@ -3814,7 +3891,7 @@
    "duration": 2.6,
    "sha256": "3e7b9681e3059cf58546e647eab6518391233012c1c2c66b9d15bab9a0b90557",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3830,7 +3907,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ee8be92d6ab041",
@@ -3848,7 +3926,7 @@
    "duration": 4.09,
    "sha256": "68e0bf21e13130012aa0c4da907715a98b1b3b49800e9dc35ac863394b78fe8b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3864,7 +3942,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-11ce2cfa416460",
@@ -3882,7 +3961,7 @@
    "duration": 2.6,
    "sha256": "b46fbb9c6f699344f879b550e2b631cc68472ae42e415bdc8040061797cba7d1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3898,7 +3977,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-026745a5595a87",
@@ -3916,7 +3996,7 @@
    "duration": 2.04,
    "sha256": "be85be23e0a840983935857df932a093736e5bfa8d056e14d170232daf736a6f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3932,7 +4012,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d56db229318fc6",
@@ -3950,7 +4031,7 @@
    "duration": 0.84,
    "sha256": "50f3054b7af8fa68b8833ce6682b0d46acdf99e8186efe065523d808a80e9848",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -3966,7 +4047,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8e6101e9623c14",
@@ -3984,7 +4066,7 @@
    "duration": 3.08,
    "sha256": "e0aa3ae59bf561c14224758b8848d2bba0df3a2293b6d171e17c9168aec4f6df",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4000,7 +4082,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-04a5a143a103cb",
@@ -4018,7 +4101,7 @@
    "duration": 2.52,
    "sha256": "d514aa3e2d844f015cb641df2fdb1ed848f4f0218c3b3d61d1ba5080d1ed4c11",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4034,7 +4117,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b644ba0ddad57b",
@@ -4052,7 +4136,7 @@
    "duration": 2.28,
    "sha256": "a99ed11c0c4167d53613aaf2b438a3fee3a27cf3351f9ac43d4fdb09b1dc66f8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4068,7 +4152,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e2b906e8ab8e1b",
@@ -4086,7 +4171,7 @@
    "duration": 3.45,
    "sha256": "03b35c4d99dbdd20f195d78fd0d73466a57758c113e27ca33431ed3702958147",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4102,7 +4187,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a52a2dd277ddd2",
@@ -4120,7 +4206,7 @@
    "duration": 2.77,
    "sha256": "6b929c1f3ac67d5e58edaf336975f2bb026aa33a2d5274418766b410a11ee5ed",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4136,7 +4222,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-57c7663eba97b0",
@@ -4154,7 +4241,7 @@
    "duration": 2.13,
    "sha256": "43893e0b5706a2dc5d735b11b1885161e1ea83beb9c3e62b6748d38e3400cc70",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4170,7 +4257,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-adb41a8a25d4bc",
@@ -4188,7 +4276,7 @@
    "duration": 1.2,
    "sha256": "f83b49cd966df7aabdff18d12584733db562e70a9407d5a436b9e4af96f0c226",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4204,7 +4292,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-10023fcbe0775b",
@@ -4222,7 +4311,7 @@
    "duration": 3.02,
    "sha256": "b380eedfe44d0693d142a0c63954e1ca5b6282955c05e2f4b7b80ba17648a230",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4238,7 +4327,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a88bd01e61968e",
@@ -4256,7 +4346,7 @@
    "duration": 2.73,
    "sha256": "d9180187dd9748c3236a116f787e8330a1e736f08e8d0595b4fe73028ea94eb3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4272,7 +4362,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0add581c84f787",
@@ -4290,7 +4381,7 @@
    "duration": 1.69,
    "sha256": "2c2054ff6e5cc18f6d8b4589cc8c07ae597c6cd047ed1d58a441ade817262770",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4307,7 +4398,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2304e350e333fb",
@@ -4325,7 +4417,7 @@
    "duration": 2.81,
    "sha256": "7a1d91593f0a9660464481297983794851ca9640a79260b0ed55d3e44c87413a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4341,7 +4433,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d3cbef94d2c731",
@@ -4359,7 +4452,7 @@
    "duration": 1.42,
    "sha256": "935ea6fe93b2a0ece9fff6c406e85b1bca160580d9bea2662ddb444c2eaad5a6",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4375,7 +4468,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1aee42d6c471e5",
@@ -4393,7 +4487,7 @@
    "duration": 1.1,
    "sha256": "dee168954946f6ac8f97661c2f018ae5100fdb1a5e8f5f3123458a02b4c74b3d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4409,7 +4503,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1c8cd92329a2a9",
@@ -4427,7 +4522,7 @@
    "duration": 0.93,
    "sha256": "9cce47379064608c52f46dbe70fbff612123b1476d2ab00e707230cda8a106c4",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4443,7 +4538,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0f831ccac340dc",
@@ -4461,7 +4557,7 @@
    "duration": 1.01,
    "sha256": "20aaa2cefbd67dc4817f6538b3e592ed6dbaaf6aa23fed29491c74934afd84b5",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4477,7 +4573,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-110d250e0c70ae",
@@ -4495,7 +4592,7 @@
    "duration": 1.34,
    "sha256": "716fc553b09b777e8e2c400722754398611db5bb425e0de56f8b61d0a1fb326d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4511,7 +4608,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b6197d272b7791",
@@ -4529,7 +4627,7 @@
    "duration": 1.74,
    "sha256": "a01ef665dc4954a5a63efb446e1a0eb4137d84ea6b590e55b9ffcfd1ff77b92b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4545,7 +4643,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d60e806796427c",
@@ -4563,7 +4662,7 @@
    "duration": 1.18,
    "sha256": "f4fb84fe2fbf93602eb70e511721bffefc4c13aad8b66cb830fa206803595c4a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4579,7 +4678,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-130f05facd85a8",
@@ -4597,7 +4697,7 @@
    "duration": 1.3,
    "sha256": "8b2de9c2c1273005d5bc9dcdf45463b35a87de9fcbc52186e26a6f84fe27f3bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4613,7 +4713,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a6c64c09fbb3ae",
@@ -4631,7 +4732,7 @@
    "duration": 1.33,
    "sha256": "115cb4439ce349783f85c8cfaedba8aa8ba4900284a552164e4447b825ef4fbd",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4647,7 +4748,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-df4448dd8b83b2",
@@ -4665,7 +4767,7 @@
    "duration": 1.65,
    "sha256": "8f7692a970f56e73e2049a33032a88ba66409caf40e0db33a31b7d9fdfbad9f3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4681,7 +4783,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b13 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1a474116a92e17",
@@ -4699,7 +4802,7 @@
    "duration": 0.84,
    "sha256": "6a38627f49ac10c8d5b245a0be08d5fd92ec9951ea57e747c3e67dfec59e4556",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4716,7 +4819,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-edfaaf1b239e63",
@@ -4734,7 +4838,7 @@
    "duration": 1.54,
    "sha256": "f4a865e20d64e959f9145ac42592243168626a300678dcd2570be3a824fd2a0c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4750,7 +4854,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a9b964dccc5e7e",
@@ -4768,7 +4873,7 @@
    "duration": 0.94,
    "sha256": "5d8d0d0e70e527c8f8d3086a5e7db23de39e5e2bda5e116e3fd9f8380636d448",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4785,7 +4890,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-812d829fbae7f6",
@@ -4803,7 +4909,7 @@
    "duration": 2.22,
    "sha256": "97e292cd441f359d72a54838cba68ae352735ca19a6876f47042ce0a6b88cf79",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4819,7 +4925,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-05d2e95988e4f2",
@@ -4837,7 +4944,7 @@
    "duration": 2.76,
    "sha256": "a2d3b2914f6961ee81d5266e17151fe373cf850413a4455a92ca838f4bab0fb2",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4853,7 +4960,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-267cb60fee528b",
@@ -4871,7 +4979,7 @@
    "duration": 1.56,
    "sha256": "152bdc58f2000a619eed3b2d9c93407fd1db1fe6e7a91a07a251eae463d43173",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4887,7 +4995,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d7384bfff6d326",
@@ -4905,7 +5014,7 @@
    "duration": 1.83,
    "sha256": "867886f100e78d2ca6224e9a8ad2f79de8181c300ca960e9f31d15c7886b4e73",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4921,7 +5030,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8b0c2947a1d1f9",
@@ -4939,7 +5049,7 @@
    "duration": 1.72,
    "sha256": "2f7c3af313a6235b3d00880431bb7cb8f292b8fd338db736c6449b2f203625cf",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4955,7 +5065,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1b2fe140e8cc2d",
@@ -4973,7 +5084,7 @@
    "duration": 1.88,
    "sha256": "5c1f6a579b9f109ea4d53771d16272087519f1fc0e4941ec9d09c686fb662a35",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -4989,7 +5100,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0a8a5a6a9dc5f2",
@@ -5007,7 +5119,7 @@
    "duration": 1.35,
    "sha256": "a89834dd16f7a4dbcd3056f03dd660afeddd7f489c8e1546dae2a3139b0337d8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5023,7 +5135,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a3de34e386e3d8",
@@ -5041,7 +5154,7 @@
    "duration": 1.53,
    "sha256": "e6329d2da53fd2fa98c69d2526e7eba8620de176be8cc55606fd1593c31fe7a5",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5057,7 +5170,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9708a29d34ce1e",
@@ -5075,7 +5189,7 @@
    "duration": 2.22,
    "sha256": "89fbcd3f9d59e91453974115c06e82b7ba760628b715c542b55071eb4c600828",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5091,7 +5205,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-740ee27aaa181f",
@@ -5109,7 +5224,7 @@
    "duration": 1.49,
    "sha256": "8869716e1d61bbb68901877fa902e56cbda8b751dd400a703120957aa63ba85a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5765,7 +5880,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fedfd853846eaf",
@@ -5783,7 +5899,7 @@
    "duration": 1.34,
    "sha256": "f7c0dde983d312535d211fbd93ffe32c018fd5f783e4399c4017af80c5fc8770",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5824,7 +5940,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-70c08ed047043f",
@@ -5842,7 +5959,7 @@
    "duration": 1.26,
    "sha256": "d296b6bf01090fbaa8a02ddb2ee70d6485338150e017a215d9d49a155d99a33e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5883,7 +6000,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b03 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8fe57b0fc5c261",
@@ -5901,7 +6019,7 @@
    "duration": 1.44,
    "sha256": "dc06b2810126f9a09c345329ec2dd66ef17fd5c8e9217bcb6820938f9c3fc31a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5917,7 +6035,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b02 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-44b22f93b2ab5f",
@@ -5935,7 +6054,7 @@
    "duration": 1.15,
    "sha256": "6956e584b1193526a196ac035484dfc59aa6566a979d393415f96c16e739ccae",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5951,7 +6070,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b02 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ae5e0feb864667",
@@ -5969,7 +6089,7 @@
    "duration": 1.02,
    "sha256": "f0ae4b8d44d2960abaad0e9fa46de5dc9f01efe423ad8085a43fad5f709f21f7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -5985,7 +6105,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b02 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a5e9b86b54eee6",
@@ -6003,7 +6124,7 @@
    "duration": 1.53,
    "sha256": "62116cb7d3fcc988ae39d0b42700ef00019ac15e45bf681b711d1b388b7cf4a9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6019,7 +6140,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b02 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-881b8a714e56a8",
@@ -6037,7 +6159,7 @@
    "duration": 1.32,
    "sha256": "63c4a5714abbaffb5163123d073253b100c67a2d6e9a060325591f2011f39dd5",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6053,7 +6175,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b02 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-045d967d9c5130",
@@ -6071,7 +6194,7 @@
    "duration": 0.71,
    "sha256": "f03ee70f3ebdcd320820e585ba0b5554c0962206771301f0d41dd329f9dd7d1b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6081,7 +6204,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e306ff111f7cab",
@@ -6099,7 +6223,7 @@
    "duration": 1.17,
    "sha256": "e5be578fb2e70e6d020438a330ba696bb6a9e2505c2cb5498384a91c20e59afb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6109,7 +6233,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-379622eddafaf1",
@@ -6127,7 +6252,7 @@
    "duration": 1.19,
    "sha256": "64ae7343e2e01c75263dd6b533143d3e14a05339e9882875d00336a79b25798d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6137,7 +6262,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-571f887f5c74b5",
@@ -6155,7 +6281,7 @@
    "duration": 1.65,
    "sha256": "018bd8cd73c6c1b3c52c5d1dea9f5d139783ebff8708bc7ed321e1bffd6526b8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6165,7 +6291,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8ad09402ad0bc3",
@@ -6183,7 +6310,7 @@
    "duration": 1.01,
    "sha256": "f99406a4383bda097dccc2f0f4caefd2cb705d33b558d99750458d7f3e597b30",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6193,7 +6320,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ac722b57c125c8",
@@ -6211,7 +6339,7 @@
    "duration": 1.02,
    "sha256": "d58a508773e32790b16ae02f7345c4b728000f8a1133ef4fb2c5405c74b5911b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6221,7 +6349,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1b6f89bd63acb2",
@@ -6239,7 +6368,7 @@
    "duration": 1.39,
    "sha256": "1bc709ca1448cd6902b5ebbbbcc2dd683e8dbcaf5ccf3164c067b08fd7e6b5ee",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6249,7 +6378,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7021b9ac67558f",
@@ -6267,7 +6397,7 @@
    "duration": 1.09,
    "sha256": "e98ee7ae8bae54abecffa3586e9fa7ea9d517595f628c11a03cd6c1820f9944b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6277,7 +6407,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-5dadd3544e446d",
@@ -6295,7 +6426,7 @@
    "duration": 1.0,
    "sha256": "b1c5b651314524dcb775cbf827b9ba59b641ef5a7793db92f97b2ddc52db056f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6305,7 +6436,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-971a27cb285db3",
@@ -6323,7 +6455,7 @@
    "duration": 0.77,
    "sha256": "0e3849badcc9cca6405f9de48bd0399951d7e2c398ede3894a966fc134416383",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6333,7 +6465,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2d7c017a3f8a33",
@@ -6351,7 +6484,7 @@
    "duration": 1.26,
    "sha256": "0faadd967e53f03916481375dc4b472cbee1b3a6aeb653a8d7ead798f745a789",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6367,7 +6500,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b12 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e16938f7b081c4",
@@ -6385,7 +6519,7 @@
    "duration": 1.0,
    "sha256": "69c745bf8dad6934c87de96fd17bf8ee1730206e67f92581ac1b03d741d3fa97",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6395,7 +6529,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7e118da7b90e37",
@@ -6413,7 +6548,7 @@
    "duration": 1.12,
    "sha256": "d541a9d36a7c42de7adef5ae4602a832d0bb6972160fed5d46c5be988c0b3ee8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6423,7 +6558,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-dc2c65d6ddf04a",
@@ -6441,7 +6577,7 @@
    "duration": 1.17,
    "sha256": "05235f7e44e4a7b5e2ca89d7516029228fff36284fa2105bfe6906207655efa7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6451,7 +6587,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c49584346365df",
@@ -6469,7 +6606,7 @@
    "duration": 1.33,
    "sha256": "9572de42e1e40a12f90f4286ac2b0ee6f70cba6987c10465813683ecee797562",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6479,7 +6616,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-07d5bcfc195d92",
@@ -6497,7 +6635,7 @@
    "duration": 0.61,
    "sha256": "73b4a2a0b896391dfcd1f46f417a4f5e5afdbf6dbd13aced9a75462d9c97ef84",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6507,7 +6645,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-5a9fa17359340d",
@@ -6525,7 +6664,7 @@
    "duration": 1.29,
    "sha256": "ba3d6abb00341876a240cfd44bf3c80fa531b1c46404fc9088026aa049725b95",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6535,7 +6674,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7eccb8306f8a3a",
@@ -6553,7 +6693,7 @@
    "duration": 0.86,
    "sha256": "0bd09f0672a30e91e863c5d2240e770fdd987185937238587865aeb23b794315",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6563,7 +6703,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d235d4296c67ae",
@@ -6581,7 +6722,7 @@
    "duration": 1.42,
    "sha256": "a5d391c64fab735ab445a45891b0469b46def85085b99a71f73c8e6e599a8adc",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6591,7 +6732,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b07 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8a092df11671b9",
@@ -6609,7 +6751,7 @@
    "duration": 0.52,
    "sha256": "010d1f0452bf5ab3a8cec2cb46046d2f8353a4ac1d30b96d3bac7a742762ebb7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6619,7 +6761,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b06 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7aa65406b63b55",
@@ -6637,7 +6780,7 @@
    "duration": 0.8,
    "sha256": "42d710483aba3377d8e322ddbed67dbd232490bc62fe731ed5f5af22d3f49609",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6647,7 +6790,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b06 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2a697007d76c7a",
@@ -6665,7 +6809,7 @@
    "duration": 0.76,
    "sha256": "61b681cd7a1d88f90410a292d80250b7b1da7446056497b2f726d00d7f76e346",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6675,7 +6819,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b06 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-01e80e29f1e3ac",
@@ -6693,7 +6838,7 @@
    "duration": 1.05,
    "sha256": "2fa7039add7a27d2954f2b654db84c4173acbe434d1cac40ce3f1bee0d3c116d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6703,7 +6848,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b06 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2c07ece50bf807",
@@ -6721,7 +6867,7 @@
    "duration": 3.73,
    "sha256": "974de4bcb082d3da6f028dac90896a8abc67b91f88da72dbb24f2618874f11b4",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6748,7 +6894,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b16 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-76aa35ad4e676a",
@@ -6766,7 +6913,7 @@
    "duration": 0.85,
    "sha256": "b7d1c837541164c09ebb1a7401cb685777ebe699267a871530aa92b99cc5bc44",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6782,7 +6929,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ef950583126f12",
@@ -6800,7 +6948,7 @@
    "duration": 1.26,
    "sha256": "45d932a83361c61a76eb3663bca931707e7df52a228f990c41395454744f1ea4",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6816,7 +6964,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d4da4ab06db123",
@@ -6834,7 +6983,7 @@
    "duration": 1.32,
    "sha256": "dbcc2477aafc31859319a463f72476e07c280fec1f72c1bde7aa84989b93c7bf",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6850,7 +6999,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9b06ae71d2944b",
@@ -6868,7 +7018,7 @@
    "duration": 3.96,
    "sha256": "f7b72760d6af445edd1dd0ea362aed6681dc6f84aaf121ad794b92b0a044cc01",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6884,7 +7034,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ba773126bdeec3",
@@ -6902,7 +7053,7 @@
    "duration": 2.29,
    "sha256": "b83a8930ff8a508005a8ad3742a3fb805c38e9062b0077c6376ab5dab40103d4",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6918,7 +7069,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a7c1bce432225c",
@@ -6936,7 +7088,7 @@
    "duration": 1.93,
    "sha256": "26e70a8d0daa4b4fca7407a59667d3fea77913abfb6ffa7f85e2c74178c589bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6952,7 +7104,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-276fcf5ba2e905",
@@ -6970,7 +7123,7 @@
    "duration": 1.86,
    "sha256": "0cb6df2cec84c0e9e4b8dbb7b0842906d00f919e4d5596402f9ea29763a427a8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -6986,7 +7139,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d4a6b214b973f9",
@@ -7004,7 +7158,7 @@
    "duration": 2.68,
    "sha256": "aba8f6762f475f839632d3f155dc986a72c8623a2ca24aba1d8c13e1cd70cc53",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7020,7 +7174,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ec0fefc1d09b78",
@@ -7038,7 +7193,7 @@
    "duration": 2.33,
    "sha256": "134d2766f9c9029472d786d6c96dc5268d0c2118a290892b1d22e364061548f1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7054,7 +7209,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-39eb2dbae25217",
@@ -7072,7 +7228,7 @@
    "duration": 2.52,
    "sha256": "a78403d362a50c27a580273f6847e31fa69b60f7797e9a355295a55b6f17226d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7088,7 +7244,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0f52cef8776fe1",
@@ -7106,7 +7263,7 @@
    "duration": 2.77,
    "sha256": "3dde087d1d6e2166c1108dcbb2f7c5ca0ab5f0ffff49d94556123ac441bf72f6",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7122,7 +7279,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d886de3ddbfca0",
@@ -7140,7 +7298,7 @@
    "duration": 2.69,
    "sha256": "50133cf6ac2e2b04a88e2254facb5dc52f836d4fb7afbeb10b802c8fcade1b82",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7156,7 +7314,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-4c6e1fc9afa3a5",
@@ -7174,7 +7333,7 @@
    "duration": 1.09,
    "sha256": "84f6dd29444c08886b20c38e85caeed06aa0d89166ace49dd8fe56ce2179c74e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7190,7 +7349,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-84befcd373952a",
@@ -7208,7 +7368,7 @@
    "duration": 2.04,
    "sha256": "e61b864e1da5b39cc212d78c6693327994e045950421b981b3c8a87780687ff9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7224,7 +7384,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-085945e4d8e054",
@@ -7242,7 +7403,7 @@
    "duration": 1.32,
    "sha256": "f6d40a1694a26afdc8b95ad9b7b9fbb2a6dbefee89cec8c73ee30a33bf353f29",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7258,7 +7419,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a4ce78cfa771ee",
@@ -7276,7 +7438,7 @@
    "duration": 1.08,
    "sha256": "65b1af62e04b6b515bfcd573a07d6e0a39b2d9a6bb05f29f8ff7a596f9da836d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7292,7 +7454,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ae4dbc98c7c1c9",
@@ -7310,7 +7473,7 @@
    "duration": 1.17,
    "sha256": "f67f09d7291c558312eb6315e054e66c3cdbd6b6939fd05f886b249601bf97a3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7326,7 +7489,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-96e996c2956b0c",
@@ -7344,7 +7508,7 @@
    "duration": 1.5,
    "sha256": "c89712cf8811a6be9d5ea8d29ed3d67ab35f1b1c6c8c28c9ec54346795d699fc",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7360,7 +7524,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3c79fa43bc19e8",
@@ -7378,7 +7543,7 @@
    "duration": 1.41,
    "sha256": "b02ac4d749ed5790dc978670cfcdf45550e900fd159eccd1a667414522f35d5d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7394,7 +7559,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7cd1a349ba059d",
@@ -7412,7 +7578,7 @@
    "duration": 1.82,
    "sha256": "c2761d0dcf55c2bfc06c50b73152e9676ba6ed48e5611e159f96f3422fdd1047",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7428,7 +7594,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c88a632736b272",
@@ -7446,7 +7613,7 @@
    "duration": 2.69,
    "sha256": "e95895f9f350585ad49bac3921bfe760340aabbd08032888a170e0ccf4fe2790",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7462,7 +7629,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-642f415f0234f8",
@@ -7480,7 +7648,7 @@
    "duration": 2.21,
    "sha256": "8e6c313bd9b074d5b878b586d985b86350278ea5ab7a8c095ff1a134865023b6",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7496,7 +7664,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-19cdd5ccb9ca48",
@@ -7514,7 +7683,7 @@
    "duration": 2.27,
    "sha256": "2d1fade3148f1c9799c7abfde9681f12889cb22dac037c37bfa8f51ffdd4cdbf",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7530,7 +7699,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-27f9c3feec6f97",
@@ -7548,7 +7718,7 @@
    "duration": 2.3,
    "sha256": "fecc13d68c5c351de81436eb9666f3bd70cb8b426b10f5fe4b8ba9bc23bf2778",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7564,7 +7734,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-90fd36bd7729ba",
@@ -7582,7 +7753,7 @@
    "duration": 1.82,
    "sha256": "377521d76d406009d1edd0e73df364e847b605204dd6a7606c883404f401ff62",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7598,7 +7769,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-bbb9b893da1933",
@@ -7616,7 +7788,7 @@
    "duration": 1.98,
    "sha256": "eeddef1983893749594ed801359c6bcb79039461b32fd7e689de862231c95570",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7632,7 +7804,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-5b2d1597f379ee",
@@ -7650,7 +7823,7 @@
    "duration": 2.38,
    "sha256": "5c0cd5e4aab1b0f4abd0497348ebf535777a9af9a8f9a28c6e53f3bef3b0d4aa",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7666,7 +7839,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2e969409bbd1e1",
@@ -7684,7 +7858,7 @@
    "duration": 2.57,
    "sha256": "fcf29923f7ff234ad11d3bfcbd6af9570a7a2efd32b8f85b9eb60ad7a912afc5",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7700,7 +7874,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0053c987c7e946",
@@ -7718,7 +7893,7 @@
    "duration": 1.81,
    "sha256": "c04ceb957c8b896296af9edf813988d99a711bb42dd1b3b8a451bdb4444b2dfe",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7734,7 +7909,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b14 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-4a276166799e74",
@@ -7752,7 +7928,7 @@
    "duration": 1.2,
    "sha256": "0101852055a304947bf10e4eb4ac83714b5922b3f7704d39cf7140af569bb512",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7762,7 +7938,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b0dd7348bf815d",
@@ -7780,7 +7957,7 @@
    "duration": 1.28,
    "sha256": "20160e9821684d051084b7be34230c8b8696b33c06adde15f934dfb191a09291",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7790,7 +7967,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a9acf256bddbf5",
@@ -7808,7 +7986,7 @@
    "duration": 1.44,
    "sha256": "3c3079743f4bb55d821a11de9d0ce1946d793120666fb6d980d723e0f76dacb1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7818,7 +7996,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c2efdd718ccabe",
@@ -7836,7 +8015,7 @@
    "duration": 1.09,
    "sha256": "3829c966ce34c2b36fb4d70ab9fa5f9b17253c901db7dc94af97d94dda94059f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7846,7 +8025,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c8273af09af9ca",
@@ -7864,7 +8044,7 @@
    "duration": 0.93,
    "sha256": "047a53a8031c5cc8411ca8133d78d8da661088c9b8dfdac42135b96516d16635",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7874,7 +8054,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ab35f803c952a6",
@@ -7892,7 +8073,7 @@
    "duration": 0.85,
    "sha256": "fece98c2be951e671fe52915a17d3c1a8ba515c6891f13e9478038bf9ff099ff",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7902,7 +8083,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-507fe4fcc45387",
@@ -7920,7 +8102,7 @@
    "duration": 0.85,
    "sha256": "9b4a4d835ace3eb082efacf46b3961d6e7d0d3a361a91beffab65ee1da426032",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7930,7 +8112,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0ea59d10776353",
@@ -7948,7 +8131,7 @@
    "duration": 1.33,
    "sha256": "5076f8ab7169d1075d28153f0cffd781aaadfa658ccb8df49b755618fa94fc9d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7958,7 +8141,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b04 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ead2102be96f16",
@@ -7976,7 +8160,7 @@
    "duration": 0.79,
    "sha256": "4c47a5bbf324d7cbe5ca150d904e5d1d38f4585311ee3223f0b844e490264ecf",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -7986,7 +8170,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-97319e806fe13e",
@@ -8004,7 +8189,7 @@
    "duration": 1.09,
    "sha256": "40467056c23c393188b02c32003bcda04786c8269157bf3b36b2ef49fb3eab25",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8014,7 +8199,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3b0fbfaea11301",
@@ -8032,7 +8218,7 @@
    "duration": 0.76,
    "sha256": "0ec9aa765d69aa7eb98ff9ddf4091ec10199eae1f5365634cb46cb460d6a1797",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8042,7 +8228,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-75085092351f40",
@@ -8060,7 +8247,7 @@
    "duration": 1.09,
    "sha256": "4e138fa4a0ac871901d36b2bdff6a9dafe1a204756fd3d5fc6fcc1e37f1c0e65",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8070,7 +8257,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e10d67d6b3150b",
@@ -8088,7 +8276,7 @@
    "duration": 1.0,
    "sha256": "fce0edcc60cba21e9178a49f44daf1c8579060c5e3b6ebb81f5042ecd2bc9184",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8098,7 +8286,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6dc95700838765",
@@ -8116,7 +8305,7 @@
    "duration": 1.2,
    "sha256": "96ffe8e8eaf4c23b00c318337b1ed77219cd7ea1ba5cd2208698d4d366b40d78",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8126,7 +8315,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-066002327d0dd4",
@@ -8144,7 +8334,7 @@
    "duration": 0.77,
    "sha256": "dee7e25434304c28fb3176d32025757bc5fa29e630ca8f038378dea1c1f58568",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8154,7 +8344,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-bc3fe76b356a49",
@@ -8172,7 +8363,7 @@
    "duration": 0.77,
    "sha256": "f53b90a8c43b2cefd127fe34b2fee9cebf3fea67aee25df85e48934a60741b78",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8182,7 +8373,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d7f1a960bf608d",
@@ -8200,7 +8392,7 @@
    "duration": 1.1,
    "sha256": "145e8ebf91a9bdc3f3abd4fe2340f6277afc2ed241afd7924bafe6dad62313f8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8210,7 +8402,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex educational batch b05 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c9557c87d15c0e",
@@ -8228,7 +8421,7 @@
    "duration": 1.95,
    "sha256": "3e3a4357bad35de5790dbc9d5875f71a593b54db18fcd7e401052b0de4690a91",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8245,7 +8438,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b15 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3fda79fbe7aa12",
@@ -8263,7 +8457,7 @@
    "duration": 2.95,
    "sha256": "ea5da207305178a59fa20f464d36b961addaa6bdf8ff5f2e3d45d564f124cef5",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8279,7 +8473,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b15 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-819f07ab9af7ec",
@@ -8297,7 +8492,7 @@
    "duration": 1.71,
    "sha256": "88e7414c2256db2f67fceeb8d1b5f120e6b305a9c1b387a7b90372f9b01dc1d7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8314,7 +8509,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b15 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b7bec8873200ad",
@@ -8332,7 +8528,7 @@
    "duration": 1.09,
    "sha256": "76272a58e36899f04f5cea53d6b08347283d2e981852ffbe8a41f720ffa1cf1f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8349,7 +8545,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b15 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-cb6240915a2a2f",
@@ -8367,7 +8564,7 @@
    "duration": 3.26,
    "sha256": "f59b4295cd91991e42a7c2f68223edce1c8d516235417341052afcb6a39de1ea",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8383,7 +8580,8 @@
    ],
    "edu": true,
    "source": "Codex educational batch b15 (onset screen negative; listening review pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8ec9aa13abfe28",
@@ -8401,7 +8599,7 @@
    "duration": 1.94,
    "sha256": "4bd0b736c88ec143154422451f4cb0afb8a7340584745f9e43781a291fddb3d9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8417,7 +8615,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (confirmed_by_chris; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6c1ac01e260720",
@@ -8435,7 +8634,7 @@
    "duration": 1.25,
    "sha256": "c206f6c5f5e8854064bb744b268d8c0bc82f7643f11a21e9675b95a1039fa29a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8451,7 +8650,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (confirmed_by_chris; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1f38a3a0478abb",
@@ -8469,7 +8669,7 @@
    "duration": 2.08,
    "sha256": "732859f3b2d6d83da862ee3a1c7accdb145508764262552b6d8dd2bb06d20a4d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8485,7 +8685,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-81fd1c3d787c2d",
@@ -8503,7 +8704,7 @@
    "duration": 0.57,
    "sha256": "f48830f52edf6d496928d9d18f85821adcc6406c9f12e7d05d4274e098c90366",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8513,7 +8714,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-f19c361c61bd91",
@@ -8531,7 +8733,7 @@
    "duration": 1.55,
    "sha256": "1debb3e60009bd71f9d4426319dafedebdddfe83f47b4db6d77fc4a3f1df6d54",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8547,7 +8749,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6dba8901f4ac27",
@@ -8565,7 +8768,7 @@
    "duration": 1.05,
    "sha256": "24cd66716d2a5c56127beb6056d5b764782918af000bbfbe499a0112a9cf95eb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8575,7 +8778,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0c1b42d0d8605f",
@@ -8593,7 +8797,7 @@
    "duration": 0.95,
    "sha256": "5897bd6b028ef16c3777d02d89ebec39167a833759a94853785cb7df66d1dc82",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8603,7 +8807,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6574091845f49e",
@@ -8621,7 +8826,7 @@
    "duration": 0.81,
    "sha256": "dafe9cfb6a9c1d9f56d0ac49126b0e132e0f3b21782b4f72299abefcf4b95d84",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8631,7 +8836,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8a98aa1ce719e1",
@@ -8649,7 +8855,7 @@
    "duration": 1.06,
    "sha256": "a4ce0f947f9c47c5ffee03149048afcc35b03db0348f885223b8e54d62735530",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8659,7 +8865,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ea6a8b532f2602",
@@ -8677,7 +8884,7 @@
    "duration": 1.29,
    "sha256": "b6daab358aec2620f36617eb79c056e10ab29f9df0f060d59a6f89b68de52280",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8687,7 +8894,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d487f5fedc0683",
@@ -8705,7 +8913,7 @@
    "duration": 0.66,
    "sha256": "8c826e3d85a91ab27acd39fc0cbc62339f0aa6c9e5bef6d1c0cc52b656369e00",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8715,7 +8923,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-716dfba76a5570",
@@ -8733,7 +8942,7 @@
    "duration": 1.39,
    "sha256": "b30bb2e045ad0e2e80528eb825e06fae6d2f935683b3a1bd5bf24d7c0f8bba66",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8743,7 +8952,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ee6224aee39217",
@@ -8761,7 +8971,7 @@
    "duration": 0.78,
    "sha256": "57c5edf8c4459ddd1909ad78d7c7b21372768b9f82ce2952fbfe257bab4a14b2",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8771,7 +8981,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d6570f89673dc9",
@@ -8789,7 +9000,7 @@
    "duration": 0.76,
    "sha256": "f27ea75d018346ec7a834b4f99dbaaffc09436486dcc1cd8106e409c3a5ca6c7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8799,7 +9010,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-34da1ffbed2b52",
@@ -8817,7 +9029,7 @@
    "duration": 2.56,
    "sha256": "c2e6b5c420288fa221c85f5bb36494003b7276b7e2befd427b56e3cc78b3f18b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8833,7 +9045,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-87886819094a18",
@@ -8851,7 +9064,7 @@
    "duration": 2.16,
    "sha256": "036b5d7d729ac7709bbf04cfd1d0fa7e0367f1f149a907322b10dbe5272f3acc",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8867,7 +9080,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9a5809aee62a94",
@@ -8885,7 +9099,7 @@
    "duration": 0.97,
    "sha256": "bf22f543b11fba07c2ff5dd904db6b48d03c0cf8ab8283f989285aec39ea3067",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8901,7 +9115,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-07c6da01d02065",
@@ -8919,7 +9134,7 @@
    "duration": 2.59,
    "sha256": "dd93081bf3b3940cdab128b7d3982d09013b8b33ce42cb6bcfdad9bfb721425c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8935,7 +9150,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3c6543f630afd8",
@@ -8953,7 +9169,7 @@
    "duration": 0.9,
    "sha256": "79f2a30373d0d7b12819398e6bde69b3ea3fd0e7db72f63b8d9b83f750032bdd",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8969,7 +9185,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-49ca192686836b",
@@ -8987,7 +9204,7 @@
    "duration": 0.59,
    "sha256": "e0cb7c75706bf1b0d9a193ca2b61a2052bcd40f752153c52e005ac49ca93b705",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -8997,7 +9214,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-4bd38334e1af57",
@@ -9015,7 +9233,7 @@
    "duration": 0.84,
    "sha256": "558a43b394043171e014d4f8fcea721568545306f89d08a71600306a568d28f8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9025,7 +9243,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-18a39060824705",
@@ -9043,7 +9262,7 @@
    "duration": 0.63,
    "sha256": "4ad313e6cffe621cdae4e7994502562c31e3f45e0b2de47c6b568e00f757b3af",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9053,7 +9272,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-75fd062d807b56",
@@ -9071,7 +9291,7 @@
    "duration": 1.06,
    "sha256": "942a2959fe2e351ca51f08e4d56947445c6b225f9a9e8d9651dadf2666f4750b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9081,7 +9301,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-346aeff5c2dba1",
@@ -9099,7 +9320,7 @@
    "duration": 0.82,
    "sha256": "f03a905cd9a1b144d2088d37132567e99476e706409266b1543d76c3d899879a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9109,7 +9330,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ec5edc3ab63b06",
@@ -9127,7 +9349,7 @@
    "duration": 0.96,
    "sha256": "0ed4b2c5355652348e861f2bb4ca7def3eeefff2690932fdbbcdcd346a73254c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9137,7 +9359,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a9b3442904ba0b",
@@ -9155,7 +9378,7 @@
    "duration": 0.98,
    "sha256": "804d4fc8ee913f4fd4973c333c6d448419e2e2996b115eda0cc56137eec42f68",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9165,7 +9388,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a3edd7ccf749f2",
@@ -9183,7 +9407,7 @@
    "duration": 1.3,
    "sha256": "196a7200cf7347ca13349983eb636003e61af3905200ad615306e59e6e232da1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "grammar",
@@ -9197,7 +9421,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2bd8df6911d9c3",
@@ -9215,7 +9440,7 @@
    "duration": 1.14,
    "sha256": "d6879c477e6d9470e9120382bd35d5bdbf3752452599f4cb85488d5b51e73bb4",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9231,7 +9456,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3fb288fd84ed8a",
@@ -9249,7 +9475,7 @@
    "duration": 2.82,
    "sha256": "e8d208b742e1baaafe2475448c26e78b901d9bf68e0a7b685033ece1da418f30",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9265,7 +9491,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-dd4b59b9cd741c",
@@ -9283,7 +9510,7 @@
    "duration": 4.66,
    "sha256": "e68cdf75f752f90eb6251ca687e61c36665ba235e3841ea89413e576c892a6de",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9299,7 +9526,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2d3327cf63801c",
@@ -9317,7 +9545,7 @@
    "duration": 4.84,
    "sha256": "5cd7bb3467da638f224286f40b6ce57c7215bb84ec595ab38a6aedaaace12be9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9333,7 +9561,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (acoustic_review_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-773db233ebbdf7",
@@ -9351,7 +9580,7 @@
    "duration": 0.79,
    "sha256": "a761ce41ad65c4f41d1b88e69991002b25c3091a11e6985d2f90b8ec231ea753",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9369,7 +9598,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6afa9553d8327c",
@@ -9387,7 +9617,7 @@
    "duration": 1.28,
    "sha256": "90adbace8ec291a50624bfe450a84572f8c7f081fecfb88ca2c1face5a1ba771",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9409,7 +9639,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b5eae69f6b1b41",
@@ -9427,7 +9658,7 @@
    "duration": 1.58,
    "sha256": "27cbd1fb69fb2e9bec5d3759670f1fc48f922235ebd28020e0c2a5db00b4ef37",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9443,7 +9674,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-67d0155d057911",
@@ -9461,7 +9693,7 @@
    "duration": 1.81,
    "sha256": "8007dd4ee7d2c01b7edaf324a0cc01d4863a150ea364927d0dabe45c622af97a",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9477,7 +9709,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6fd7f4f7c68781",
@@ -9495,7 +9728,7 @@
    "duration": 0.74,
    "sha256": "0de974fac754f14f4adf49ee74dea209fe0ad418f091a9b1c672ba25b15f4e26",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9511,7 +9744,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-91d8c7018e1722",
@@ -9529,7 +9763,7 @@
    "duration": 1.36,
    "sha256": "b21c327599bc5f9d0046aca676f476efe5a1866ddb1638b9122fa9b519eae53c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9545,7 +9779,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b0934ad5bc6c4d",
@@ -9563,7 +9798,7 @@
    "duration": 1.41,
    "sha256": "48705abbb6110b92615f7a0a2b5953300bd0ecf6e196025e062d4b0f6ac69740",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9579,7 +9814,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-abb37caf2ffa4e",
@@ -9597,7 +9833,7 @@
    "duration": 0.98,
    "sha256": "f63a782c136f5d0f8593a197936aceddad8b3372e8488afb41ccad3716038762",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9613,7 +9849,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d007bb7d2a4928",
@@ -9631,7 +9868,7 @@
    "duration": 0.72,
    "sha256": "5cf7fd14a9937814bf6fbb43e7624f50f2560a3bec7b1e35c3d06c26cee887cb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9647,7 +9884,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-283cbe8530cab0",
@@ -9665,7 +9903,7 @@
    "duration": 0.66,
    "sha256": "9e317494a29e7f3c0a2d725c3be5144841931eb711c605f205d1a52ec7c95f66",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9681,7 +9919,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9542078d6b427f",
@@ -9699,7 +9938,7 @@
    "duration": 0.92,
    "sha256": "0d12570389f80ea162fc30d48e7e1cdf0caaba2b7b2676c378e8ddf021dce51c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9709,7 +9948,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fbc6f502cbad08",
@@ -9727,7 +9967,7 @@
    "duration": 0.97,
    "sha256": "67373da05377aff58e2c7f9c40a5081cb647bd12fad8cae99ea568448f3e4d28",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9737,7 +9977,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a2e6a470ed913c",
@@ -9755,7 +9996,7 @@
    "duration": 0.56,
    "sha256": "abc8384bcea0793b5fe6b5a8fab4793ffb3273eba1847fd278b55594e6d20f3f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9765,7 +10006,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fe2c3e12ec2d02",
@@ -9783,7 +10025,7 @@
    "duration": 0.61,
    "sha256": "5a968fe2627aa62c367d1bc1ddd6541ceb6841748f96c2eccb097f9046814ff2",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9793,7 +10035,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2f529e9f8591e2",
@@ -9811,7 +10054,7 @@
    "duration": 0.93,
    "sha256": "b207612b06773d2f40448954d305b5d7f0e9c3e563f3b9809d0d35a9d693d25b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9821,7 +10064,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d48de9cdadcdcb",
@@ -9839,7 +10083,7 @@
    "duration": 0.56,
    "sha256": "e6edb446fd452324e45dc70b5c06e221a656fbb3e811b61755fc5a14daf51484",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9849,7 +10093,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ea5a000c01639c",
@@ -9867,7 +10112,7 @@
    "duration": 0.45,
    "sha256": "e825f48ca42ead2308e9e9568e646c0d55efeee87c32a09e69b4b24df6df57c0",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9877,7 +10122,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-09b53621d10254",
@@ -9895,7 +10141,7 @@
    "duration": 0.67,
    "sha256": "44b502294f60a796e26f2dd8c94c9ca55db17182173311aa4e26e13097112e30",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9905,7 +10151,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-84fb77638b5e90",
@@ -9923,7 +10170,7 @@
    "duration": 1.08,
    "sha256": "0e7889254789284f11f1220197b9e226574f699f8ab3851c09bbe8f080d4fd56",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9933,7 +10180,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-62f4b5625294d9",
@@ -9951,7 +10199,7 @@
    "duration": 0.72,
    "sha256": "82b4c444e7a664b3265580242c63e5169e164d87dd57f5e2350741836759a9d3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9961,7 +10209,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-11a5a1779faae7",
@@ -9979,7 +10228,7 @@
    "duration": 0.74,
    "sha256": "9ae8e90f078d92662c005014dcb3e9aa4714f48c4e8084a883a575473e4df5da",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -9989,7 +10238,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e3622664b9852f",
@@ -10007,7 +10257,7 @@
    "duration": 0.98,
    "sha256": "47fc01f021bba98396e6911ef383e9b905072fbce215318aa722df9164bd091c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10017,7 +10267,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-aefd3c20fc3529",
@@ -10035,7 +10286,7 @@
    "duration": 1.01,
    "sha256": "f445384a4ce692d5330eb0e59e867ee7b12d322a78d93d02c95550bba4ba9912",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10045,7 +10296,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-90494a0b5d27ae",
@@ -10063,7 +10315,7 @@
    "duration": 0.95,
    "sha256": "1b65a22b807b7417f43de40aed7fd09b7656d24ba8d000d09d8466032625f7a7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10073,7 +10325,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3fff7d986fb9bd",
@@ -10091,7 +10344,7 @@
    "duration": 1.24,
    "sha256": "b925f1f86800b130c188354ec082519dab23d0153189224c8bd3404daa454e80",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10101,7 +10354,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-4b5e676bcb7a25",
@@ -10119,7 +10373,7 @@
    "duration": 0.69,
    "sha256": "4380b8b7df7b992e15bb535c4ba2927c2662bbcac7a1b3267470540434cabcb9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10129,7 +10383,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fc2a8a6a01a574",
@@ -10147,7 +10402,7 @@
    "duration": 0.66,
    "sha256": "aa5902d9be53ea4ec26ccbfb05771196266776c363f20e2e27f60799218bbf6c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10157,7 +10412,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e0b634534c931f",
@@ -10175,7 +10431,7 @@
    "duration": 0.65,
    "sha256": "ba2b3c44b3b299e8de7dbfb43cdbd35a2692a92611211c2af322db895a05496d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10185,7 +10441,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-b37ac8d4f42647",
@@ -10203,7 +10460,7 @@
    "duration": 0.73,
    "sha256": "cabbe37f710253e7531801e889b976f6db015ff8cc0f71575f8bb923aba58387",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10213,7 +10470,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a0138cee043a31",
@@ -10231,7 +10489,7 @@
    "duration": 0.6,
    "sha256": "b6095be968425858c351f6c070c736fe74499b7d7f6246440eb9064f4783c170",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10241,7 +10499,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a8b49d2bf8312e",
@@ -10259,7 +10518,7 @@
    "duration": 0.46,
    "sha256": "047fa048fcc167c2ec43307ced2778e57e0e01d65a19428d10127b2903510ad0",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10269,7 +10528,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6ed129de3f7fc7",
@@ -10287,7 +10547,7 @@
    "duration": 0.57,
    "sha256": "0c7223d7bb63e034290efe5dd0199368d612dccee16009e63d52bc5165b31089",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10297,7 +10557,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-064b5876514659",
@@ -10315,7 +10576,7 @@
    "duration": 0.64,
    "sha256": "f196aa934d382189c8d5a71ddfd3f56c9bd43b4bcccf0f718d6e89c67c7ef72e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10325,7 +10586,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6a498c89d499c4",
@@ -10343,7 +10605,7 @@
    "duration": 1.06,
    "sha256": "da4779fe6e13ed116fb0cc6daebaef15b4997c54a221f17f39bade775cbd2cae",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10353,7 +10615,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-9d1bc00355828a",
@@ -10371,7 +10634,7 @@
    "duration": 1.11,
    "sha256": "f835cf60ec6f36d7c1baa96dcfb4eda7c26feeaefdc952653d6cee8bab825f38",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10381,7 +10644,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-3f71d2be3bb190",
@@ -10399,7 +10663,7 @@
    "duration": 0.47,
    "sha256": "f5efcfffe0b8dfb96ec718dfd353014a6b51b6997813e016d9f836bc8bc63b5f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10409,7 +10673,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c0e640fafbd964",
@@ -10427,7 +10692,7 @@
    "duration": 0.99,
    "sha256": "8b15e171653c1a8f17afbe240922027dd7284012884448a3601d1867efea521d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10437,7 +10702,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-340bf50bca26ee",
@@ -10455,7 +10721,7 @@
    "duration": 0.63,
    "sha256": "22442beef2523b117b0ed47f47ddb6949647f7bc079bdd5c9a5ed6fd2773850d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10465,7 +10731,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-2651fd726e6c2b",
@@ -10483,7 +10750,7 @@
    "duration": 1.07,
    "sha256": "396978856f6d8f0f548fdcda1ba9a2692094adcc9ffa3d2550ff5c7e48191b64",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10493,7 +10760,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-89f9f288b62d5b",
@@ -10511,7 +10779,7 @@
    "duration": 0.67,
    "sha256": "d80f2c55a0ab0bdfb4d88b53b45b482235641f9ebb2ad15817c4f30786e0c0af",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10521,7 +10789,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-af63b536e064e3",
@@ -10539,7 +10808,7 @@
    "duration": 1.12,
    "sha256": "2f1981466c6cedad99f1636490d278be4568c46dafd271433974fe875dc084f3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10549,7 +10818,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-aad819d93742c4",
@@ -10567,7 +10837,7 @@
    "duration": 0.58,
    "sha256": "00f5029d1c4d654b18d2181b8d818215f2b99d780179c5eff98c94e81be3fcb1",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10577,7 +10847,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fbb5b4c9597691",
@@ -10595,7 +10866,7 @@
    "duration": 0.62,
    "sha256": "ad91878160541d450e5fc908d1912f8747269c070b93648f4147a57fc0d7ba1e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10605,7 +10876,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8be09e14c6ddcb",
@@ -10623,7 +10895,7 @@
    "duration": 1.07,
    "sha256": "22550b3ec77f2046c1d0f43564d6c911e9b5f2e755ae742d85e2a63a2faec944",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10633,7 +10905,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-5764a7c91c95de",
@@ -10651,7 +10924,7 @@
    "duration": 0.77,
    "sha256": "e451ef37f83abc2b969d1198e0d7cb7730d4cd486b88a1f4a0b3f5aa04462ac7",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10661,7 +10934,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7123a1b32636dc",
@@ -10679,7 +10953,7 @@
    "duration": 0.77,
    "sha256": "ca0cf414bc0004a52420068a8910f22665cf8f6df3aa25017976eb5fb41fc6b5",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10689,7 +10963,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-744a932f9648cb",
@@ -10707,7 +10982,7 @@
    "duration": 1.39,
    "sha256": "82503e6306e7045057a234719cce8f3fcf18c90ff3c6d680a761a9cf0d87482f",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10717,7 +10992,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6d5819232e0db4",
@@ -10735,7 +11011,7 @@
    "duration": 1.23,
    "sha256": "e2c7aabf364e8f26b5d5959800270ae320c8dd1e06737b82346d4343d9356af8",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10745,7 +11021,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-50009134a40ef6",
@@ -10763,7 +11040,7 @@
    "duration": 0.53,
    "sha256": "3d13a4c5df50d2f2f729af2c00ab85c11fdadae27b058bd922314d9c26cbd0e9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10773,7 +11050,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-496b403344946d",
@@ -10791,7 +11069,7 @@
    "duration": 1.03,
    "sha256": "cc5cf648ffb3bbe51094f5919bc6dd930f9118ce6b07bec924192abb2e58fa8c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10801,7 +11079,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-5809ec9ad74ed7",
@@ -10819,7 +11098,7 @@
    "duration": 1.14,
    "sha256": "0498483c4cd070e3577ba27744d9f5016a4a371759f0a3a7aee11b59a4442820",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10829,7 +11108,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c44b7e940dbccc",
@@ -10847,7 +11127,7 @@
    "duration": 0.57,
    "sha256": "a797e963a6574b2b9d447e2d738de9daaa272e7dd928d1a4e83bb83129b090a6",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10857,7 +11137,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-6263c6bf7bfa4e",
@@ -10875,7 +11156,7 @@
    "duration": 0.81,
    "sha256": "86ed2383a5aac41022e4d0a0db2911fd907e90921f266152059a9cfa1b9bb1f9",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10885,7 +11166,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-0164ce9bbe42ed",
@@ -10903,7 +11185,7 @@
    "duration": 0.9,
    "sha256": "63999da1b4f2b3aed977fcc34c27e5b8fecb711c9e649e23e00dc6dc9e24951c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10913,7 +11195,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-8d0a4853d8802a",
@@ -10931,7 +11214,7 @@
    "duration": 0.82,
    "sha256": "0c35f54f0b2530ca633f7fed58b0777fd3d7d638c937d8dada2e36a692d17dab",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10941,7 +11224,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-c27fb3bdb32f8a",
@@ -10959,7 +11243,7 @@
    "duration": 1.02,
    "sha256": "d0c787f7b238c4aab0722f20c5cd13885d8ee2d5d5f12d31c5d47b55263c2271",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10969,7 +11253,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-e05cc473697a5d",
@@ -10987,7 +11272,7 @@
    "duration": 0.73,
    "sha256": "8847ad3adc64441d86893f0b40cf5fce46b7fdaabca63e040854355632474988",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -10997,7 +11282,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-bdde42cfb715d6",
@@ -11015,7 +11301,7 @@
    "duration": 1.03,
    "sha256": "9c598a8cd82802bed1461238d30c9c553a1c4ad348757c2de63c8b49b22b993e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11025,7 +11311,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-14f6af5181c621",
@@ -11043,7 +11330,7 @@
    "duration": 1.05,
    "sha256": "8bc61a286354b1aaf88a357f1010c80393cf0ec3ee8fca124c280b79fbce1d3b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11053,7 +11340,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fb776761687c2a",
@@ -11071,7 +11359,7 @@
    "duration": 0.89,
    "sha256": "01475281e99bed8d87fb1d053ee9c1588546a7296fd2e74953c143b78a25c4ff",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11081,7 +11369,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-4f8c2ab3fdd69b",
@@ -11099,7 +11388,7 @@
    "duration": 1.04,
    "sha256": "f64b53f92db14b1d1e347583e6de37e428984af77cb693ea96ef22c8e97e889d",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11109,7 +11398,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ae2b9f95b2de99",
@@ -11127,7 +11417,7 @@
    "duration": 0.62,
    "sha256": "a7bab4e6ce3ce70146aa8f1ec37043a9d3e1fc9bfd05160ca8d75b4f6dffb797",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11137,7 +11427,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-dfee8387a44d3c",
@@ -11155,7 +11446,7 @@
    "duration": 1.02,
    "sha256": "836cad2ceaa75753985a05fc76a067f62804b42cac8446be25f962fe354b5ee2",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11165,7 +11456,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-040cff45f344d6",
@@ -11183,7 +11475,7 @@
    "duration": 1.15,
    "sha256": "5f0f82e629d99316a93984eda47f1b9a2a08af966b11037864c339e72a0c8b55",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11193,7 +11485,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-195454b15144ec",
@@ -11211,7 +11504,7 @@
    "duration": 1.06,
    "sha256": "2c579d1bbc5d22840a54e4be1cb547fc6bd924b8d8535b66021504932f6faa8e",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11221,7 +11514,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-1473df760eac6c",
@@ -11239,7 +11533,7 @@
    "duration": 1.43,
    "sha256": "a3a87f6d30950aaa21c4848481b5f6c8b2f075e41fff6dbfbe7f252d1b7e7d19",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11249,7 +11543,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-79889976c838c2",
@@ -11267,7 +11562,7 @@
    "duration": 0.67,
    "sha256": "82c3b3d522b7bcdebdd067ae145ef28e8327f1b32dbdd05f6b5d267aa030d06b",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11277,7 +11572,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-d814814cafeb62",
@@ -11295,7 +11591,7 @@
    "duration": 1.06,
    "sha256": "ef81391bf0c78024d8c13f1dead9dfac4eb72985d27de887dba15f40112dc38c",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11305,7 +11601,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-fae20123c363a3",
@@ -11323,7 +11620,7 @@
    "duration": 1.34,
    "sha256": "8bb4c204de22b37687dda57da915114005610431c56e4ee569691e080d3a39a3",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11333,7 +11630,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-a3101857ea9c6e",
@@ -11351,7 +11649,7 @@
    "duration": 0.63,
    "sha256": "3f44b8aa47f7debcd0709d4118d0a7ecd52b7a1297a336e50a6398e6463d3523",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11361,7 +11659,8 @@
    "routes": [],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-108229ac054760",
@@ -11379,7 +11678,7 @@
    "duration": 1.07,
    "sha256": "5ba0d10342ecb5f2c874d686c768a3db353fefb35153d9a9c31ad0d94729a2d5",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11395,7 +11694,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-ac9a276c032e47",
@@ -11413,7 +11713,7 @@
    "duration": 1.68,
    "sha256": "c8e6233bc8fa2888a4f79ba3e0673517db2d0a31a257548201fec12c77b2e681",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11429,7 +11729,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   },
   {
    "id": "edu-7479bb836ba9f7",
@@ -11447,7 +11748,7 @@
    "duration": 2.9,
    "sha256": "66eaeb86941fde89e9db9db5e3884e944bc2d9d694d580d848c5fdb483c5df54",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
+   "status": "approved",
    "targets": [
     {
      "type": "word",
@@ -11463,7 +11764,8 @@
    ],
    "edu": true,
    "source": "Codex onset-review v2 candidate (prior_ordinary_hold; mechanical checks passed, listening pending)",
-   "fallback": "existing playback"
+   "fallback": "existing playback",
+   "approval": "Chris 2026-12-05: review-build default; onset/naturalness refinement pending"
   }
  ],
  "kinds": [

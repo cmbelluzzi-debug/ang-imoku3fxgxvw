@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-root="../../">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1830,6 +1830,8 @@
       }
 
       function speak(text) {
+        /* Chrisler's recording for this exact text first (silent playback); the computer voice is only the fallback. */
+        if (window.AngolonAuthentic && AngolonAuthentic.playEdu(text)) return;
         if (!("speechSynthesis" in window)) {
           showToast("Read-aloud is not available in this browser.");
           return;
@@ -2423,5 +2425,6 @@
     }());
   </script>
 <script src="../../shared/js/homechip.js"></script>
+<script src="../../shared/js/authentic-audio.js"></script>
 </body>
 </html>

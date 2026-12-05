@@ -7,7 +7,11 @@
     for (const k of kids.flat()) if (k!=null) e.append(k.nodeType ? k : document.createTextNode(k)); return e; };
   AP.esc = s => String(s==null?'':s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   AP.studio = () => /^#\/sound(\/|$)/.test(location.hash);
-  AP.playBtn = (src, text, title) => { if (!AP.studio()) return AP.h('span',{hidden:true}); const ok = !AP.audio || !AP.audio.has || AP.audio.has(src, text); const b = AP.h('button',{class:'play'+(ok?'':' soon'),'aria-label':ok?'Listen':'Audio coming soon',title:ok?'Listen':'Audio coming soon / Hang hamarosan'}, ok?'▶':'🔇'); b.dataset.src = src||''; b.onclick = (e)=>{ e.stopPropagation(); AP.audio.play(src, text, title); }; return b; };
+  AP.playBtn = (src, text, title) => { if (!AP.studio()) {
+      /* Outside Sound Lab a Listen button appears only where Chrisler's recording exists for exactly this text (never the computer voice). */
+      const b0 = AP.h('button',{class:'play',hidden:true,'aria-label':'Listen',title:'Listen'}, '▶'); b0.dataset.src = src||''; b0.onclick = (e)=>{ e.stopPropagation(); AP.audio.play(src, text, title); };
+      if (window.AngolonAuthentic && text) AngolonAuthentic.ready().then(() => { if (AngolonAuthentic.hasText(text)) b0.hidden = false; });
+      return b0; } const ok = !AP.audio || !AP.audio.has || AP.audio.has(src, text); const b = AP.h('button',{class:'play'+(ok?'':' soon'),'aria-label':ok?'Listen':'Audio coming soon',title:ok?'Listen':'Audio coming soon / Hang hamarosan'}, ok?'▶':'🔇'); b.dataset.src = src||''; b.onclick = (e)=>{ e.stopPropagation(); AP.audio.play(src, text, title); }; return b; };
   AP.state = { get(k, d){ try { return JSON.parse(localStorage.getItem('ap.'+k)) ?? d; } catch(e){ return d; } }, set(k, v){ localStorage.setItem('ap.'+k, JSON.stringify(v)); } };
   /* Component loader: every interactive component lives in its own script. If a script did not load (cache, network hiccup,
      partial deploy), AP.mount loads it once on demand and mounts again, instead of leaving "Component not found" on the page. */
