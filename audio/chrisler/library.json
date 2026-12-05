@@ -71,6 +71,13 @@
     "en": "Vocabulary distinctions",
     "hu": "Szókincs: apró különbségek"
    }
+  },
+  {
+   "id": "brand",
+   "title": {
+    "en": "AngolOn sounds",
+    "hu": "AngolOn hangok"
+   }
   }
  ],
  "tracks": [
@@ -86,10 +93,10 @@
     "en": "Say hello",
     "hu": "Köszönj"
    },
-   "src": "welcome-short-v1.mp3",
-   "transcript": "welcome-short-v1.txt",
-   "timing": "welcome-short-v1.timing.json",
-   "duration": 11.305,
+   "src": "welcome-short-authentic-v1.mp3",
+   "transcript": "welcome-short-authentic-v1.txt",
+   "timing": "welcome-short-authentic-v1.timing.json",
+   "duration": 16.195,
    "follow": [
     "full",
     "find-your-level",
@@ -97,10 +104,11 @@
    ],
    "slot": "home-welcome",
    "lang": "en-US",
-   "sha256": "b9662e76c8a53008b1d4858e95fed59fc6b56cc065350045001d22bd6e1e5dd5",
-   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "sha256": "6da541db6403408cd77eafa2dff0c0609a6e96457c62672ffc299430218d4700",
+   "voice": "Chrisler (authentic recorded voice)",
    "status": "review",
-   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "fallback": "welcome-short-synthetic"
   },
   {
    "id": "hello",
@@ -429,10 +437,10 @@
     "en": "How do I find my level?",
     "hu": "Hogyan találom meg a szintem?"
    },
-   "src": "find-your-level-v1.mp3",
-   "transcript": "find-your-level-v1.txt",
-   "timing": "find-your-level-v1.timing.json",
-   "duration": 4.125,
+   "src": "find-your-level-authentic-v1.mp3",
+   "transcript": "find-your-level-authentic-v1.txt",
+   "timing": "find-your-level-authentic-v1.timing.json",
+   "duration": 5.365,
    "follow": [
     "encouragement",
     "learning-philosophy"
@@ -445,13 +453,153 @@
     }
    ],
    "lang": "en-US",
-   "sha256": "8850a52d885f5b9624bb73d069156bc4ef1cea82516bd6f47ad180e4d876c8e0",
-   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "sha256": "1a4ac9157852eff038d954229f867cde8e931148099466ea30fb91dfe36f1854",
+   "voice": "Chrisler (authentic recorded voice)",
    "status": "review",
-   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "fallback": "find-your-level-synthetic"
   },
   {
    "id": "learning-philosophy",
+   "category": "guidance",
+   "kind": "guidance",
+   "title": {
+    "en": "How you learn here",
+    "hu": "Hogyan tanulsz itt"
+   },
+   "ask": {
+    "en": "How do I learn here?",
+    "hu": "Hogyan tanulok itt?"
+   },
+   "src": "learning-philosophy-authentic-v1.mp3",
+   "transcript": "learning-philosophy-authentic-v1.txt",
+   "timing": "learning-philosophy-authentic-v1.timing.json",
+   "duration": 10.635,
+   "follow": [
+    "encouragement",
+    "mini-intro"
+   ],
+   "slot": "method-intro",
+   "lang": "en-US",
+   "sha256": "69dc853adf37542fc600724dd7328983f52b773421aae8d259550ee27502a774",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "fallback": "learning-philosophy-synthetic"
+  },
+  {
+   "id": "encouragement",
+   "category": "encouragement",
+   "kind": "encouragement",
+   "title": {
+    "en": "Don't worry about mistakes",
+    "hu": "Ne félj a hibáktól"
+   },
+   "ask": {
+    "en": "I'm nervous about speaking",
+    "hu": "Izgulok a beszéd miatt"
+   },
+   "src": "encouragement-authentic-v1.mp3",
+   "transcript": "encouragement-authentic-v1.txt",
+   "timing": "encouragement-authentic-v1.timing.json",
+   "duration": 8.235,
+   "follow": [
+    "mistakes",
+    "habit"
+   ],
+   "slot": "practice-start",
+   "lang": "en-US",
+   "sha256": "9fc2083c3ed0d5aac95d012eeb9c02f68d1f9ccd1c769fe46542db14a02e2372",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "fallback": "encouragement-synthetic"
+  },
+  {
+   "id": "mini-intro",
+   "category": "guidance",
+   "kind": "guidance",
+   "title": {
+    "en": "Meet Mini",
+    "hu": "Ismerd meg Minit"
+   },
+   "ask": {
+    "en": "Who is Mini?",
+    "hu": "Ki az a Mini?"
+   },
+   "src": "mini-intro-authentic-v1.mp3",
+   "transcript": "mini-intro-authentic-v1.txt",
+   "timing": "mini-intro-authentic-v1.timing.json",
+   "duration": 7.145,
+   "follow": [
+    "find-your-level",
+    "learning-philosophy"
+   ],
+   "slot": "mini-help",
+   "lang": "en-US",
+   "sha256": "84241a012a683959e517fbcfb2eed15f2e1efc5e6b8b09b1fdb6250739c362a3",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "fallback": "mini-intro-synthetic"
+  },
+  {
+   "id": "welcome-short-synthetic",
+   "category": "welcome",
+   "kind": "greeting",
+   "title": {
+    "en": "Welcome to Angolon",
+    "hu": "Üdvözöl az Angolon"
+   },
+   "ask": {
+    "en": "Say hello",
+    "hu": "Köszönj"
+   },
+   "src": "welcome-short-v1.mp3",
+   "transcript": "welcome-short-v1.txt",
+   "timing": "welcome-short-v1.timing.json",
+   "duration": 11.305,
+   "follow": [
+    "full",
+    "find-your-level",
+    "mini-intro"
+   ],
+   "lang": "en-US",
+   "sha256": "b9662e76c8a53008b1d4858e95fed59fc6b56cc065350045001d22bd6e1e5dd5",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "superseded",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending",
+   "menu": false
+  },
+  {
+   "id": "find-your-level-synthetic",
+   "category": "guidance",
+   "kind": "assessment-intro",
+   "title": {
+    "en": "Find your level",
+    "hu": "Találd meg a szinted"
+   },
+   "ask": {
+    "en": "How do I find my level?",
+    "hu": "Hogyan találom meg a szintem?"
+   },
+   "src": "find-your-level-v1.mp3",
+   "transcript": "find-your-level-v1.txt",
+   "timing": "find-your-level-v1.timing.json",
+   "duration": 4.125,
+   "follow": [
+    "encouragement",
+    "learning-philosophy"
+   ],
+   "lang": "en-US",
+   "sha256": "8850a52d885f5b9624bb73d069156bc4ef1cea82516bd6f47ad180e4d876c8e0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "superseded",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending",
+   "menu": false
+  },
+  {
+   "id": "learning-philosophy-synthetic",
    "category": "guidance",
    "kind": "guidance",
    "title": {
@@ -470,15 +618,15 @@
     "encouragement",
     "mini-intro"
    ],
-   "slot": "method-intro",
    "lang": "en-US",
    "sha256": "1ba64ea23c6b6b93138518674683338c1fbca6005412be7534492ef6f3f29650",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
-   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+   "status": "superseded",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending",
+   "menu": false
   },
   {
-   "id": "encouragement",
+   "id": "encouragement-synthetic",
    "category": "encouragement",
    "kind": "encouragement",
    "title": {
@@ -497,15 +645,15 @@
     "mistakes",
     "habit"
    ],
-   "slot": "practice-start",
    "lang": "en-US",
    "sha256": "8718248a1c7264dc13c7388fdcad26163ff700b35a778dd869be6d81e4afa626",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
-   "status": "review",
-   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+   "status": "superseded",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending",
+   "menu": false
   },
   {
-   "id": "mini-intro",
+   "id": "mini-intro-synthetic",
    "category": "guidance",
    "kind": "guidance",
    "title": {
@@ -524,12 +672,927 @@
     "find-your-level",
     "learning-philosophy"
    ],
-   "slot": "mini-help",
    "lang": "en-US",
    "sha256": "abccb49233845a223c68be8dba12fbd555ce3f7a2a37dfa3573ddbb88055b049",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "superseded",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending",
+   "menu": false
+  },
+  {
+   "id": "brand-angolon",
+   "category": "brand",
+   "kind": "greeting",
+   "title": {
+    "en": "AngolOn",
+    "hu": "AngolOn"
+   },
+   "ask": {
+    "en": "Hear: AngolOn",
+    "hu": "Hallgasd: AngolOn"
+   },
+   "lang": "en-US",
+   "src": "brand-angolon-authentic-v1.mp3",
+   "transcript": "brand-angolon-authentic-v1.txt",
+   "timing": "brand-angolon-authentic-v1.timing.json",
+   "duration": 1.095,
+   "sha256": "5929e0f5726809ec88a5e19df6e7079d1166ad2ef8f0649046e6a2fa9205d11c",
+   "voice": "Chrisler (authentic recorded voice)",
    "status": "review",
-   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "slot": "brand-name"
+  },
+  {
+   "id": "brand-angolon-plus",
+   "category": "brand",
+   "kind": "greeting",
+   "title": {
+    "en": "AngolOn Plus",
+    "hu": "AngolOn Plus"
+   },
+   "ask": {
+    "en": "Hear: AngolOn Plus",
+    "hu": "Hallgasd: AngolOn Plus"
+   },
+   "lang": "en-US",
+   "src": "brand-angolon-plus-authentic-v1.mp3",
+   "transcript": "brand-angolon-plus-authentic-v1.txt",
+   "timing": "brand-angolon-plus-authentic-v1.timing.json",
+   "duration": 1.715,
+   "sha256": "ead205e8d607ff3f4fd5132d4c4033f1dff07228c188816f30b7c9589f6c389e",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "slot": "plus-name"
+  },
+  {
+   "id": "brand-slogan",
+   "category": "brand",
+   "kind": "greeting",
+   "title": {
+    "en": "Our slogan",
+    "hu": "A mottónk"
+   },
+   "ask": {
+    "en": "Hear: Our slogan",
+    "hu": "Hallgasd: A mottónk"
+   },
+   "lang": "en-US",
+   "src": "brand-slogan-authentic-v1.mp3",
+   "transcript": "brand-slogan-authentic-v1.txt",
+   "timing": "brand-slogan-authentic-v1.timing.json",
+   "duration": 4.315,
+   "sha256": "1bc425a23dfc2ffc1194a874d73d1cc39a9b6056937f4a2f7eeed606b40f99dd",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; lexical QA and file checks passed",
+   "slot": "brand-slogan"
+  },
+  {
+   "id": "letter-a",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter A"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-a-authentic-v1.mp3",
+   "transcript": "authentic/alpha-a-authentic-v1.txt",
+   "duration": 1.385,
+   "sha256": "4f2e091276cb20e579c3450590f2f7102746db6ef49d6605a6d6efc3dfa5ee46",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "A"
+    },
+    {
+     "type": "letter-name",
+     "key": "A"
+    }
+   ]
+  },
+  {
+   "id": "letter-b",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter B"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-b-authentic-v1.mp3",
+   "transcript": "authentic/alpha-b-authentic-v1.txt",
+   "duration": 1.095,
+   "sha256": "58aecb80532f2fabd6db6c4954d4ea107a1b1cc242b801ef620ad6757a06187f",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "B"
+    },
+    {
+     "type": "letter-name",
+     "key": "B"
+    }
+   ]
+  },
+  {
+   "id": "letter-c",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter C"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-c-authentic-v1.mp3",
+   "transcript": "authentic/alpha-c-authentic-v1.txt",
+   "duration": 1.285,
+   "sha256": "7a4eae5911717cd67bfb80efa88d2171abe5698464010d6127597a6c8f7f9d7b",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "C"
+    },
+    {
+     "type": "letter-name",
+     "key": "C"
+    }
+   ]
+  },
+  {
+   "id": "letter-d",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter D"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-d-authentic-v1.mp3",
+   "transcript": "authentic/alpha-d-authentic-v1.txt",
+   "duration": 1.245,
+   "sha256": "9aca031f07b7fe6b62578f3fc2b960b26ed19fb3e6e4c4dac33c015346f8db06",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "D"
+    },
+    {
+     "type": "letter-name",
+     "key": "D"
+    }
+   ]
+  },
+  {
+   "id": "letter-e",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter E"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-e-authentic-v1.mp3",
+   "transcript": "authentic/alpha-e-authentic-v1.txt",
+   "duration": 1.335,
+   "sha256": "3a5ec1940808c5d3b86d6133414bb0d469037428c7977ae62b0312fec18ca1b8",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "E"
+    },
+    {
+     "type": "letter-name",
+     "key": "E"
+    }
+   ]
+  },
+  {
+   "id": "letter-f",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter F"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-f-authentic-v1.mp3",
+   "transcript": "authentic/alpha-f-authentic-v1.txt",
+   "duration": 1.285,
+   "sha256": "97371c66b40a4fd4115c877847c0813765a8974117bc9b8368a56bb032dff668",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "F"
+    },
+    {
+     "type": "letter-name",
+     "key": "F"
+    }
+   ]
+  },
+  {
+   "id": "letter-g",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter G"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-g-authentic-v1.mp3",
+   "transcript": "authentic/alpha-g-authentic-v1.txt",
+   "duration": 1.175,
+   "sha256": "107d451e7860dd4f6457b100c66bf43e3e5de83bd2f600bcbaa20e1ae497c552",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "G"
+    },
+    {
+     "type": "letter-name",
+     "key": "G"
+    }
+   ]
+  },
+  {
+   "id": "letter-h",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter H"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-h-authentic-v1.mp3",
+   "transcript": "authentic/alpha-h-authentic-v1.txt",
+   "duration": 1.915,
+   "sha256": "2a7b0e141cc0980967c196c508f91fc6fc9499d985cc112573b6add8016782f6",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "H"
+    },
+    {
+     "type": "letter-name",
+     "key": "H"
+    }
+   ]
+  },
+  {
+   "id": "letter-i",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter I"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-i-authentic-v1.mp3",
+   "transcript": "authentic/alpha-i-authentic-v1.txt",
+   "duration": 1.335,
+   "sha256": "15a3144a60835d25a40d169336879c7270c51b9190f5a400b84130afd3b8083c",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "I"
+    },
+    {
+     "type": "letter-name",
+     "key": "I"
+    }
+   ]
+  },
+  {
+   "id": "letter-j",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter J"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-j-authentic-v1.mp3",
+   "transcript": "authentic/alpha-j-authentic-v1.txt",
+   "duration": 1.335,
+   "sha256": "b5513fd980f50fe7e6e38790f0e56b156082eedf8b7c7e5abec76e5a04f0a5da",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "J"
+    },
+    {
+     "type": "letter-name",
+     "key": "J"
+    }
+   ]
+  },
+  {
+   "id": "letter-k",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter K"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-k-authentic-v1.mp3",
+   "transcript": "authentic/alpha-k-authentic-v1.txt",
+   "duration": 1.385,
+   "sha256": "1f25bfa349a410ef2c536798318642977ece83f07c3a170f01deb95b1d54ecc7",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "K"
+    },
+    {
+     "type": "letter-name",
+     "key": "K"
+    }
+   ]
+  },
+  {
+   "id": "letter-l",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter L"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-l-authentic-v1.mp3",
+   "transcript": "authentic/alpha-l-authentic-v1.txt",
+   "duration": 1.345,
+   "sha256": "a099d434bc19d1e4103fe5e0191fa2ce85a777f4dbf0b0cd5ffc0116d29f895e",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "L"
+    },
+    {
+     "type": "letter-name",
+     "key": "L"
+    }
+   ]
+  },
+  {
+   "id": "letter-m",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter M"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-m-authentic-v1.mp3",
+   "transcript": "authentic/alpha-m-authentic-v1.txt",
+   "duration": 1.365,
+   "sha256": "5f83775bfc5569f0e041b4a4295f8502929e534018675d676730dedc8f2d236b",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "M"
+    },
+    {
+     "type": "letter-name",
+     "key": "M"
+    }
+   ]
+  },
+  {
+   "id": "letter-n",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter N"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-n-authentic-v1.mp3",
+   "transcript": "authentic/alpha-n-authentic-v1.txt",
+   "duration": 1.375,
+   "sha256": "b40e6c112cd4f872e3394571859d12a01fea9805a68fde26c7a8af0e12a6fd7c",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "N"
+    },
+    {
+     "type": "letter-name",
+     "key": "N"
+    }
+   ]
+  },
+  {
+   "id": "letter-o",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter O"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-o-authentic-v1.mp3",
+   "transcript": "authentic/alpha-o-authentic-v1.txt",
+   "duration": 1.295,
+   "sha256": "27f49a0b44bcb1f54857a44fc24daf5a79ec3cf73132dc4d7326764958966c53",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "O"
+    },
+    {
+     "type": "letter-name",
+     "key": "O"
+    }
+   ]
+  },
+  {
+   "id": "letter-p",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter P"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-p-authentic-v1.mp3",
+   "transcript": "authentic/alpha-p-authentic-v1.txt",
+   "duration": 1.315,
+   "sha256": "af337242aa0005a6150d23f12dceb8d3934be5f18426fe8ac2a62961b71da8d1",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "P"
+    },
+    {
+     "type": "letter-name",
+     "key": "P"
+    }
+   ]
+  },
+  {
+   "id": "letter-q",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter Q"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-q-authentic-v1.mp3",
+   "transcript": "authentic/alpha-q-authentic-v1.txt",
+   "duration": 1.425,
+   "sha256": "891a84bc19cb0201baa9af92de1a567344d1c5f5a019c730f83b9cb594c63034",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Q"
+    },
+    {
+     "type": "letter-name",
+     "key": "Q"
+    }
+   ]
+  },
+  {
+   "id": "letter-r",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter R"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-r-authentic-v1.mp3",
+   "transcript": "authentic/alpha-r-authentic-v1.txt",
+   "duration": 1.375,
+   "sha256": "b8853171bf0a3e7ecce8b263d56129e78889105115096468c29ebf66ea4d936e",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "R"
+    },
+    {
+     "type": "letter-name",
+     "key": "R"
+    }
+   ]
+  },
+  {
+   "id": "letter-s",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter S"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-s-authentic-v1.mp3",
+   "transcript": "authentic/alpha-s-authentic-v1.txt",
+   "duration": 1.415,
+   "sha256": "7fb09c07ef72618961b49d5ef01c1b43fc45712d98d63f4b8f0c16a64ce70db9",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "S"
+    },
+    {
+     "type": "letter-name",
+     "key": "S"
+    }
+   ]
+  },
+  {
+   "id": "letter-t",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter T"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-t-authentic-v1.mp3",
+   "transcript": "authentic/alpha-t-authentic-v1.txt",
+   "duration": 1.355,
+   "sha256": "f6ce3ce09c527cf5055b5554b465c72a0987b07f325ade6c0ef15024183edade",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "T"
+    },
+    {
+     "type": "letter-name",
+     "key": "T"
+    }
+   ]
+  },
+  {
+   "id": "letter-u",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter U"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-u-authentic-v1.mp3",
+   "transcript": "authentic/alpha-u-authentic-v1.txt",
+   "duration": 1.305,
+   "sha256": "e3ddaf134a724e7ae80370d8646644a73ac10d84f96510df155ea5923411aa40",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "U"
+    },
+    {
+     "type": "letter-name",
+     "key": "U"
+    }
+   ]
+  },
+  {
+   "id": "letter-v",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter V"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-v-authentic-v1.mp3",
+   "transcript": "authentic/alpha-v-authentic-v1.txt",
+   "duration": 1.435,
+   "sha256": "f66beeffc53c36c3046f54fad7d63c1dbf02eff26e9f5091792f9d8b42d92099",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "V"
+    },
+    {
+     "type": "letter-name",
+     "key": "V"
+    }
+   ]
+  },
+  {
+   "id": "letter-w",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter W"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-w-authentic-v1.mp3",
+   "transcript": "authentic/alpha-w-authentic-v1.txt",
+   "duration": 1.605,
+   "sha256": "9519de20e853a744c6f38579548a77f625ba4a2252e13e3dd96746c1063aa940",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "W"
+    },
+    {
+     "type": "letter-name",
+     "key": "W"
+    }
+   ]
+  },
+  {
+   "id": "letter-x",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter X"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-x-authentic-v1.mp3",
+   "transcript": "authentic/alpha-x-authentic-v1.txt",
+   "duration": 1.455,
+   "sha256": "619690b5449db0636c4c77810df2adc9291af1a6fe8df3b1e3f5554868076e64",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "X"
+    },
+    {
+     "type": "letter-name",
+     "key": "X"
+    }
+   ]
+  },
+  {
+   "id": "letter-y",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter Y"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-y-authentic-v1.mp3",
+   "transcript": "authentic/alpha-y-authentic-v1.txt",
+   "duration": 1.245,
+   "sha256": "e0128cf29acac31f63e5d8a25a51d90393615bd5b1910c08bcbf4b291299b505",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Y"
+    },
+    {
+     "type": "letter-name",
+     "key": "Y"
+    }
+   ]
+  },
+  {
+   "id": "letter-z",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter Z"
+   },
+   "lang": "en-US",
+   "src": "authentic/alpha-z-authentic-v1.mp3",
+   "transcript": "authentic/alpha-z-authentic-v1.txt",
+   "duration": 1.395,
+   "sha256": "f7dff3c5cd88f1a41b0d7c648024239760989a55cc76e188c10d5f7eb27d8d3e",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; acoustic review required",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Z"
+    },
+    {
+     "type": "letter-name",
+     "key": "Z"
+    }
+   ]
+  },
+  {
+   "id": "letter-z-alt",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Letter Z (alternate “zee”)"
+   },
+   "lang": "en-US",
+   "src": "authentic/pickup-letter-z-authentic-v1.mp3",
+   "transcript": "authentic/pickup-letter-z-authentic-v1.txt",
+   "duration": 0.915,
+   "sha256": "7ef54c0ad47dcbf7c204ab04eb14e3b2726de465ad183a4d904c5f87041176a0",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; acoustic review required",
+   "origin": "human recording",
+   "note": "same-speaker alternate; the alphabet take (letter-z) is the default candidate"
+  },
+  {
+   "id": "sound-v",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Sound /v/"
+   },
+   "lang": "en-US",
+   "src": "authentic/pickup-sound-v-authentic-v1.mp3",
+   "transcript": "authentic/pickup-sound-v-authentic-v1.txt",
+   "duration": 0.755,
+   "sha256": "9bf5d39042d7420a9514ad273c153d61eaf4442ceab14fd633dcac068cff422f",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; acoustic review required",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "phoneme",
+     "key": "v"
+    }
+   ],
+   "note": "isolated phoneme; acoustic listening verification pending"
+  },
+  {
+   "id": "sound-w",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Sound /w/"
+   },
+   "lang": "en-US",
+   "src": "authentic/pickup-sound-w-authentic-v1.mp3",
+   "transcript": "authentic/pickup-sound-w-authentic-v1.txt",
+   "duration": 0.585,
+   "sha256": "186369910ee7801d5e9b9026fc2f31a7099b5ae9db4319ce9b111214e7c09374",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; acoustic review required",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "phoneme",
+     "key": "w"
+    }
+   ],
+   "note": "isolated phoneme; acoustic listening verification pending"
+  },
+  {
+   "id": "sound-z",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "Sound /z/"
+   },
+   "lang": "en-US",
+   "src": "authentic/pickup-sound-z-authentic-v1.mp3",
+   "transcript": "authentic/pickup-sound-z-authentic-v1.txt",
+   "duration": 0.645,
+   "sha256": "4a6e5ffc7d6321fb5533d43edd9fed3b127e337dfcab5e95f6284f667256a78f",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; acoustic review required",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "phoneme",
+     "key": "z"
+    }
+   ],
+   "note": "isolated phoneme; acoustic listening verification pending"
+  },
+  {
+   "id": "word-vine",
+   "category": "pronunciation",
+   "kind": "pronunciation",
+   "menu": false,
+   "title": {
+    "en": "vine"
+   },
+   "lang": "en-US",
+   "src": "authentic/pickup-word-vine-authentic-v1.mp3",
+   "transcript": "authentic/pickup-word-vine-authentic-v1.txt",
+   "duration": 1.245,
+   "sha256": "3861cc745a930508b829c8d5f7a80117aff2aef84a6a3b7c1a3bd85bbc459f20",
+   "voice": "Chrisler (authentic recorded voice)",
+   "status": "review",
+   "source": "Chrisler authentic December 5 2026 take; review ready",
+   "origin": "human recording",
+   "targets": [
+    {
+     "type": "word",
+     "key": "vine"
+    }
+   ]
   }
  ],
  "kinds": [

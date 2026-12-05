@@ -14,6 +14,8 @@
     resolve(src, text){ if (src) return src; const f = window.AngolonAudio && AngolonAudio.find(text, 'en'); return f ? '../../' + f : null; },
     /* Sound Studio only: pronunciation through the browser's built-in English voice (no recordings, no install, no cost). */
     speak(text, title, onEnd){
+      /* Chris's authentic recordings (letter names, "vine") play where they exist; everything else keeps the browser voice below. */
+      if (window.AngolonAuthentic && AngolonAuthentic.play(text, () => { setPlaying(false); onEnd && onEnd(); })) { ui(title || text); setPlaying(true); return; }
       if (!('speechSynthesis' in window) || !text) return soon(title);
       const t = String(text).replace(/…/g,' ').replace(/^([A-Za-z])(\s*,\s*[A-Za-z])+$/, m => m.replace(/,/g,'.'));
       speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = parseFloat((document.getElementById('ab-rate')||{}).value) || .9;

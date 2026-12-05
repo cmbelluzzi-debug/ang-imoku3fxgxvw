@@ -27,6 +27,7 @@
   const getJson = (f) => timing[f] ? Promise.resolve(timing[f]) : fetch(base() + f).then(r => r.ok ? r.json() : Promise.reject()).then(j => (timing[f] = j)).catch(() => null);
   const getText = (f) => texts[f] ? Promise.resolve(texts[f]) : fetch(base() + f).then(r => r.ok ? r.text() : Promise.reject()).then(t => (texts[f] = t)).catch(() => null);
   const allTracks = () => (lib && lib.tracks) || [], tracks = () => allTracks().filter(t => t.status !== 'superseded');   /* superseded = kept only as a fallback (e.g. the synthetic version of a recording that now has an authentic one) */
+  const mTracks = () => tracks().filter(t => t.menu !== false);   /* menu:false = findable by id, slot or target but not listed (letters, isolated sounds) */
   const byId = id => allTracks().find(t => t.id === id), bySlot = n => n ? tracks().find(t => t.slot === n) : undefined;
   const target = (type, key) => { key = String(key || '').trim().toLowerCase(); return tracks().find(t => (t.targets || []).some(x => x.type === type && String(x.key).trim().toLowerCase() === key)); };
 
@@ -101,19 +102,19 @@
   function paintFollow(){
     const f = $('.cv-follow'); f.innerHTML = ''; const mk = (label, fn, cls) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-chip' + (cls ? ' ' + cls : ''); b.textContent = label; b.onclick = fn; f.append(b); return b; };
     (cur.follow || []).map(byId).filter(Boolean).slice(0, 3).forEach(n => mk(pick(n.ask) || pick(n.title), () => play(n.id)));
-    if (tracks().length > 3) mk(L('More from Chrisler', 'Még Chrisler tollából') + ' ▾', () => toggleMenu(), 'cv-more');
+    if (mTracks().length > 3) mk(L('More from Chrisler', 'Még Chrisler tollából') + ' ▾', () => toggleMenu(), 'cv-more');
   }
   function toggleMenu(cat){
     const m = $('.cv-menu'); if (!m.hidden && cat === undefined) { m.hidden = true; place(); return; }
     m.hidden = false; m.innerHTML = '';
-    const cats = ((lib && lib.categories) || []).filter(c => tracks().some(t => t.category === c.id && t.id !== 'full'));
+    const cats = ((lib && lib.categories) || []).filter(c => mTracks().some(t => t.category === c.id && t.id !== 'full'));
     if (!cat) {
-      cats.forEach(c => { const n = tracks().filter(t => t.category === c.id && t.id !== 'full').length, b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i></i>'; b.firstChild.textContent = pick(c.title); b.lastChild.textContent = n; b.onclick = () => toggleMenu(c.id); m.append(b); });
+      cats.forEach(c => { const n = mTracks().filter(t => t.category === c.id && t.id !== 'full').length, b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i></i>'; b.firstChild.textContent = pick(c.title); b.lastChild.textContent = n; b.onclick = () => toggleMenu(c.id); m.append(b); });
       const full = byId('full'); if (full) { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i>▶</i>'; b.firstChild.textContent = pick(full.title); b.onclick = () => play('full'); m.append(b); }
       const s = document.createElement('p'); s.className = 'cv-soon'; s.textContent = L('More lessons are on the way: grammar, pronunciation, vocabulary and common mistakes.', 'További leckék érkeznek: nyelvtan, kiejtés, szókincs és gyakori hibák.'); m.append(s);
     } else {
       const back = document.createElement('button'); back.type = 'button'; back.className = 'cv-cat back'; back.textContent = '‹ ' + L('Back', 'Vissza'); back.onclick = () => toggleMenu(''); m.append(back);
-      tracks().filter(t => t.category === cat && t.id !== 'full').forEach(t => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i>▶</i>'; b.firstChild.textContent = pick(t.title); b.onclick = () => play(t.id); m.append(b); });
+      mTracks().filter(t => t.category === cat && t.id !== 'full').forEach(t => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-cat'; b.innerHTML = '<span></span><i>▶</i>'; b.firstChild.textContent = pick(t.title); b.onclick = () => play(t.id); m.append(b); });
     }
     place();
   }
