@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.25,
+      "t1": 3.23,
+      "text": "The tool can generate a first draft image."
+    }
+  ]
+}

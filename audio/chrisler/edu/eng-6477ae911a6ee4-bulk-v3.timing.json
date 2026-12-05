@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.27,
+      "t1": 3.71,
+      "text": "Would you rather live on a farm or in a big city?"
+    }
+  ]
+}

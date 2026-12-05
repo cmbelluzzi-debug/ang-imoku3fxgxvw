@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.01,
+      "t1": 3.07,
+      "text": "I sailed across the lake to a secret island."
+    }
+  ]
+}

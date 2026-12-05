@@ -1,0 +1,1 @@
+The bed blueprint is at the workbench now. Make a bed, put it on a free tile, and sleep in it.

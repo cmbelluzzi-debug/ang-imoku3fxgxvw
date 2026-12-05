@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.24,
+      "t1": 2.94,
+      "text": "Would you rather meet a dinosaur or an alien?"
+    }
+  ]
+}

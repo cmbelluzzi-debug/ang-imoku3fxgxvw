@@ -32,8 +32,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-46305cbc46355c",
     "target": {
      "type": "word",
      "key": "thirteen"
@@ -61,8 +61,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-1cbc56b8685e58",
     "target": {
      "type": "word",
      "key": "thirty"
@@ -90,8 +90,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-9c5e22bc3549a6",
     "target": {
      "type": "word",
      "key": "fourteen"
@@ -119,8 +119,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-3510c0de3729cf",
     "target": {
      "type": "word",
      "key": "forty"
@@ -148,8 +148,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-9ea7f096c0a513",
     "target": {
      "type": "word",
      "key": "fifteen"
@@ -177,8 +177,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-b1726e8f2080a2",
     "target": {
      "type": "word",
      "key": "fifty"
@@ -264,8 +264,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-5a88d288cf4910",
     "target": {
      "type": "word",
      "key": "seventeen"
@@ -293,8 +293,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-431f262f4f3445",
     "target": {
      "type": "word",
      "key": "seventy"
@@ -322,8 +322,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-a60e6648c38a78",
     "target": {
      "type": "word",
      "key": "eighteen"
@@ -380,8 +380,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-6615a87c86416e",
     "target": {
      "type": "word",
      "key": "nineteen"
@@ -438,8 +438,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-2cdf702f514228",
     "target": {
      "type": "word",
      "key": "wet"
@@ -496,8 +496,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-598b89a1669f12",
     "target": {
      "type": "word",
      "key": "west"
@@ -525,8 +525,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-e05358df3f6aac",
     "target": {
      "type": "word",
      "key": "vest"
@@ -554,8 +554,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-ecd5e6497595f8",
     "target": {
      "type": "word",
      "key": "wine"
@@ -612,8 +612,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-a1144e1a4e2fd2",
     "target": {
      "type": "word",
      "key": "wheel"
@@ -1495,8 +1495,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-d44fc7ee3ec5b8",
     "target": {
      "type": "word",
      "key": "sofa"
@@ -1627,8 +1627,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3b7b3e81b3e17d",
     "target": {
      "type": "word",
      "key": "boy"
@@ -1649,8 +1649,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bdafbeb652b05b",
     "target": {
      "type": "word",
      "key": "girl"
@@ -1701,8 +1701,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-c050cda295888a",
     "target": {
      "type": "word",
      "key": "table"
@@ -1745,8 +1745,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f5a9182183431d",
     "target": {
      "type": "word",
      "key": "curtains"
@@ -2017,8 +2017,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-c050cda295888a",
     "target": {
      "type": "word",
      "key": "table"
@@ -2065,8 +2065,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-97882571cb7007",
     "target": {
      "type": "word",
      "key": "bread"
@@ -2157,8 +2157,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f033b33b37c6f7",
     "target": {
      "type": "word",
      "key": "plate"
@@ -2183,8 +2183,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-dca8257179cba1",
     "target": {
      "type": "word",
      "key": "cat"
@@ -2315,8 +2315,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bf23c070b0f71f",
     "target": {
      "type": "word",
      "key": "board"
@@ -2337,8 +2337,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-d91deccb499f70",
     "target": {
      "type": "word",
      "key": "teacher"
@@ -2381,8 +2381,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f48f4d9c6fac6d",
     "target": {
      "type": "word",
      "key": "map"
@@ -2403,8 +2403,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bdafbeb652b05b",
     "target": {
      "type": "word",
      "key": "girl"
@@ -2425,8 +2425,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3b7b3e81b3e17d",
     "target": {
      "type": "word",
      "key": "boy"
@@ -2447,8 +2447,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-8339d5871ee35f",
     "target": {
      "type": "word",
      "key": "desk"
@@ -2557,8 +2557,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-dfd2b74d0b4994",
     "target": {
      "type": "word",
      "key": "globe"
@@ -2579,8 +2579,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-542fe2a0098ebc",
     "target": {
      "type": "word",
      "key": "computer"
@@ -2601,8 +2601,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-0be5eb62ed74ca",
     "target": {
      "type": "word",
      "key": "scissors"
@@ -2623,8 +2623,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-c2bf07e1eaa228",
     "target": {
      "type": "word",
      "key": "paint"
@@ -2737,8 +2737,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-866df5d295f087",
     "target": {
      "type": "word",
      "key": "cloud"
@@ -2759,8 +2759,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-ac23f37825ca14",
     "target": {
      "type": "word",
      "key": "barn"
@@ -2803,8 +2803,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f885ffe7025032",
     "target": {
      "type": "word",
      "key": "farmer"
@@ -2847,8 +2847,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-477ecb6ee1ca36",
     "target": {
      "type": "word",
      "key": "horse"
@@ -2869,8 +2869,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f126510fba264a",
     "target": {
      "type": "word",
      "key": "sheep"
@@ -2913,8 +2913,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-0feb0d01253a16",
     "target": {
      "type": "word",
      "key": "chicken"
@@ -2987,8 +2987,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-75795df88246e9",
     "target": {
      "type": "word",
      "key": "tree"
@@ -3009,8 +3009,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-025683bcddf32b",
     "target": {
      "type": "word",
      "key": "flowers"
@@ -3031,8 +3031,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f8e86f32495ce8",
     "target": {
      "type": "word",
      "key": "fence"
@@ -3079,8 +3079,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-1b101c3b232a80",
     "target": {
      "type": "word",
      "key": "rabbit"
@@ -3101,8 +3101,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3fe17afd2cc3ad",
     "target": {
      "type": "word",
      "key": "bird"
@@ -3303,8 +3303,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-5ad99a80a2011d",
     "target": {
      "type": "word",
      "key": "bear"
@@ -3347,8 +3347,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3b7b3e81b3e17d",
     "target": {
      "type": "word",
      "key": "boy"
@@ -3369,8 +3369,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bdafbeb652b05b",
     "target": {
      "type": "word",
      "key": "girl"
@@ -3439,8 +3439,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-75795df88246e9",
     "target": {
      "type": "word",
      "key": "tree"
@@ -3461,8 +3461,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-6ed9a7f122e3a5",
     "target": {
      "type": "word",
      "key": "sign"
@@ -3483,8 +3483,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3fe17afd2cc3ad",
     "target": {
      "type": "word",
      "key": "bird"
@@ -3505,8 +3505,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f48f4d9c6fac6d",
     "target": {
      "type": "word",
      "key": "map"
@@ -3557,8 +3557,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-75795df88246e9",
     "target": {
      "type": "word",
      "key": "tree"
@@ -3601,8 +3601,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-69df1b18129106",
     "target": {
      "type": "word",
      "key": "slide"
@@ -3623,8 +3623,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bdafbeb652b05b",
     "target": {
      "type": "word",
      "key": "girl"
@@ -3645,8 +3645,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3b7b3e81b3e17d",
     "target": {
      "type": "word",
      "key": "boy"
@@ -3763,8 +3763,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-82172886557bc3",
     "target": {
      "type": "word",
      "key": "bike"
@@ -3785,8 +3785,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-025683bcddf32b",
     "target": {
      "type": "word",
      "key": "flowers"
@@ -3807,8 +3807,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3fe17afd2cc3ad",
     "target": {
      "type": "word",
      "key": "bird"
@@ -4031,8 +4031,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-1f0e5314d143a4",
     "target": {
      "type": "word",
      "key": "umbrella"
@@ -4075,8 +4075,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bdafbeb652b05b",
     "target": {
      "type": "word",
      "key": "girl"
@@ -4097,8 +4097,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3b7b3e81b3e17d",
     "target": {
      "type": "word",
      "key": "boy"
@@ -4141,8 +4141,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-b1c8084d3765b4",
     "target": {
      "type": "word",
      "key": "sandcastle"
@@ -4163,8 +4163,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-a28d9e02bc6d00",
     "target": {
      "type": "word",
      "key": "crab"
@@ -4255,8 +4255,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-abc72cb4327a95",
     "target": {
      "type": "word",
      "key": "sunglasses"
@@ -4303,8 +4303,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-aa66e01e7e201b",
     "target": {
      "type": "word",
      "key": "swimsuit"
@@ -4325,8 +4325,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3fc33893e7a435",
     "target": {
      "type": "word",
      "key": "trolley"
@@ -4369,8 +4369,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-d530b768c4fbed",
     "target": {
      "type": "word",
      "key": "shelf"
@@ -4413,8 +4413,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-97882571cb7007",
     "target": {
      "type": "word",
      "key": "bread"
@@ -4457,8 +4457,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-edb910c0e90c07",
     "target": {
      "type": "word",
      "key": "apples"
@@ -4751,8 +4751,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-d1d99d7b41ee25",
     "target": {
      "type": "word",
      "key": "house"
@@ -4773,8 +4773,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-aa8f31147987db",
     "target": {
      "type": "word",
      "key": "shop"
@@ -4839,8 +4839,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-267ab9f7283807",
     "target": {
      "type": "word",
      "key": "church"
@@ -4883,8 +4883,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-326cc65511de23",
     "target": {
      "type": "word",
      "key": "bus"
@@ -4909,8 +4909,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-4a46794297b1a1",
     "target": {
      "type": "word",
      "key": "car"
@@ -4931,8 +4931,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-82172886557bc3",
     "target": {
      "type": "word",
      "key": "bike"
@@ -4953,8 +4953,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-fca890c85ced5b",
     "target": {
      "type": "word",
      "key": "taxi"
@@ -4979,8 +4979,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-fc6114be39a119",
     "target": {
      "type": "word",
      "key": "man"
@@ -5049,8 +5049,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f78e5635b084c4",
     "target": {
      "type": "word",
      "key": "bus stop"
@@ -5075,8 +5075,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-75795df88246e9",
     "target": {
      "type": "word",
      "key": "tree"
@@ -5097,8 +5097,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-866df5d295f087",
     "target": {
      "type": "word",
      "key": "cloud"
@@ -5119,8 +5119,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3fe17afd2cc3ad",
     "target": {
      "type": "word",
      "key": "bird"
@@ -5141,8 +5141,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-0c5c9463edf9b1",
     "target": {
      "type": "word",
      "key": "bakery"
@@ -5185,8 +5185,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-82a23e0234ff3e",
     "target": {
      "type": "word",
      "key": "menu"
@@ -5211,8 +5211,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-c050cda295888a",
     "target": {
      "type": "word",
      "key": "table"
@@ -5237,8 +5237,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-9265f20ae92ee8",
     "target": {
      "type": "word",
      "key": "pizza"
@@ -5373,8 +5373,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-fc6114be39a119",
     "target": {
      "type": "word",
      "key": "man"
@@ -5649,8 +5649,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-90a2d29932eefa",
     "target": {
      "type": "word",
      "key": "present"
@@ -5671,8 +5671,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bdafbeb652b05b",
     "target": {
      "type": "word",
      "key": "girl"
@@ -5693,8 +5693,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3b7b3e81b3e17d",
     "target": {
      "type": "word",
      "key": "boy"
@@ -5785,8 +5785,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-9189ba3556b108",
     "target": {
      "type": "word",
      "key": "hat"
@@ -5829,8 +5829,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-b0043b807a6451",
     "target": {
      "type": "word",
      "key": "candy"
@@ -5851,8 +5851,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-7c3ef90fdd1dca",
     "target": {
      "type": "word",
      "key": "banner"
@@ -5969,8 +5969,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-d40000391f4084",
     "target": {
      "type": "word",
      "key": "pillow"
@@ -6035,8 +6035,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-5192fdc6d7d70a",
     "target": {
      "type": "word",
      "key": "closet"
@@ -6057,8 +6057,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-7e22b5c78cecc5",
     "target": {
      "type": "word",
      "key": "mirror"
@@ -6189,8 +6189,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-d4e19bfd7dd4a6",
     "target": {
      "type": "word",
      "key": "toothbrush"
@@ -6281,8 +6281,8 @@
    },
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-dca8257179cba1",
     "target": {
      "type": "word",
      "key": "cat"
@@ -6325,8 +6325,8 @@
    "legacy_recording": null,
    "current_playback": "none",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-326cc65511de23",
     "target": {
      "type": "lesson",
      "key": "bus"
@@ -6349,8 +6349,8 @@
    "legacy_recording": null,
    "current_playback": "none",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-2041cedd17e463",
     "target": {
      "type": "lesson",
      "key": "a blue bus"
@@ -6401,8 +6401,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-88d3e25d319aa2",
     "target": {
      "type": "word",
      "key": "understand"
@@ -6531,8 +6531,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-a3563d29af0dd2",
     "target": {
      "type": "word",
      "key": "question"
@@ -6713,8 +6713,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-2fbd8b98acf19d",
     "target": {
      "type": "word",
      "key": "speak"
@@ -6739,8 +6739,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-0190397bff3cd1",
     "target": {
      "type": "word",
      "key": "read"
@@ -6895,8 +6895,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-eced20a0809230",
     "target": {
      "type": "word",
      "key": "obstructed"
@@ -6973,8 +6973,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-2da832bbd07336",
     "target": {
      "type": "word",
      "key": "decipher"
@@ -7077,8 +7077,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-4e067f80cfb86b",
     "target": {
      "type": "word",
      "key": "destiny"
@@ -7103,8 +7103,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-73f04f129c9128",
     "target": {
      "type": "word",
      "key": "assignment"
@@ -7337,8 +7337,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-21a4fe5d77c61a",
     "target": {
      "type": "word",
      "key": "generate"
@@ -7389,8 +7389,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-5a6607031708de",
     "target": {
      "type": "word",
      "key": "pose"
@@ -7415,8 +7415,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bb5450eaa2e047",
     "target": {
      "type": "word",
      "key": "model"
@@ -7441,8 +7441,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-c03e26b7065e1a",
     "target": {
      "type": "word",
      "key": "habitat"
@@ -7467,8 +7467,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-28682d4c7fc060",
     "target": {
      "type": "word",
      "key": "humidity"
@@ -7519,8 +7519,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-ace45f2f153e95",
     "target": {
      "type": "word",
      "key": "absorbent"
@@ -7727,8 +7727,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-7384ae51c295ee",
     "target": {
      "type": "word",
      "key": "crunchy"
@@ -7753,8 +7753,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-9fb9df31752b5a",
     "target": {
      "type": "word",
      "key": "soggy"
@@ -7779,8 +7779,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-43333a3333e119",
     "target": {
      "type": "word",
      "key": "filling"
@@ -7805,8 +7805,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-631a6477eb2592",
     "target": {
      "type": "word",
      "key": "dressing"
@@ -7857,8 +7857,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-ca8405d2091853",
     "target": {
      "type": "word",
      "key": "ingredients"
@@ -7883,8 +7883,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-49c6e1c39ba207",
     "target": {
      "type": "word",
      "key": "portion"
@@ -8013,8 +8013,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-bd756bdf8f98bf",
     "target": {
      "type": "word",
      "key": "production"
@@ -8039,8 +8039,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-bb8ddb04a6cbc3",
     "target": {
      "type": "word",
      "key": "produce"
@@ -8065,8 +8065,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-2343beeb4ab769",
     "target": {
      "type": "word",
      "key": "quotation"
@@ -8091,8 +8091,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f6db167dd22754",
     "target": {
      "type": "word",
      "key": "order"
@@ -8143,8 +8143,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-8731f9236ca4c8",
     "target": {
      "type": "word",
      "key": "delivery"
@@ -8169,8 +8169,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-53f034bfc2f7d4",
     "target": {
      "type": "word",
      "key": "logistics"
@@ -8195,8 +8195,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-37039f1066b0a3",
     "target": {
      "type": "word",
      "key": "renovate"
@@ -8247,8 +8247,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-dea09c0e5b45a2",
     "target": {
      "type": "word",
      "key": "delegate"
@@ -8273,8 +8273,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-3ca1fe44a01cd1",
     "target": {
      "type": "word",
      "key": "troubleshoot"
@@ -8325,8 +8325,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-2de04dfa8eaf0e",
     "target": {
      "type": "word",
      "key": "feedback"
@@ -8403,8 +8403,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-b3ca05add48cbe",
     "target": {
      "type": "word",
      "key": "grudge"
@@ -8455,8 +8455,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-b170b38b3a3e9d",
     "target": {
      "type": "word",
      "key": "despise"
@@ -8585,8 +8585,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-098459058ee9ca",
     "target": {
      "type": "word",
      "key": "sincere"
@@ -8611,8 +8611,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-ccf102f5a4840f",
     "target": {
      "type": "word",
      "key": "genuine"
@@ -8741,8 +8741,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-b890474600abfb",
     "target": {
      "type": "word",
      "key": "flabbergasted"
@@ -8767,8 +8767,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-f304ae59fcf5ad",
     "target": {
      "type": "word",
      "key": "discombobulated"
@@ -8819,8 +8819,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-6e7620f978a9bc",
     "target": {
      "type": "word",
      "key": "bamboozled"
@@ -8845,8 +8845,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-e6569b5636788a",
     "target": {
      "type": "word",
      "key": "preposterous"
@@ -8923,8 +8923,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-da6ce5e4e7cf7d",
     "target": {
      "type": "word",
      "key": "perspicacious"
@@ -9027,8 +9027,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-610688d5b8fdb8",
     "target": {
      "type": "word",
      "key": "cornucopia"
@@ -9079,8 +9079,8 @@
    },
    "current_playback": "none in the classroom; Words app and lessons use archived/browser audio",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-7b5b1cf2d0f7d2",
     "target": {
      "type": "word",
      "key": "go with the flow"
@@ -9288,8 +9288,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-6a57f8c0c41ba0",
     "target": {
      "type": "word",
      "key": "blue"
@@ -9396,8 +9396,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-2d29dbf026227b",
     "target": {
      "type": "word",
      "key": "purple"
@@ -9450,8 +9450,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-32b098c4a3cf1b",
     "target": {
      "type": "word",
      "key": "white"
@@ -9477,8 +9477,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-133397ddc5ceea",
     "target": {
      "type": "word",
      "key": "pink"
@@ -9504,8 +9504,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-1ad4d7aaddb997",
     "target": {
      "type": "word",
      "key": "brown"
@@ -9558,8 +9558,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-edcdcc3931858f",
     "target": {
      "type": "word",
      "key": "square"
@@ -9612,8 +9612,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-cefcb12eefc984",
     "target": {
      "type": "word",
      "key": "star"
@@ -9639,8 +9639,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-e4a18e9ad35ddb",
     "target": {
      "type": "word",
      "key": "heart"
@@ -9666,8 +9666,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-30c982ec9a66ac",
     "target": {
      "type": "word",
      "key": "rectangle"
@@ -9855,8 +9855,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-57e1db32051694",
     "target": {
      "type": "word",
      "key": "hand"
@@ -9909,8 +9909,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-944309711a090f",
     "target": {
      "type": "word",
      "key": "foot"
@@ -9963,8 +9963,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-e246333cebf4ab",
     "target": {
      "type": "word",
      "key": "tooth"
@@ -10152,8 +10152,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-e13b4096bd88d2",
     "target": {
      "type": "word",
      "key": "Sunday"
@@ -10503,8 +10503,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-1ba20eb46f2b8a",
     "target": {
      "type": "word",
      "key": "spring"
@@ -10530,8 +10530,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-aa5e8f3b3c1313",
     "target": {
      "type": "word",
      "key": "summer"
@@ -10557,8 +10557,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-43643dae3ea053",
     "target": {
      "type": "word",
      "key": "autumn"
@@ -10611,8 +10611,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-26ad8fdeb9ae75",
     "target": {
      "type": "word",
      "key": "It's three o'clock"
@@ -10692,8 +10692,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-7fe0e1781703f0",
     "target": {
      "type": "word",
      "key": "It's quarter to three"
@@ -10719,8 +10719,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "edu-527faaf0bbb15e",
     "target": {
      "type": "word",
      "key": "It's ten past seven"
