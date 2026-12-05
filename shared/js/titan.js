@@ -31,11 +31,16 @@
     for (const it of KB.intents) { const s = score(q, it.keys); if (s > bs) { bs = s; best = it; } }
     // lesson search: words in question vs lesson keywords
     const hits = IDX.lessons.map(l => ({l, s: score(q, l.keywords)})).filter(x => x.s >= 2).sort((a,b)=>b.s-a.s).slice(0,3);
+    /* Same public resource index as the global search (no AI service). Used when no scripted intent is a confident match. */
+    const sr = (A.search && A.search.ready()) ? A.search.find(qRaw, 4) : [];
+    const srLinks = () => sr.map(r => [(L === 'hu' ? (r.hu || r.en) : r.en), r.url]);
+    if (sr.length && sr[0].score >= 14 && (!best || bs < 4)) return {text: A.t('titan.searchFound'), links: srLinks()};
     if (best && bs >= 2) {
       const out = {text: best[L] || best.en, links: (best.links||[]).slice(), prompt: best.prompt ? (best.prompt[L]||best.prompt.en) : null};
       if (best.withLessons && hits.length) hits.forEach(h => out.links.push([h.l.title, h.l.href]));
       return out;
     }
+    if (sr.length) return {text: A.t('titan.searchFound'), links: srLinks()};
     if (hits.length) return {text: A.t('titan.found'), links: hits.map(h => [h.l.title, h.l.href])};
     return {text: A.t('titan.unknown'), links: [['t:pillar.test','test/'],['t:pillar.learn','learn/'],['t:pillar.play','play/'],['t:pillar.progress','progress/'],['t:fb2.open','#feedback'],['t:nav.contact','about/#contact']]};
   }
@@ -125,5 +130,5 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel && panel.classList.contains('open')) toggle(false); });
   window.Angolon.titan = {open: () => toggle(true), ask, answer, add, practice: () => { toggle(true); panel.classList.add('answering'); if (window.AngolonMiniTeach) window.AngolonMiniTeach.start({add, log: () => log}); }};
   window.addEventListener('angolon:ready', build);
-  if (document.querySelector('.ag-header')) build();
+  if (document.querySelector('.ag-header')) { build(); let n = 0; const pre = () => { if (A.search) A.search.load().catch(() => {}); else if (n++ < 20) setTimeout(pre, 500); }; setTimeout(pre, 600); }
 })();

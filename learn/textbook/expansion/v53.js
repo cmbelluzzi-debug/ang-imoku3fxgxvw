@@ -153,16 +153,17 @@
     // listening challenge
     const box = h('div',{class:'section v53-challenge'}, h('h2',{}, '🎯 '+tr('Listening challenge','Hallás utáni feladat')), hu(s.kind==='rhyme' ? 'Hallgasd meg a szót, és válaszd ki, mi rímel rá.' : 'Hallgasd meg, és koppints arra, amit hallottál.'));
     const area = h('div',{}); const f = fb(); let n=0, ok=0; const sc = h('div',{class:'v53-score'});
-    const round = () => { area.innerHTML=''; f.innerHTML=''; let target, opts, prompt;
+    const round = (auto) => { area.innerHTML=''; f.innerHTML=''; let target, opts, prompt;
       if (s.kind==='rhyme') { const g = pick(s.groups); const a = s.items[g[0]], b = s.items[g[1]]; prompt = a; target = b; const others = shuffle(s.items.filter(x=>x!==a && x!==b)).slice(0,2); opts = shuffle([b, ...others]); }
       else if (s.groups) { const g = pick(s.groups); opts = g.map(i=>s.items[i]); target = pick(opts); prompt = target; }
       else { target = pick(s.items); opts = shuffle([target, ...shuffle(s.items.filter(x=>x!==target)).slice(0,3)]); prompt = target; }
       area.append(h('div',{class:'row'}, h('button',{class:'btn',onclick:()=>play(prompt)}, '▶ '+tr('Listen','Hallgasd')), s.kind==='rhyme'? h('b',{}, prompt.v+' '+prompt.t+' → ?') : null));
       let done=false;
       area.append(h('div',{class:'v53-tiles'}, opts.map(o => tile(o, s.kind, (e)=>{ if(done) return; done=true; n++; if (o===target){ ok++; e.currentTarget.classList.add('right'); good(f, target.t); } else { e.currentTarget.classList.add('wrong'); bad(f, tr('It was: ','Ez volt: ')+target.t); } sc.textContent = ok+' / '+n; }))));
-      area.append(h('button',{class:'btn small alt',onclick:()=>{ round(); setTimeout(()=>play(s.kind==='rhyme'?null:null),0); }}, tr('Next','Következő')+' →'));
-      setTimeout(()=>play(prompt), 150); };
-    box.append(area, f, sc); root.append(box); round();
+      area.append(h('button',{class:'btn small alt',onclick:()=>{ round(true); }}, tr('Next','Következő')+' →'));
+      /* Audio starts only after a deliberate action: Listen, or Next (an intentional click). Opening the page never plays. */
+      if (auto) setTimeout(()=>play(prompt), 150); };
+    box.append(area, f, sc); root.append(box); round(false);
   }
 
   /* ---------- Vocabulary collections ---------- */
@@ -200,7 +201,7 @@
       const hard = Object.keys(st.hard).map(en => d.vocab.flatMap(x=>x.words).find(w=>w.en===en)).filter(Boolean).filter(w=>!today.includes(w)).slice(0,5);
       const steps = [
         ['1. '+tr('New words','Új szavak'), box => { box.append(hu('Hallgasd meg és olvasd el a szavakat a példamondattal. A magyar csak segítség.')); today.forEach(w => box.append(h('div',{class:'vcard'}, AP.playBtn(w.audio||null, w.en, w.en), h('div',{}, h('b',{},w.en),' = ',h('span',{class:'hu'},w.hu), h('div',{class:'meta'}, w.definition), h('i',{}, w.example), ' ', h('button',{class:'btn small alt',onclick:()=>say(w.example,'Example')}, '▶ '+AP.t('ui.example','example')))))); }],
-        ['2. '+tr('Listen','Hallgasd'), box => { box.append(hu('Hallgasd meg a mondatot, és válaszd ki, melyik szó volt benne.')); quizRound(box, today, w => { say(w.example,'?'); return h('button',{class:'btn',onclick:()=>say(w.example,'?')}, '▶ '+tr('Play the sentence','Mondat lejátszása')); }); }],
+        ['2. '+tr('Listen','Hallgasd'), box => { box.append(hu('Hallgasd meg a mondatot, és válaszd ki, melyik szó volt benne.')); quizRound(box, today, w => { return h('button',{class:'btn',onclick:()=>say(w.example,'?')}, '▶ '+tr('Play the sentence','Mondat lejátszása')); }); }],
         ['3. '+tr('Read','Olvasd'), box => { box.append(hu('Olvasd el a mondatot, és válaszd ki a hiányzó szót.')); quizRound(box, today, w => h('p',{}, w.example.replace(new RegExp(w.en.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'),'_____'))); }],
         ['4. '+tr('Recall','Felidézés'), box => { box.append(hu('Írd be a szót. Először magyarról angolra, aztán angolról magyarra. Ékezet nélkül is elfogadjuk a magyart.')); recall(box, today); }],
         ['5. '+tr('Speak','Beszélj'), box => { box.append(h('p',{}, tr('Talk for 30–60 seconds about your day. Use at least two of today\'s words: ','Beszélj 30–60 másodpercig a napodról. Használj legalább két mai szót: '), h('b',{}, today.map(w=>w.en).join(', '))), h('p',{class:'note'}, tr('No recording, no automatic scoring.','Nincs felvétel és nincs automatikus értékelés.'))); const w = h('div',{class:'widget'}); box.append(w); AP.mount('speak-timer', w, {}); }],

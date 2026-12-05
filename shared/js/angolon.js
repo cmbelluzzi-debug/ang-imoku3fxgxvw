@@ -49,7 +49,7 @@
     ['home','','nav2.home'], ['learn','learn/','nav2.learn'], ['play','play/','nav2.games'], ['words','words/','nav2.words'], ['test','test/','nav2.tests'], ['plus','plus/','nav2.plus']
   ];
   /* Extra direct links that appear only when the header is wide enough (they are always in the drawer). */
-  const NAVX = [['classroom','classroom/','nav.classroom','ag-nx1'], ['parents','parents/','nav.parents','ag-nx1'], ['services','services/','nav.services','ag-nx1'], ['methodology','methodology/','nav.methodology','ag-nx1'], ['about','about/','nav.about','ag-nx2']];
+  const NAVX = [['classroom','classroom/','nav.classroom','ag-nx0'], ['parents','parents/','nav.parents','ag-nx1'], ['services','services/','nav.services','ag-nx1'], ['methodology','methodology/','nav.methodology','ag-nx1'], ['about','about/','nav.about','ag-nx2']];
   /* The hamburger drawer lists every destination on the site, in groups. Items marked 'chrisler' are not hidden in the drawer, they simply say who they are for. */
   const DRAWER = [
     ['dr.g.class', [['classroom/','dr.class.hub'], ['classroom/#/picture','cls.n.pic'], ['classroom/#/words','cls.n.words'], ['classroom/#/numbers','cls.n.num'], ['classroom/#/vw','cls.n.vw'], ['classroom/#/usedto','cls.n.used'], ['classroom/#/talk','cls.n.talk']]],
@@ -83,6 +83,7 @@
       <a class="ag-brand" href="${A.href('')}" aria-label="AngolOn"><img src="${ROOT}shared/media/angolon-logo-v3-sm.webp" alt="AngolOn" width="204" height="68"></a>
       <nav class="ag-nav" id="ag-nav" aria-label="Main">${NAV.map(([id,p,k]) => link(id,p,k,'ag-nl')).join('')}${NAVX.map(([id,p,k,c]) => link(id,p,k,'ag-nl ag-nx ' + c)).join('')}</nav>
       <div class="ag-top-actions">
+        <button type="button" class="ag-search" data-agsearch aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
         <div class="ag-lang" role="group" aria-label="Language / Nyelv">
           <button data-setlang="en" aria-pressed="false" title="English">EN</button>
           <button data-setlang="hu" aria-pressed="false" title="Magyar">HU</button>
@@ -97,6 +98,7 @@
         <div class="ag-dr-foot"><a class="ag-dr-fb" href="${fb||'#'}" target="_blank" rel="noopener">${FB_SVG}<span>Facebook</span></a></div>
       </aside>`;
     document.body.prepend(h);
+    if (!document.getElementById('ag-search-js')) { const sj = document.createElement('script'); sj.id = 'ag-search-js'; sj.src = ROOT + 'shared/js/search.js'; sj.defer = true; document.head.append(sj); }
     const m = h.querySelector('.ag-menu'), dr = h.querySelector('.ag-drawer'), sc = h.querySelector('.ag-scrim');
     document.body.append(sc, dr);  /* outside the header: its backdrop filter would otherwise clip fixed children */
     const setOpen = o => { dr.hidden = !o; sc.hidden = !o; m.setAttribute('aria-expanded', String(o)); document.body.classList.toggle('nav-open', o); if (o) { const f = dr.querySelector('a'); f && f.focus({preventScroll:true}); } else m.focus({preventScroll:true}); };
