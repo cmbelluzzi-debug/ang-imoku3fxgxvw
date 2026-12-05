@@ -206,8 +206,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-4588420fed40d7",
     "target": {
      "type": "word",
      "key": "sixteen"
@@ -235,8 +235,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-79794c6247aca0",
     "target": {
      "type": "word",
      "key": "sixty"
@@ -351,8 +351,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-51929e21413081",
     "target": {
      "type": "word",
      "key": "eighty"
@@ -409,8 +409,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "eng-79e778b95b9941",
     "target": {
      "type": "word",
      "key": "ninety"

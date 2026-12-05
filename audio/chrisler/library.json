@@ -20961,6 +20961,134 @@
    "edu": true,
    "source": "Codex bulk coverage bulk09",
    "fallback": "existing playback"
+  },
+  {
+   "id": "eng-51929e21413081",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "eighty",
+    "hu": "eighty"
+   },
+   "lang": "en-US",
+   "src": "edu/eng-51929e21413081-bulk-v3.mp3",
+   "transcript": "edu/eng-51929e21413081-bulk-v3.txt",
+   "timing": "edu/eng-51929e21413081-bulk-v3.timing.json",
+   "duration": 0,
+   "sha256": "8c3cca6153b0fe67762ad2370423d9b54b586856c82d250f4b138ee2e4c0af3c",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "eighty"
+    }
+   ],
+   "routes": [
+    "sound-studio:numbers:eighty"
+   ],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage priority-precision",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "eng-79e778b95b9941",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "ninety",
+    "hu": "ninety"
+   },
+   "lang": "en-US",
+   "src": "edu/eng-79e778b95b9941-bulk-v3.mp3",
+   "transcript": "edu/eng-79e778b95b9941-bulk-v3.txt",
+   "timing": "edu/eng-79e778b95b9941-bulk-v3.timing.json",
+   "duration": 0,
+   "sha256": "7bf4ea93a943cfd12071bfa58bc8550b21ccecf328094ca579e87a2def04e22f",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "ninety"
+    }
+   ],
+   "routes": [
+    "sound-studio:numbers:ninety"
+   ],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage priority-precision",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "eng-4588420fed40d7",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "sixteen",
+    "hu": "sixteen"
+   },
+   "lang": "en-US",
+   "src": "edu/eng-4588420fed40d7-bulk-v3.mp3",
+   "transcript": "edu/eng-4588420fed40d7-bulk-v3.txt",
+   "timing": "edu/eng-4588420fed40d7-bulk-v3.timing.json",
+   "duration": 0,
+   "sha256": "47176ef02b30ab674ecdfc0e9d5de50a59a057dab1de099c36bbfb8cd38b5f32",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "sixteen"
+    }
+   ],
+   "routes": [
+    "sound-studio:numbers:sixteen"
+   ],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage priority-precision",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "eng-79794c6247aca0",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "sixty",
+    "hu": "sixty"
+   },
+   "lang": "en-US",
+   "src": "edu/eng-79794c6247aca0-bulk-v3.mp3",
+   "transcript": "edu/eng-79794c6247aca0-bulk-v3.txt",
+   "timing": "edu/eng-79794c6247aca0-bulk-v3.timing.json",
+   "duration": 0,
+   "sha256": "1e0eaab7c1344b77bfce12e2da920aef0dff3eee99d65937759fa0b747381811",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "sixty"
+    }
+   ],
+   "routes": [
+    "sound-studio:numbers:sixty"
+   ],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage priority-precision",
+   "fallback": "existing playback"
   }
  ],
  "kinds": [
@@ -20987,5 +21115,5 @@
  },
  "targets_doc": "targets: [{type:'word'|'grammar'|'assessment-item'|'lesson'|'topic', key:'<canonical id or exact text>'}]. Angolon.voice.find({type,key}) returns the matching track; none is a normal answer (the page then stays silent, never speaks with another voice).",
  "edu_package": "Codex Onset Review final-v2 (overlay sha fae5913...)",
- "edu_bulk_package": "Codex English Voice A Bulk Coverage v3 (through bulk09)"
+ "edu_bulk_package": "Codex English Voice A Bulk Coverage v3 (through priority-precision-MANIFEST.json)"
 }
