@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "Measured gated speech onset and full canonical utterance",
+  "cues": [
+    {
+      "t0": 0.13,
+      "t1": 1.07,
+      "text": "Close your book."
+    }
+  ]
+}

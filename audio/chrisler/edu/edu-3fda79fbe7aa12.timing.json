@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "Local ASR timing anchored by measured signal; canonical English cue",
+  "cues": [
+    {
+      "t0": 0,
+      "t1": 2.78,
+      "text": "Tell me a story with a beginning, middle and end."
+    }
+  ]
+}

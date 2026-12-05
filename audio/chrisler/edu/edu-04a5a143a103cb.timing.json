@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "Local ASR timing anchored by measured signal; canonical English cue",
+  "cues": [
+    {
+      "t0": 0,
+      "t1": 2.32,
+      "text": "How would you describe your day, and why?"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "Local ASR timing anchored by measured signal; canonical English cue",
+  "cues": [
+    {
+      "t0": 0,
+      "t1": 0.6,
+      "text": "basket"
+    }
+  ]
+}

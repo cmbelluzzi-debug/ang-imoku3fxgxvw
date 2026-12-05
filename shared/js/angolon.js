@@ -98,6 +98,7 @@
         <div class="ag-dr-foot"><a class="ag-dr-fb" href="${fb||'#'}" target="_blank" rel="noopener">${FB_SVG}<span>Facebook</span></a></div>
       </aside>`;
     document.body.prepend(h);
+    reviewPill();
     if (!document.getElementById('ag-search-js')) { const sj = document.createElement('script'); sj.id = 'ag-search-js'; sj.src = ROOT + 'shared/js/search.js'; sj.defer = true; document.head.append(sj); }
     const m = h.querySelector('.ag-menu'), dr = h.querySelector('.ag-drawer'), sc = h.querySelector('.ag-scrim');
     document.body.append(sc, dr);  /* outside the header: its backdrop filter would otherwise clip fixed children */
@@ -108,6 +109,18 @@
     dr.addEventListener('click', e => { if (e.target.closest('a') && e.target.closest('a').getAttribute('href') === '#') e.preventDefault(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dr.hidden) setOpen(false); });
   }
+  /* Educational Voice A clips stay in review: they play only while this preview is on (?audioreview=1, remembered; ?audioreview=0 or the pill turns it off). */
+  function reviewPill(){
+    let on = false; try { const q = location.search; if (/[?&]audioreview=1\b/.test(q)) localStorage.setItem('angolon.audio.review', '1'); if (/[?&]audioreview=0\b/.test(q)) localStorage.removeItem('angolon.audio.review'); on = localStorage.getItem('angolon.audio.review') === '1'; } catch(e){}
+    const old = document.getElementById('ag-review-pill'); if (old) old.remove(); if (!on || !document.body) return;
+    const d = document.createElement('div'); d.id = 'ag-review-pill'; d.setAttribute('role', 'status');
+    d.style.cssText = 'position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:1200;display:flex;align-items:center;gap:8px;background:#0F4A52;color:#fff;font:700 13px/1.2 system-ui,sans-serif;padding:7px 8px 7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:calc(100vw - 90px)';
+    const t = document.createElement('span'); t.textContent = lang === 'hu' ? 'Hangpróba: Voice A (felülvizsgálat)' : 'Voice A review preview';
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = lang === 'hu' ? 'Kikapcs.' : 'Turn off'; b.style.cssText = 'min-height:32px;border-radius:999px;border:0;background:#fff;color:#0F4A52;font:700 13px system-ui,sans-serif;padding:0 12px;cursor:pointer';
+    b.addEventListener('click', () => { try { localStorage.removeItem('angolon.audio.review'); } catch(e){} d.remove(); });
+    d.append(t, b); document.body.append(d);
+  }
+  window.addEventListener('angolon:lang', () => reviewPill());
   function back(){
     if (PAGE === 'home' || document.querySelector('[data-no-back]')) return;
     const main = document.getElementById('main'); if (!main) return;

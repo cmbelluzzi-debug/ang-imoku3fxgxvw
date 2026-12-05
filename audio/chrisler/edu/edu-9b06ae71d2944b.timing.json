@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "Local ASR timing anchored by measured signal; canonical English cue",
+  "cues": [
+    {
+      "t0": 0,
+      "t1": 3.64,
+      "text": "What do you hope will change in the world in the next ten years?"
+    }
+  ]
+}

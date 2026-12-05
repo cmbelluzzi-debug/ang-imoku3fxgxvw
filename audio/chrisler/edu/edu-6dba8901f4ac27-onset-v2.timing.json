@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "Measured gated speech onset and full canonical utterance",
+  "cues": [
+    {
+      "t0": 0.05,
+      "t1": 1.05,
+      "text": "bag"
+    }
+  ]
+}
