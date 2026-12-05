@@ -126,7 +126,7 @@
   }
   function startPractice(api){
     const pool = Q.slice().sort(() => Math.random() - .5).slice(0, 5); sess = {items:pool, n:0, right:0, miss:[]};
-    bubble(api, 'bot', A.lang() === 'hu' ? 'Gyakoroljunk! Öt rövid kérdés jön. Nem teszt, nincs pontszám a szintedre, és a hiba rendben van.' : 'Let’s practice! Five short questions. It is not a test, it does not set your level, and mistakes are fine.');
+    bubble(api, 'bot', A.lang() === 'hu' ? 'Gyakoroljunk! Öt rövid kérdés jön. Nem teszt, nincs pontszám a szintedre, és a hiba rendben van.' : 'Let’s practice! Five short questions. It is not a test, it does not set your level, and mistakes are fine.', {links: (A.voice && A.voice.has({slot:'practice-start'})) ? [[A.lang() === 'hu' ? '🔊 Chrisler bátorítása' : '🔊 A word from Chrisler', '#chrisler:encouragement']] : null});
     nextQ(api);
   }
   function handle(qRaw, api){
@@ -141,6 +141,8 @@
     if (W.habit.test(q)) { bubble(api, 'bot', L(pick(HAB)) + '\n\n' + (hu ? 'Kevés idő is elég.' : 'A little time is enough.'), {links:[['Mini', '#practice']]}); return true; }
     return false;
   }
+  /* Chrisler's audio layer is available on every page that has Mini. */
+  if (!window.Angolon.chrisler && !document.getElementById('cv-js')) { const j = document.createElement('script'); j.id = 'cv-js'; j.src = A.root + 'shared/js/chrisler-voice.js?v=3'; document.head.append(j); }
   A.miniTeach = {handle, start: startPractice, questions: Q, topics: TOPICS, root: rootChoices, choose, showRoot, tree: TREE};
   window.AngolonMiniTeach = A.miniTeach;
   /* The "#practice" chip link starts a practice round. */

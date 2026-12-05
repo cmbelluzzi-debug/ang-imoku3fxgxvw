@@ -33,3 +33,7 @@ body.cv-open .hv-note{visibility:hidden}
  .cv-follow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}.cv-follow::-webkit-scrollbar{display:none}.cv-chip{white-space:nowrap;flex:0 0 auto}
 }
 @media(max-width:900px){.cv-say{min-height:2.7em}.cv-chip{min-height:34px}.cv-pp{width:42px;height:42px}.cv-btn{height:38px}}
+/* seek bar: larger touch target without changing the look */
+.cv-prog{position:relative;cursor:pointer;touch-action:none}.cv-prog::before{content:"";position:absolute;left:0;right:0;top:-10px;bottom:-10px}.cv-prog:focus-visible{outline:2px solid #1F7A74;outline-offset:3px}
+/* inline "Listen to Chrisler" chip */
+.cv-listen{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:1.5px solid #1F7A74;border-radius:999px;background:#FFFBF0;color:#145A55;font-weight:600;font-size:.95rem;font-family:inherit;cursor:pointer}.cv-listen:hover{background:#EAF4F1}.cv-listen svg{color:#1F7A74}

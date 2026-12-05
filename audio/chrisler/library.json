@@ -1,10 +1,12 @@
 {
- "schema": "angolon.chrisler-library.v2",
- "note": "Chrisler (Voice A, frozen identity; recordings by Codex). TO ADD A RECORDING: put the MP3 in this folder and add one entry to tracks. No code change, no redesign. A track may be a whole file or a playback range (start/end seconds) of one file. Only files listed here are ever played. status review = private review, approved = approved for production. The website never uses another voice or browser speech for Chrisler.",
+ "schema": "angolon.chrisler-library.v3",
+ "note": "Chrisler (Voice A, frozen identity; recordings by Codex). TO ADD A RECORDING: put the MP3 in this folder and add one entry to tracks. No code change. A track may be a whole file or a playback range (start/end seconds) of one file. Only files listed here are ever played. status review = private review, approved = approved for production. kind says what the recording is for; slot ties it to a fixed place on the site; targets tie it to content (a word, a grammar point, an assessment item) so any page can ask for 'Chrisler saying X'. Never another voice or browser speech for Chrisler. Existing non-Chrisler audio (lesson clips, brand jingle) is not routed through this library and is untouched.",
  "pronunciation": {
   "owner": "Codex",
-  "status": "pending",
-  "note": "Chris approved A2 for AngolOn and S1 for stapler (Voice A Pronunciation Comparison). Codex applies them through the permanent synthesis pronunciation dictionary and re-renders; written spellings are never changed. The current welcome recording still has the old pronunciation."
+  "status": "applied",
+  "dictionary": "chrisler-voice-v2-en-US 1.0.0 (A2: Angolon→Ongolon, S1: stapler→Staypler; synthesis input only)",
+  "dictionary_sha256": "8840e99bf368cd283351d505bcb452144c077f75fc278cffabdfd97e97216f38",
+  "note": "Applied by Codex in the 2026-12-05 pack (short clips and the three patched sentences of the long form). Written captions always keep the official spellings. Awaiting Chris's listening approval."
  },
  "categories": [
   {
@@ -73,6 +75,34 @@
  ],
  "tracks": [
   {
+   "id": "welcome-short",
+   "category": "welcome",
+   "kind": "greeting",
+   "title": {
+    "en": "Welcome to Angolon",
+    "hu": "Üdvözöl az Angolon"
+   },
+   "ask": {
+    "en": "Say hello",
+    "hu": "Köszönj"
+   },
+   "src": "welcome-short-v1.mp3",
+   "transcript": "welcome-short-v1.txt",
+   "timing": "welcome-short-v1.timing.json",
+   "duration": 11.305,
+   "follow": [
+    "full",
+    "find-your-level",
+    "mini-intro"
+   ],
+   "slot": "home-welcome",
+   "lang": "en-US",
+   "sha256": "b9662e76c8a53008b1d4858e95fed59fc6b56cc065350045001d22bd6e1e5dd5",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+  },
+  {
    "id": "hello",
    "category": "welcome",
    "title": {
@@ -84,11 +114,11 @@
     "hu": "Köszönj"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 0.12,
    "end": 6.43,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
@@ -97,8 +127,8 @@
     "habit",
     "mini"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited.",
-   "slot": "home-welcome"
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "greeting"
   },
   {
    "id": "how-i-started",
@@ -112,18 +142,19 @@
     "hu": "Hogyan kezdtél?"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 6.68,
    "end": 44.16,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "living-in-hungary",
     "mistakes"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "story"
   },
   {
    "id": "living-in-hungary",
@@ -137,18 +168,19 @@
     "hu": "Élet Magyarországon?"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 44.67,
    "end": 59.81,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "ukulele",
     "mistakes"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "story"
   },
   {
    "id": "ukulele",
@@ -162,18 +194,19 @@
     "hu": "A ukulele-sztori"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 60.17,
    "end": 79.95,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "mistakes",
     "habit"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "story"
   },
   {
    "id": "mistakes",
@@ -187,18 +220,19 @@
     "hu": "Miért hibázzak?"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 80.26,
    "end": 108.2,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "habit",
     "interests"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "encouragement"
   },
   {
    "id": "habit",
@@ -212,18 +246,19 @@
     "hu": "Szokás vagy kötelesség?"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 108.63,
    "end": 126.66,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "interests",
     "your-turn"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "advice"
   },
   {
    "id": "interests",
@@ -237,18 +272,19 @@
     "hu": "Kezdjem azzal, amit szeretek"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 126.83,
    "end": 141.96,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "technology",
     "explore"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "advice"
   },
   {
    "id": "technology",
@@ -262,18 +298,19 @@
     "hu": "Hogyan segít a tech?"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 142.37,
    "end": 156.96,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "explore",
     "mini"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "advice"
   },
   {
    "id": "explore",
@@ -287,18 +324,19 @@
     "hu": "Mit csinálhatok itt?"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 157.39,
    "end": 174.07,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "mini",
     "your-turn"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "guidance"
   },
   {
    "id": "mini",
@@ -312,18 +350,19 @@
     "hu": "Ki az a Mini?"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 174.26,
    "end": 188.15,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "your-turn",
     "full"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "guidance"
   },
   {
    "id": "your-turn",
@@ -337,18 +376,19 @@
     "hu": "Valami, amit kipróbálok"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 188.28,
    "end": 206.19,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "habit",
     "full"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited."
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "kind": "advice"
   },
   {
    "id": "full",
@@ -362,18 +402,157 @@
     "hu": "A teljes köszöntő"
    },
    "lang": "en-US",
-   "src": "welcome-long-v1.mp3",
+   "src": "welcome-long-v2.mp3",
    "start": 0.12,
    "end": 206.19,
-   "timing": "welcome-long-v1.timing.json",
-   "sha256": "ac83ede072fdd02427cb7c78100177af15f9695f72b86afc2508fa6ec41904b8",
+   "timing": "welcome-long-v2.timing.json",
+   "sha256": "54f7d2fd956012db98bdca320ec70b7c39354e60d551465f48672ab34abb05bb",
    "voice": "Voice A (Chrisler Voice V2, frozen)",
    "status": "review",
    "follow": [
     "hello"
    ],
-   "source": "Chapter of the Codex long-form welcome (3:26). Playback range only: the audio is not edited.",
-   "transcript": "welcome-long-v1.txt"
+   "source": "Chapter of the Codex long-form welcome (corrected pronunciation, 2026-12-05) (3:26). Playback range only: the audio is not edited.",
+   "transcript": "welcome-long-v2.txt",
+   "kind": "greeting",
+   "slot": "home-long-form"
+  },
+  {
+   "id": "find-your-level",
+   "category": "guidance",
+   "kind": "assessment-intro",
+   "title": {
+    "en": "Find your level",
+    "hu": "Találd meg a szinted"
+   },
+   "ask": {
+    "en": "How do I find my level?",
+    "hu": "Hogyan találom meg a szintem?"
+   },
+   "src": "find-your-level-v1.mp3",
+   "transcript": "find-your-level-v1.txt",
+   "timing": "find-your-level-v1.timing.json",
+   "duration": 4.125,
+   "follow": [
+    "encouragement",
+    "learning-philosophy"
+   ],
+   "slot": "assessment-start",
+   "targets": [
+    {
+     "type": "assessment",
+     "key": "placement-start"
+    }
+   ],
+   "lang": "en-US",
+   "sha256": "8850a52d885f5b9624bb73d069156bc4ef1cea82516bd6f47ad180e4d876c8e0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+  },
+  {
+   "id": "learning-philosophy",
+   "category": "guidance",
+   "kind": "guidance",
+   "title": {
+    "en": "How you learn here",
+    "hu": "Hogyan tanulsz itt"
+   },
+   "ask": {
+    "en": "How do I learn here?",
+    "hu": "Hogyan tanulok itt?"
+   },
+   "src": "learning-philosophy-v1.mp3",
+   "transcript": "learning-philosophy-v1.txt",
+   "timing": "learning-philosophy-v1.timing.json",
+   "duration": 8.715,
+   "follow": [
+    "encouragement",
+    "mini-intro"
+   ],
+   "slot": "method-intro",
+   "lang": "en-US",
+   "sha256": "1ba64ea23c6b6b93138518674683338c1fbca6005412be7534492ef6f3f29650",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+  },
+  {
+   "id": "encouragement",
+   "category": "encouragement",
+   "kind": "encouragement",
+   "title": {
+    "en": "Don't worry about mistakes",
+    "hu": "Ne félj a hibáktól"
+   },
+   "ask": {
+    "en": "I'm nervous about speaking",
+    "hu": "Izgulok a beszéd miatt"
+   },
+   "src": "encouragement-v1.mp3",
+   "transcript": "encouragement-v1.txt",
+   "timing": "encouragement-v1.timing.json",
+   "duration": 6.285,
+   "follow": [
+    "mistakes",
+    "habit"
+   ],
+   "slot": "practice-start",
+   "lang": "en-US",
+   "sha256": "8718248a1c7264dc13c7388fdcad26163ff700b35a778dd869be6d81e4afa626",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
+  },
+  {
+   "id": "mini-intro",
+   "category": "guidance",
+   "kind": "guidance",
+   "title": {
+    "en": "Meet Mini",
+    "hu": "Ismerd meg Minit"
+   },
+   "ask": {
+    "en": "Who is Mini?",
+    "hu": "Ki az a Mini?"
+   },
+   "src": "introducing-mini-v1.mp3",
+   "transcript": "introducing-mini-v1.txt",
+   "timing": "introducing-mini-v1.timing.json",
+   "duration": 5.955,
+   "follow": [
+    "find-your-level",
+    "learning-philosophy"
+   ],
+   "slot": "mini-help",
+   "lang": "en-US",
+   "sha256": "abccb49233845a223c68be8dba12fbd555ce3f7a2a37dfa3573ddbb88055b049",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "review",
+   "source": "Codex Voice A Website Pack v1 (2026-12-05); final-render listening pending"
   }
- ]
+ ],
+ "kinds": [
+  "greeting",
+  "story",
+  "advice",
+  "encouragement",
+  "guidance",
+  "assessment-intro",
+  "assessment-prompt",
+  "assessment-feedback",
+  "vocabulary",
+  "pronunciation",
+  "grammar",
+  "mini-lesson"
+ ],
+ "slots_doc": {
+  "home-welcome": "Homepage Chrisler tap",
+  "home-long-form": "Long welcome (homepage menu, About)",
+  "assessment-start": "Tests: before the first activity",
+  "method-intro": "Methodology / About: learning philosophy",
+  "practice-start": "Before a speaking or practice activity",
+  "mini-help": "Beside Mini's help control"
+ },
+ "targets_doc": "targets: [{type:'word'|'grammar'|'assessment-item'|'lesson'|'topic', key:'<canonical id or exact text>'}]. Angolon.voice.find({type,key}) returns the matching track; none is a normal answer (the page then stays silent, never speaks with another voice)."
 }

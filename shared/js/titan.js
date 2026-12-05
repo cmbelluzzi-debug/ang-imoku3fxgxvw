@@ -47,7 +47,7 @@
       links.forEach(([label, href]) => { const a = document.createElement('a');
         a.textContent = label.startsWith('t:') ? A.t(label.slice(2)) : label;
         if (href.startsWith('ext:')) { const k = href.slice(4).split('.'); let v = (window.ANGOLON_CONFIG||{}).external||{}; k.forEach(x => v = v && v[x]); if (!v) return; href = v; }
-        if (/^#chrisler/.test(href)) { const cid = href.split(':')[1]; a.href = '#chrisler'; a.addEventListener('click', e => { e.preventDefault(); if (window.Angolon.chrisler) window.Angolon.chrisler.open(cid); }); d.append(a); return; } if (href === '#mode:chrisler') { a.href = '#mode'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.setMode('chrisler'); a.textContent = '✓ ' + a.textContent; }); d.append(a); return; } if (href === '#practice') { a.href = '#practice'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.titan.practice(); }); d.append(a); return; } if (href === '#feedback') { a.href = '#feedback'; a.addEventListener('click', e => { e.preventDefault(); if (A.feedback) A.feedback.open(); }); d.append(a); return; } a.href = /^https?:/.test(href) ? href : A.href(href); if (/^https?:/.test(href)) { a.target='_blank'; a.rel='noopener'; } d.append(a); });
+        if (/^#chrisler/.test(href)) { const cid = href.split(':')[1]; a.href = '#chrisler'; a.addEventListener('click', e => { e.preventDefault(); if (matchMedia('(max-width:640px)').matches && panel) toggle(false); if (window.Angolon.chrisler) window.Angolon.chrisler.open(cid); }); d.append(a); return; } if (href === '#mode:chrisler') { a.href = '#mode'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.setMode('chrisler'); a.textContent = '✓ ' + a.textContent; }); d.append(a); return; } if (href === '#practice') { a.href = '#practice'; a.addEventListener('click', e => { e.preventDefault(); window.Angolon.titan.practice(); }); d.append(a); return; } if (href === '#feedback') { a.href = '#feedback'; a.addEventListener('click', e => { e.preventDefault(); if (A.feedback) A.feedback.open(); }); d.append(a); return; } a.href = /^https?:/.test(href) ? href : A.href(href); if (/^https?:/.test(href)) { a.target='_blank'; a.rel='noopener'; } d.append(a); });
       m.append(d);
     }
     if (prompt) {
@@ -116,7 +116,7 @@
   }
   function toggle(open){
     panel.classList.toggle('open', open); const f = document.getElementById('titan-fab'); if (f) { f.classList.remove('min'); f.classList.toggle('hide', !!open); if (open) { f.classList.remove('bub-on'); } }
-    if (open && !log.children.length) add('bot', A.t('titan.hello.' + (A.page in (KB.greet||{}) ? A.page : 'home')));
+    if (open && !log.children.length) add('bot', A.t('titan.hello.' + (A.page in (KB.greet||{}) ? A.page : 'home')), (window.Angolon.voice && window.Angolon.voice.has({id:'mini-intro'})) ? [[A.lang() === 'hu' ? '🔊 Chrisler bemutat engem' : '🔊 Hear Chrisler introduce me', '#chrisler:mini-intro']] : null);
     if (open && !(window.matchMedia && matchMedia('(pointer:coarse)').matches)) input.focus(); else if (!open) A.stop();
   }
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel && panel.classList.contains('open')) toggle(false); });
