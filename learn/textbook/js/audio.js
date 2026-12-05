@@ -15,7 +15,14 @@
     /* Sound Studio only: pronunciation through the browser's built-in English voice (no recordings, no install, no cost). */
     speak(text, title, onEnd){
       /* Chris's authentic recordings (letter names, "vine") play where they exist; everything else keeps the browser voice below. */
-      if (window.AngolonAuthentic && AngolonAuthentic.play(text, () => { setPlaying(false); onEnd && onEnd(); })) { ui(title || text); setPlaying(true); return; }
+      const end = () => { setPlaying(false); onEnd && onEnd(); }, tx = String(text || '').trim();
+      if (window.AngolonAuthentic) {
+        /* A letter tapped before the recordings list has loaded waits for it instead of falling back to the synthetic voice. */
+        if (/^[A-Za-z]$/.test(tx) && !AngolonAuthentic.loaded()) { ui(title || text); setPlaying(true); AngolonAuthentic.ready().then(() => { if (!AngolonAuthentic.play(tx, end)) { setPlaying(false); } }); return; }
+        if (/^[A-Za-z](\s*,\s*[A-Za-z])+$/.test(tx) && AngolonAuthentic.playSeq(tx, end)) { ui(title || text); setPlaying(true); return; }
+        if (AngolonAuthentic.play(text, end)) { ui(title || text); setPlaying(true); return; }
+        if (AngolonAuthentic.playEdu(text, end)) { ui(title || text); setPlaying(true); return; }
+      }
       if (!('speechSynthesis' in window) || !text) return soon(title);
       const t = String(text).replace(/…/g,' ').replace(/^([A-Za-z])(\s*,\s*[A-Za-z])+$/, m => m.replace(/,/g,'.'));
       speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = parseFloat((document.getElementById('ab-rate')||{}).value) || .9;

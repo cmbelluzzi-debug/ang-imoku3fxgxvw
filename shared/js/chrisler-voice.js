@@ -38,7 +38,10 @@
   }
   const getJson = (f) => timing[f] ? Promise.resolve(timing[f]) : fetch(base() + f).then(r => r.ok ? r.json() : Promise.reject()).then(j => (timing[f] = j)).catch(() => null);
   const getText = (f) => texts[f] ? Promise.resolve(texts[f]) : fetch(base() + f).then(r => r.ok ? r.text() : Promise.reject()).then(t => (texts[f] = t)).catch(() => null);
-  const allTracks = () => (lib && lib.tracks) || [], tracks = () => allTracks().filter(t => t.status !== 'superseded');   /* superseded = kept only as a fallback (e.g. the synthetic version of a recording that now has an authentic one) */
+  /* Educational Voice A clips (edu:true) stay private-review until approved: they play only with ?audioreview=1 (remembered) or after status becomes "approved". */
+  const reviewOn = () => { try { if (/[?&]audioreview=1\b/.test(location.search)) localStorage.setItem('angolon.audio.review', '1'); if (/[?&]audioreview=0\b/.test(location.search)) localStorage.removeItem('angolon.audio.review'); return localStorage.getItem('angolon.audio.review') === '1'; } catch(e){ return false; } };
+  const gated = t => t.edu && t.status !== 'approved' && !reviewOn();
+  const allTracks = () => ((lib && lib.tracks) || []).filter(t => !gated(t)), tracks = () => allTracks().filter(t => t.status !== 'superseded');   /* superseded = kept only as a fallback (e.g. the synthetic version of a recording that now has an authentic one) */
   const mTracks = () => tracks().filter(t => t.menu !== false);   /* menu:false = findable by id, slot or target but not listed (letters, isolated sounds) */
   const byId = id => allTracks().find(t => t.id === id), bySlot = n => n ? tracks().find(t => t.slot === n) : undefined;
   const target = (type, key) => { key = String(key || '').trim().toLowerCase(); return tracks().find(t => (t.targets || []).some(x => x.type === type && String(x.key).trim().toLowerCase() === key)); };

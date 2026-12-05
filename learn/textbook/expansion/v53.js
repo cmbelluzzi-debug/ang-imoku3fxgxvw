@@ -134,6 +134,7 @@
     if (!s) { root.append(h('p',{}, 'Not found: '+id)); return; }
     root.append(...[h('h1',{}, s.title), wordsBox(s.words_links), hu(s.hu), voiceNote()].filter(x=>x!=null)); if (s.note) root.append(h('p',{class:'note'}, s.note));
     /* V5.6: phonics = letter-name clip + example-word clip (isolated letter SOUNDS cannot be produced cleanly by this TTS and need a human recording) */
+    if (window.AngolonAuthentic && /^(alphabet|letters|spelling)$/.test(s.id)) AngolonAuthentic.warm();
     const play = it => { if (s.id==='phonics') { const m=window.ANGOLON_AUDIO||{}, L=it.s.split(',')[0].trim().toUpperCase(), w=it.s.split(',').pop().trim(); const a=m[AngolonAudio.fnv('en|'+L)], b=m[AngolonAudio.fnv('en|'+w)]; return AP.audio.playSeq([a,b].filter(Boolean), it.t); } say(it.s, it.t, it.a); };
     root.append(h('div',{class:'section'}, h('h2',{}, '👂 '+tr('Tap and listen','Koppints és hallgasd')), h('div',{class:'v53-tiles'}, s.items.map(it => tile(it, s.kind, ()=>play(it))))));
     if (s.kind==='repeat') {
@@ -162,7 +163,7 @@
       area.append(h('div',{class:'v53-tiles'}, opts.map(o => tile(o, s.kind, (e)=>{ if(done) return; done=true; n++; if (o===target){ ok++; e.currentTarget.classList.add('right'); good(f, target.t); } else { e.currentTarget.classList.add('wrong'); bad(f, tr('It was: ','Ez volt: ')+target.t); } sc.textContent = ok+' / '+n; }))));
       area.append(h('button',{class:'btn small alt',onclick:()=>{ round(true); }}, tr('Next','Következő')+' →'));
       /* Audio starts only after a deliberate action: Listen, or Next (an intentional click). Opening the page never plays. */
-      if (auto) setTimeout(()=>play(prompt), 150); };
+      if (auto) play(prompt); };   /* synchronous: stays inside the tap, so iOS allows the audio */
     box.append(area, f, sc); root.append(box); round(false);
   }
 
