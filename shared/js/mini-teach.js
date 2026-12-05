@@ -143,7 +143,7 @@
   }
   /* Chrisler's audio layer is available on every page that has Mini. */
   if (!window.Angolon.chrisler && !document.getElementById('cv-js')) { const j = document.createElement('script'); j.id = 'cv-js'; j.src = A.root + 'shared/js/chrisler-voice.js?v=3'; document.head.append(j); }
-  A.miniTeach = {handle, start: startPractice, questions: Q, topics: TOPICS, root: rootChoices, choose, showRoot, tree: TREE};
+  A.miniTeach = {handle, start: startPractice, questions: Q, topics: TOPICS, root: rootChoices, choose, showRoot, tree: TREE, reset: () => { sess = null; }};
   window.AngolonMiniTeach = A.miniTeach;
   /* The "#practice" chip link starts a practice round. */
   document.addEventListener('click', e => { const a = e.target.closest('a[href="#practice"]'); if (a) { e.preventDefault(); if (A.titan && A.titan.practice) A.titan.practice(); } });

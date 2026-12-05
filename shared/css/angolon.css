@@ -539,3 +539,9 @@ html,body{max-width:100%;overflow-x:clip}
 @media print{.mini-pop{display:none!important}}
 /* unified warm parchment identity */
 body{background-image:radial-gradient(rgba(143,116,66,.045) 1px,transparent 1.2px);background-size:7px 7px}
+/* Language selector hardening: never shrink or clip "HU" (long Hungarian header text, larger system fonts, Safari metrics) */
+.ag-lang,.ta-lang{flex:0 0 auto}
+.ag-lang button,.ta-lang button{flex:0 0 auto;white-space:nowrap;overflow:visible;text-overflow:clip;min-width:44px;padding-left:10px;padding-right:10px;line-height:1.1;letter-spacing:0;box-sizing:border-box}
+/* touch targets: footer links were 23px tall */
+.ag-footer a{display:inline-block;padding:5px 0;min-height:32px;box-sizing:border-box;line-height:1.5}
+.ag-footer .cols a{display:block}

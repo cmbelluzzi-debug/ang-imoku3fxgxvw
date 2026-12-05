@@ -91,7 +91,7 @@
       r.onend = r.onerror = () => mic.classList.remove('on'); r.start();
     };
     A.apply(panel); A.apply(fab); renderSugg();
-    window.addEventListener('angolon:lang', () => { renderSugg(); });
+    window.addEventListener('angolon:lang', () => { renderSugg(); relang(); });
     document.querySelectorAll('[data-titan-ask]').forEach(b => b.addEventListener('click', () => { toggle(true); ask(b.dataset.titanAsk.startsWith('t:') ? A.t(b.dataset.titanAsk.slice(2)) : b.dataset.titanAsk); }));
     document.querySelectorAll('[data-titan-open]').forEach(b => b.addEventListener('click', () => toggle(true)));
   }
@@ -114,9 +114,12 @@
     const page = (KB.pageSuggestions||{})[A.page] || KB.pageSuggestions.home;
     page.forEach(k => { const b = document.createElement('button'); b.type='button'; b.textContent = A.t(k); b.onclick = () => ask(b.textContent); s.append(b); });
   }
+  /* Messages, answers and follow-up choices already in the chat are fixed text in the old language: restart the chat in the new one so Mini never mixes languages. */
+  function greet(){ add('bot', A.t('titan.hello.' + (A.page in (KB.greet||{}) ? A.page : 'home')), (window.Angolon.voice && window.Angolon.voice.has({id:'mini-intro'})) ? [[A.lang() === 'hu' ? '🔊 Chrisler bemutat engem' : '🔊 Hear Chrisler introduce me', '#chrisler:mini-intro']] : null); }
+  function relang(){ if (!log || !log.children.length) return; log.innerHTML = ''; panel.classList.remove('answering', 'sugg-open'); if (window.AngolonMiniTeach && window.AngolonMiniTeach.reset) window.AngolonMiniTeach.reset(); greet(); }
   function toggle(open){
     panel.classList.toggle('open', open); const f = document.getElementById('titan-fab'); if (f) { f.classList.remove('min'); f.classList.toggle('hide', !!open); if (open) { f.classList.remove('bub-on'); } }
-    if (open && !log.children.length) add('bot', A.t('titan.hello.' + (A.page in (KB.greet||{}) ? A.page : 'home')), (window.Angolon.voice && window.Angolon.voice.has({id:'mini-intro'})) ? [[A.lang() === 'hu' ? '🔊 Chrisler bemutat engem' : '🔊 Hear Chrisler introduce me', '#chrisler:mini-intro']] : null);
+    if (open && !log.children.length) greet();
     if (open && !(window.matchMedia && matchMedia('(pointer:coarse)').matches)) input.focus(); else if (!open) A.stop();
   }
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel && panel.classList.contains('open')) toggle(false); });

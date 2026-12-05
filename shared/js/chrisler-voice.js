@@ -17,6 +17,18 @@
   const L = (en, hu) => A.lang() === 'hu' ? hu : en;
   const pick = o => o ? (o[A.lang()] || o.en || '') : '';
   const base = () => A.root + 'audio/chrisler/';
+  /* Captions follow the interface language; the audio is always Chrisler's English. Hungarian captions are natural translations keyed by the exact English cue text (audio/chrisler/captions-hu.json); a cue without a translation shows its English. */
+  let huCap = null; const loadHu = () => huCap ? Promise.resolve(huCap) : fetch(base() + 'captions-hu.json').then(r => r.ok ? r.json() : Promise.reject()).then(j => (huCap = j.captions || {})).catch(() => (huCap = {}));
+  const ctext = c => { if (A.lang() !== 'hu' || !huCap) return c.text; const k = c.text.trim(); return huCap[k] || huCap[k.replace(/[’]/g, "'")] || c.text; };
+  let lastUserScroll = 0, activeCue = -1, curCue = 0;
+  /* Keep the spoken phrase in view by scrolling INSIDE the bubble (never the page). A manual scroll in the transcript pauses the following for a few seconds. */
+  function keepVisible(i){
+    curCue = i; const say = $('.cv-say'), now = $('.cv-now');
+    if (say && say.scrollHeight > say.clientHeight + 1) { const top = now.offsetTop - say.offsetTop - 2, bottom = top + now.offsetHeight + 4; say.scrollTop = Math.max(0, now.offsetHeight > say.clientHeight - 4 ? bottom - say.clientHeight : top); }
+    const f = $('.cv-full'); if (!f || f.hidden || i === activeCue) return; activeCue = i;
+    f.querySelectorAll('.cv-cue.on').forEach(x => x.classList.remove('on')); const el = f.querySelector('.cv-cue[data-i="' + i + '"]'); if (!el) return; el.classList.add('on');
+    if (Date.now() - lastUserScroll > 4000) { const fr = f.getBoundingClientRect(), er = el.getBoundingClientRect(), top = f.scrollTop + (er.top - fr.top) - Math.max(0, (f.clientHeight - er.height) / 3); f.scrollTop = Math.max(0, top); }
+  }
   let lib = null, loadP = null, timing = {}, texts = {}, box, audio, cur = null, cues = [], raf = 0, ready = false, menu = null, showAll = false, opener = null, rangeEnd = 0, armed = false;
   const $ = s => box.querySelector(s);
   function load(){
@@ -59,7 +71,8 @@
     document.addEventListener('visibilitychange', () => { if (document.hidden && audio && !audio.paused) audio.pause(); });
     document.addEventListener('keydown', e => { if (box.hidden) return; if (e.key === 'Escape') close(); });
     window.addEventListener('resize', place); window.addEventListener('scroll', place, {passive:true});
-    window.addEventListener('angolon:lang', () => { if (!box.hidden && cur) { renderStatic(); } });
+    ['wheel', 'touchmove'].forEach(ev => box.addEventListener(ev, e => { if (e.target.closest && e.target.closest('.cv-full')) lastUserScroll = Date.now(); }, {passive:true}));
+    window.addEventListener('angolon:lang', () => { if (!box.hidden && cur) { loadHu().then(() => { renderStatic(); if (cues.length) sync(audio.currentTime || (cur.start || 0)); }); } });
   }
   const ICON_PLAY = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>', ICON_PAUSE = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
   function paint(){
@@ -78,14 +91,14 @@
   function sync(t){
     if (!cues.length) return;
     let i = cues.findIndex(c => t < c.t1); if (i < 0) i = cues.length - 1;
-    const c = cues[i], words = c.text.split(/\s+/), f = Math.max(0, Math.min(1, (t - c.t0) / Math.max(.3, c.t1 - c.t0 - .15)));
+    const c = cues[i], words = ctext(c).split(/\s+/), f = Math.max(0, Math.min(1, (t - c.t0) / Math.max(.3, c.t1 - c.t0 - .15)));
     $('.cv-now').textContent = words.slice(0, Math.max(1, Math.ceil(words.length * f))).join(' ');
-    $('.cv-prev').textContent = i > 0 ? cues[i - 1].text : '';
+    $('.cv-prev').textContent = i > 0 ? ctext(cues[i - 1]) : ''; keepVisible(i);
     const a = cur.start || 0, b = cur.end || audio.duration || 1; const pc = Math.max(0, Math.min(100, 100 * (t - a) / (b - a))); $('.cv-prog i').style.width = pc + '%'; $('.cv-prog').setAttribute('aria-valuenow', String(Math.round(pc))); $('.cv-time').textContent = fmt(Math.max(0, t - a)) + ' / ' + fmt(b - a);
   }
-  function finish(){ const last = cues[cues.length - 1]; if (last) { $('.cv-now').textContent = last.text; $('.cv-prev').textContent = cues.length > 1 ? cues[cues.length - 2].text : ''; } $('.cv-prog i').style.width = '100%'; $('.cv-status').textContent = L('Finished. Pick something else, or replay.', 'Vége. Válassz mást, vagy játszd le újra.'); paint(); }
+  function finish(){ const last = cues[cues.length - 1]; if (last) { $('.cv-now').textContent = ctext(last); $('.cv-prev').textContent = cues.length > 1 ? ctext(cues[cues.length - 2]) : ''; keepVisible(cues.length - 1); } $('.cv-prog i').style.width = '100%'; $('.cv-status').textContent = L('Finished. Pick something else, or replay.', 'Vége. Válassz mást, vagy játszd le újra.'); paint(); }
   function toggle(){ if (!cur) return; if (audio.paused) { if (rangeEnd && audio.currentTime >= rangeEnd - .05) return replay(); audio.play().catch(() => audio.dispatchEvent(new Event('error'))); } else audio.pause(); }
-  function stop(){ if (!cur) return; audio.pause(); try { audio.currentTime = cur.start || 0; } catch(e){} cancelAnimationFrame(raf); $('.cv-status').textContent = ''; $('.cv-prog i').style.width = '0%'; if (cues.length) { $('.cv-now').textContent = cues[0].text.split(/\s+/).slice(0, 1).join(' '); $('.cv-prev').textContent = ''; } paint(); }
+  function stop(){ if (!cur) return; audio.pause(); try { audio.currentTime = cur.start || 0; } catch(e){} cancelAnimationFrame(raf); $('.cv-status').textContent = ''; $('.cv-prog i').style.width = '0%'; if (cues.length) { $('.cv-now').textContent = ctext(cues[0]).split(/\s+/).slice(0, 1).join(' '); $('.cv-prev').textContent = ''; } paint(); }
   function replay(){ if (!cur) return; $('.cv-status').textContent = ''; try { audio.currentTime = cur.start || 0; } catch(e){} audio.play().catch(() => audio.dispatchEvent(new Event('error'))); }
   /* Cues: from the timing file (absolute seconds) restricted to the track range; otherwise the transcript text spread evenly over the range. */
   async function makeCues(t){
@@ -98,7 +111,7 @@
     $('.cv-title').textContent = pick(cur.title); $('.cv-txbtn').textContent = showAll ? L('Hide words', 'Elrejt') : L('Words', 'Szöveg'); $('.cv-txbtn').setAttribute('aria-expanded', String(showAll));
     paintFollow(); paintFull(); paint();
   }
-  function paintFull(){ const f = $('.cv-full'); f.hidden = !showAll; $('.cv-txbtn').textContent = showAll ? L('Hide words', 'Elrejt') : L('Words', 'Szöveg'); $('.cv-txbtn').setAttribute('aria-expanded', String(showAll)); if (showAll) { f.innerHTML = ''; const p = document.createElement('p'); p.textContent = cues.map(c => c.text).join(' '); f.append(p); } place(); }
+  function paintFull(){ const f = $('.cv-full'); f.hidden = !showAll; box.classList.toggle('cv-words', showAll); $('.cv-txbtn').textContent = showAll ? L('Hide words', 'Elrejt') : L('Words', 'Szöveg'); $('.cv-txbtn').setAttribute('aria-expanded', String(showAll)); if (showAll) { f.innerHTML = ''; const p = document.createElement('p'); cues.forEach((c, i) => { const sp = document.createElement('span'); sp.className = 'cv-cue'; sp.dataset.i = i; sp.textContent = ctext(c) + ' '; p.append(sp); }); f.append(p); } place(); if (showAll) { activeCue = -1; keepVisible(curCue); } }
   function paintFollow(){
     const f = $('.cv-follow'); f.innerHTML = ''; const mk = (label, fn, cls) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cv-chip' + (cls ? ' ' + cls : ''); b.textContent = label; b.onclick = fn; f.append(b); return b; };
     (cur.follow || []).map(byId).filter(Boolean).slice(0, 3).forEach(n => mk(pick(n.ask) || pick(n.title), () => play(n.id)));
@@ -152,7 +165,7 @@
     $('.cv-status').textContent = ''; $('.cv-now').textContent = ''; $('.cv-prev').textContent = ''; $('.cv-prog i').style.width = '0%'; $('.cv-time').textContent = '0:00 / ' + fmt((t.end || 0) - (t.start || 0));
     quiet(); audio.play().catch(() => audio.dispatchEvent(new Event('error')));
     renderStatic(); place();
-    cues = await makeCues(t); if (cur !== t) return; if (cues.length && audio.paused === false) sync(audio.currentTime); else if (cues.length) { $('.cv-now').textContent = cues[0].text.split(/\s+/)[0]; }
+    cues = await makeCues(t); if (A.lang() === 'hu') await loadHu(); if (cur !== t) return; if (cues.length && audio.paused === false) sync(audio.currentTime); else if (cues.length) { $('.cv-now').textContent = ctext(cues[0]).split(/\s+/)[0]; }
     paintFull(); paint(); const pp = $('.cv-pp'); if (wasHidden) { opener = document.activeElement; }
   }
   function open(id){ return play(typeof id === 'string' ? id : undefined); }

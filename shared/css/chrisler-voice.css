@@ -37,3 +37,9 @@ body.cv-open .hv-note{visibility:hidden}
 .cv-prog{position:relative;cursor:pointer;touch-action:none}.cv-prog::before{content:"";position:absolute;left:0;right:0;top:-10px;bottom:-10px}.cv-prog:focus-visible{outline:2px solid #1F7A74;outline-offset:3px}
 /* inline "Listen to Chrisler" chip */
 .cv-listen{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:1.5px solid #1F7A74;border-radius:999px;background:#FFFBF0;color:#145A55;font-weight:600;font-size:.95rem;font-family:inherit;cursor:pointer}.cv-listen:hover{background:#EAF4F1}.cv-listen svg{color:#1F7A74}
+
+/* captions: scroll inside the bubble, never the page */
+.cv-say{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.cv-full{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}.cv-bubble{overscroll-behavior:contain}
+.cv-cue{border-radius:4px;transition:background .15s}.cv-cue.on{background:#FBE9B8;box-shadow:0 0 0 2px #FBE9B8}
+.cv-say,.cv-full{flex:0 0 auto}.cv-full{min-height:min(8.5em,26vh)}
+.cv-bubble.cv-words{overflow:hidden}.cv-bubble.cv-words .cv-say{display:none}.cv-bubble.cv-words .cv-full{flex:1 1 auto;min-height:7em;max-height:none}
