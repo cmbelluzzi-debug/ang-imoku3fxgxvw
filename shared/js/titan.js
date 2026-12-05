@@ -106,7 +106,7 @@
     window.addEventListener('angolon:lang', tip); tip();
     let dis = false; try { dis = sessionStorage.getItem(SK) === '1'; } catch(_){}
     const phone = window.matchMedia && matchMedia('(max-width:640px)').matches, hasCard = !!document.querySelector('.titan-band');
-    if (!dis && !phone && !hasCard) setTimeout(() => { if (!panel.classList.contains('open')) fab.classList.add('bub-on'); }, 1200);
+    if (!dis && !phone && !hasCard && !document.body.classList.contains('cls')) setTimeout(() => { if (!panel.classList.contains('open')) fab.classList.add('bub-on'); }, 1200);
   }
   function renderSugg(){
     const s = panel.querySelector('.titan-sugg'); s.innerHTML = '';

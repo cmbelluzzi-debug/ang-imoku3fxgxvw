@@ -49,10 +49,11 @@
     ['home','','nav2.home'], ['learn','learn/','nav2.learn'], ['play','play/','nav2.games'], ['words','words/','nav2.words'], ['test','test/','nav2.tests'], ['plus','plus/','nav2.plus']
   ];
   /* Extra direct links that appear only when the header is wide enough (they are always in the drawer). */
-  const NAVX = [['parents','parents/','nav.parents','ag-nx1'], ['services','services/','nav.services','ag-nx1'], ['methodology','methodology/','nav.methodology','ag-nx1'], ['about','about/','nav.about','ag-nx2']];
+  const NAVX = [['classroom','classroom/','nav.classroom','ag-nx1'], ['parents','parents/','nav.parents','ag-nx1'], ['services','services/','nav.services','ag-nx1'], ['methodology','methodology/','nav.methodology','ag-nx1'], ['about','about/','nav.about','ag-nx2']];
   /* The hamburger drawer lists every destination on the site, in groups. Items marked 'chrisler' are not hidden in the drawer, they simply say who they are for. */
   const DRAWER = [
-    ['dr.g.learn', [['learn/','nav.lessons'], ['words/','nav.words'], ['learn/textbook/index.html#/fixit','pl.learn.fix'], ['learn/textbook/index.html#/sound','pl.learn.sound'], ['learn/textbook/index.html#/lab','pl.learn.lab'], ['plus/','nav.plus'], ['levels/','nav.levels'], ['start/','pl.learn.plan'], ['ext:learnHub','nav.hub']]],
+    ['dr.g.class', [['classroom/','dr.class.hub'], ['classroom/#/picture','cls.n.pic'], ['classroom/#/words','cls.n.words'], ['classroom/#/numbers','cls.n.num'], ['classroom/#/vw','cls.n.vw'], ['classroom/#/usedto','cls.n.used'], ['classroom/#/talk','cls.n.talk']]],
+        ['dr.g.learn', [['learn/','nav.lessons'], ['words/','nav.words'], ['learn/textbook/index.html#/fixit','pl.learn.fix'], ['learn/textbook/index.html#/sound','pl.learn.sound'], ['learn/textbook/index.html#/lab','pl.learn.lab'], ['plus/','nav.plus'], ['levels/','nav.levels'], ['start/','pl.learn.plan'], ['ext:learnHub','nav.hub']]],
     ['dr.g.tests', [['test/','dr.test.main'], ['test/assessment/','dr.test.center'], ['test/assessment/teacher/','pl.test.chr'], ['test/assessment/early/','pl.test.early'], ['exam/','pl.test.exam'], ['progress/','pillar.progress']]],
     ['dr.g.play', [['play/','pillar.play'], ['worlds/','dr.worlds'], ['ext:lightOfNovara','pl.play.light'], ['ext:titanAwakensLatest','pl.play.titan'], ['ext:adventurePortal','nav.adventure'], ['novara-prime/','play.book.t'], ['lab/','dr.lab'], ['create/','dr.studio'], ['make/','nav.make'], ['media/','nav.media']]],
     ['dr.g.people', [['parents/','nav.parents'], ['prime-kids/','nav.primekids'], ['flowpoint/','nav.flowpoint'], ['camps/','nav.camps'], ['kids/','dr.kids'], ['adults/','dr.adults'], ['services/','nav.services']]],

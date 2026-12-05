@@ -1273,5 +1273,18 @@
  "xmas.what": "A complete workshop: narrated lesson, printable models, vocabulary and badges.",
  "xmas.why": "Everyone makes something real and learns to describe, explain and present it in English.",
  "xmas.words": "Workshop words",
- "xmas.words.d": "Add the Christmas Maker Workshop list (AP-X-01) to AngolOn Words."
+ "xmas.words.d": "Add the Christmas Maker Workshop list (AP-X-01) to AngolOn Words.",
+ "nav.classroom": "Classroom",
+ "dr.g.class": "Classroom",
+ "dr.class.hub": "Classroom: teaching boards",
+ "tool.class": "Open the Classroom",
+ "tool.class.d": "Pictures, word boards, numbers, sounds, grammar, speaking cards. Any order.",
+ "cls.title": "Classroom",
+ "cls.lead": "Teaching boards for a laptop and a big screen. Pick anything, in any order, and leave whenever you like. Nothing here is scored or saved.",
+ "cls.n.pic": "Show a picture",
+ "cls.n.words": "Word boards",
+ "cls.n.num": "Numbers: teen or tens",
+ "cls.n.vw": "Sounds: V or W",
+ "cls.n.used": "Grammar: used to",
+ "cls.n.talk": "Speaking cards and games"
 }

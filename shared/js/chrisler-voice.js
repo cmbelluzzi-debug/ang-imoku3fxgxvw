@@ -26,8 +26,8 @@
   }
   const getJson = (f) => timing[f] ? Promise.resolve(timing[f]) : fetch(base() + f).then(r => r.ok ? r.json() : Promise.reject()).then(j => (timing[f] = j)).catch(() => null);
   const getText = (f) => texts[f] ? Promise.resolve(texts[f]) : fetch(base() + f).then(r => r.ok ? r.text() : Promise.reject()).then(t => (texts[f] = t)).catch(() => null);
-  const tracks = () => (lib && lib.tracks) || [];
-  const byId = id => tracks().find(t => t.id === id), bySlot = n => n ? tracks().find(t => t.slot === n) : undefined;
+  const allTracks = () => (lib && lib.tracks) || [], tracks = () => allTracks().filter(t => t.status !== 'superseded');   /* superseded = kept only as a fallback (e.g. the synthetic version of a recording that now has an authentic one) */
+  const byId = id => allTracks().find(t => t.id === id), bySlot = n => n ? tracks().find(t => t.slot === n) : undefined;
   const target = (type, key) => { key = String(key || '').trim().toLowerCase(); return tracks().find(t => (t.targets || []).some(x => x.type === type && String(x.key).trim().toLowerCase() === key)); };
 
   function build(){
@@ -49,7 +49,7 @@
     pr.addEventListener('click', e => { const r = pr.getBoundingClientRect(); seekTo((e.clientX - r.left) / r.width); });
     pr.addEventListener('keydown', e => { if (!cur) return; const a = cur.start || 0, b = cur.end || audio.duration || 1, f = (audio.currentTime - a) / (b - a); if (e.key === 'ArrowRight') { seekTo(f + 5 / (b - a)); e.preventDefault(); } else if (e.key === 'ArrowLeft') { seekTo(f - 5 / (b - a)); e.preventDefault(); } });
     audio.addEventListener('play', paint); audio.addEventListener('pause', paint);
-    audio.addEventListener('error', () => { $('.cv-status').textContent = L('This recording is not available right now. You can read the words below.', 'Ez a felvétel most nem érhető el. Az alábbi szöveget elolvashatod.'); showAll = true; paintFull(); paint(); });
+    audio.addEventListener('error', () => { if (cur && cur.fallback && allTracks().some(x => x.id === cur.fallback) && !fbUsed) { fbUsed = true; play(cur.fallback, true); return; } $('.cv-status').textContent = L('This recording is not available right now. You can read the words below.', 'Ez a felvétel most nem érhető el. Az alábbi szöveget elolvashatod.'); showAll = true; paintFull(); paint(); });
     audio.addEventListener('waiting', () => { $('.cv-status').textContent = L('Loading…', 'Betöltés…'); }); audio.addEventListener('playing', () => { $('.cv-status').textContent = ''; });
     audio.addEventListener('loadedmetadata', () => { if (armed && cur) { try { audio.currentTime = cur.start || 0; } catch(e){} armed = false; } });
     /* one voice at a time: other media on the page pauses Chrisler; leaving or hiding the page pauses him */
@@ -139,7 +139,8 @@
     }
   }
   function quiet(){ try { if (A.stop) A.stop(); } catch(e){} document.querySelectorAll('audio,video').forEach(m => { if (m !== audio && !m.paused) m.pause(); }); }
-  async function play(id){
+  let fbUsed = false;
+  async function play(id, isFb){ if (!isFb) fbUsed = false;
     build(); if (!lib) await load(); const t = byId(id) || bySlot(id) || bySlot('home-welcome') || byId('hello') || tracks()[0];
     const wasHidden = box.hidden; box.hidden = false; document.body.classList.add('cv-open');
     if (!t) { cur = null; $('.cv-title').textContent = 'Chrisler'; $('.cv-status').textContent = L('No recording is available yet. New recordings will appear here.', 'Még nincs elérhető felvétel. Az új felvételek itt jelennek meg.'); $('.cv-follow').innerHTML = ''; place(); return; }

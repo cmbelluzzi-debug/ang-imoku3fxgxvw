@@ -1273,5 +1273,18 @@
  "xmas.what": "Teljes műhely: hangos lecke, nyomtatható modellek, szókincs és jelvények.",
  "xmas.why": "Mindenki valódi tárgyat készít, és megtanulja angolul leírni, elmagyarázni és bemutatni.",
  "xmas.words": "A műhely szavai",
- "xmas.words.d": "Add hozzá a Karácsonyi Alkotóműhely listáját (AP-X-01) az AngolOn Words-höz."
+ "xmas.words.d": "Add hozzá a Karácsonyi Alkotóműhely listáját (AP-X-01) az AngolOn Words-höz.",
+ "nav.classroom": "Tanterem",
+ "dr.g.class": "Tanterem",
+ "dr.class.hub": "Tanterem: tanítási táblák",
+ "tool.class": "Tanterem megnyitása",
+ "tool.class.d": "Képek, szótáblák, számok, hangok, nyelvtan, beszédkártyák. Bármilyen sorrendben.",
+ "cls.title": "Tanterem",
+ "cls.lead": "Tanítási táblák laptopra és nagy képernyőre. Válassz bármit, bármilyen sorrendben, és bármikor kiléphetsz. Itt semmit nem pontozunk és nem mentünk.",
+ "cls.n.pic": "Képmutatás",
+ "cls.n.words": "Szótáblák",
+ "cls.n.num": "Számok: -teen vagy -ty",
+ "cls.n.vw": "Hangok: V vagy W",
+ "cls.n.used": "Nyelvtan: used to",
+ "cls.n.talk": "Beszédkártyák és játékok"
 }

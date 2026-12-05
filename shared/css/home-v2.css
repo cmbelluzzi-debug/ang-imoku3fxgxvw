@@ -65,3 +65,4 @@ body.hv2.hero-in #titan-fab{display:none}
 @media(max-width:900px){body.cv-near .hv-chris{width:min(50vw,250px)}body.cv-near .hv-mini{width:min(33vw,170px)}}
 
 @media(max-width:900px) and (max-height:700px){.hv-logo{margin-top:4px}.hv-logo img{width:min(46vw,190px)}.hv-center h1{margin:2px 0 8px}.hv-h1{font-size:clamp(1.9rem,9vw,2.3rem)}.hv-h1b{font-size:1.1rem;margin-top:6px}.hv-cta{min-height:46px;font-size:1rem}.hv-choice{margin-top:8px}.hv-opt{min-height:42px}}
+.hv-tool-main{grid-column:1/-1}
