@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.31,
+      "t1": 1.49,
+      "text": "quarter to"
+    }
+  ]
+}

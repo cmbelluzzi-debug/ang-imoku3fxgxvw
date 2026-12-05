@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.11,
+      "t1": 14.67,
+      "text": "Why it matters. In real life we use short polite phrases: 'Could I have …?', 'How much is it?', 'Can you help me, please?'. If you do not understand, ask: 'Can you say that again, please?'. Making mistakes is normal; keep talking."
+    }
+  ]
+}

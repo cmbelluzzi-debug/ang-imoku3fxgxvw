@@ -1,0 +1,1 @@
+Try the gears. Change the number of teeth. Watch how many times the small gear turns for one turn of the big gear. This number is the gear ratio.

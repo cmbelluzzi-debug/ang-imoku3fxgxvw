@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 7.02004,
+      "text": "Say it in English. This model needs supports because … The first layer must … The print failed because …"
+    }
+  ]
+}

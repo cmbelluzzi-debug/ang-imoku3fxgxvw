@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 12.78,
+      "text": "Why it matters. Imagine you sell lemonade. The lemons and cups cost money: that is your cost. You sell each cup for a price. Profit is price minus cost. A budget shows how much money comes in and goes out."
+    }
+  ]
+}

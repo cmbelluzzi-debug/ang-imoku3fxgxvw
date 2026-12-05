@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.23,
+      "t1": 9.06,
+      "text": "Build a character card. Choose a name, a skill, a look and a voice. The card fills in as you choose. Then say your character's first line out loud."
+    }
+  ]
+}

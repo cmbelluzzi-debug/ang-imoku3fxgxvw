@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.32,
+      "t1": 2.21,
+      "text": "Good ventilation is important."
+    }
+  ]
+}

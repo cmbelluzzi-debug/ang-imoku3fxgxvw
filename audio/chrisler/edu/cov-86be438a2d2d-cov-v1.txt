@@ -1,0 +1,1 @@
+Every choice is a trade-off. Thinner layers look smoother but take longer. More infill is stronger but uses more plastic. Supports let you print overhangs but leave marks and waste. A good maker chooses on purpose.

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.01,
+      "t1": 9.45,
+      "text": "Explain it. Try these: This is a something I need a something to turn it. To loosen it, I turn it something A bolt is different from a screw because something"
+    }
+  ]
+}

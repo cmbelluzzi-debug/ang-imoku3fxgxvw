@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 7.47,
+      "text": "Unit and scale checker. Measure the objects. Put the numbers on the graph. Is the scale even? Did you write the unit?"
+    }
+  ]
+}

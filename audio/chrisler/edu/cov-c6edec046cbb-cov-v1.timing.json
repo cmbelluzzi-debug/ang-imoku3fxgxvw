@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 9.58,
+      "text": "Build your team. Drag a role to each of the seven places. Every project needs a builder, a researcher, a speaker, a designer, a tester, a planner and a helper."
+    }
+  ]
+}

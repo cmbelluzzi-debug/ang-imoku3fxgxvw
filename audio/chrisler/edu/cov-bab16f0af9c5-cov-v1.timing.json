@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.03,
+      "t1": 8.92,
+      "text": "Print the hinge demonstrator. Print the two leaves and the pin. Assemble them and measure the opening angle with a protractor."
+    }
+  ]
+}

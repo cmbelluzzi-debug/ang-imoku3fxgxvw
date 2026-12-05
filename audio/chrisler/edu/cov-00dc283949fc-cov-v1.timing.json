@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.01,
+      "t1": 9.21,
+      "text": "Explain it. Try these: The fulcrum is something If I move the load closer to the fulcrum, something A something is a lever that I use at home."
+    }
+  ]
+}

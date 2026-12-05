@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.06,
+      "t1": 9.42,
+      "text": "Try the gears. Change the number of teeth. Watch how many times the small gear turns for one turn of the big gear. This number is the gear ratio."
+    }
+  ]
+}

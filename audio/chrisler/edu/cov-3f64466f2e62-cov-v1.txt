@@ -1,0 +1,1 @@
+Stall calculator. Change the price and number sold. When does your profit become positive?

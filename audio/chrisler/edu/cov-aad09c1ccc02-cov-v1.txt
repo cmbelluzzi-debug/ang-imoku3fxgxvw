@@ -1,0 +1,1 @@
+Build a character card. Choose a name, a skill, a look and a voice. The card fills in as you choose. Then say your character's first line out loud.

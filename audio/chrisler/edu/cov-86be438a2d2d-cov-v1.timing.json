@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.3,
+      "t1": 13.21,
+      "text": "Every choice is a trade-off. Thinner layers look smoother but take longer. More infill is stronger but uses more plastic. Supports let you print overhangs but leave marks and waste. A good maker chooses on purpose."
+    }
+  ]
+}

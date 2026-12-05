@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 6.21,
+      "text": "Talk planner. Fill the three boxes. Practise with the timer. Speak, do not only read."
+    }
+  ]
+}

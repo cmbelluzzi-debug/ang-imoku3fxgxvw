@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 13.95,
+      "text": "What is a thread?. A thread is a ramp that goes round and round a cylinder, like a spiral staircase. When you turn a screw, the ramp pulls it into the material. A bolt goes through a hole and a nut holds it on the other side."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.04,
+      "t1": 8.64,
+      "text": "Split-the-pot planner. Move the sliders. Do save, spend and share add to 100%? Which spend items are needs?"
+    }
+  ]
+}

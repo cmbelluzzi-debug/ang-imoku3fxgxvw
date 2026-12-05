@@ -1,0 +1,1 @@
+The drivetrain. The drivetrain moves your bicycle forward. Your feet push the pedals. The pedals turn the crank and the front chainring. The chain carries the movement to the rear cog, and the rear cog turns the back wheel.

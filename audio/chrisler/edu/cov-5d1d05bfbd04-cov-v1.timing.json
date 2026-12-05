@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 12.48,
+      "text": "Set your goal. Say your goal out loud, then write it in your notebook. Try these: I want to learn how to something In four weeks I will be able to something I will show my teacher by something"
+    }
+  ]
+}

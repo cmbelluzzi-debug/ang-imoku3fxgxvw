@@ -549,6 +549,8 @@ const SW = {red:'#e0302b', blue:'#2a62d6', yellow:'#f6cf1d', green:'#2b9a48', or
 
   /* ---------- unified current item: the one engine both interface modes use ---------- */
   const noParen = q => q.replace(/\s*\([^)]*\)/g, '').trim();
+  /* Spoken/shown wording of a picture question: teacher instructions in brackets dropped, picture words filled in with plain English so the sentence can be read aloud (and matched to a recording). */
+  const sceneSay = (q, selx) => noParen(String(q || '')).replace(/\ba \{obj\}/g, selx ? 'a ' + selx.en : 'an object').replace(/\{obj\}/g, selx ? selx.en : 'object').replace(/\{verb-ing\}/g, 'doing something').replace(/\{plural\}/g, 'things').replace(/\{[^}]+\}/g, 'something').replace(/\s*\/\s*/g, ', ').replace(/\s+/g, ' ').trim();
   const GUIDE = {picture:'🖼️', targeted:'🧩', skills:'📖'};
   /* Guidance-only sections (picture description, targeted investigation, skills) are menus: they offer the next places to go instead of an empty prompt. */
   function guideStim(sec){
@@ -601,7 +603,7 @@ const SW = {red:'#e0302b', blue:'#2a62d6', yellow:'#f6cf1d', green:'#2b9a48', or
     if (sel) { const rec = ui.smeth === 'recog';
       return {kind:'scene', area:'scene:' + k, key:'s:' + k + ':' + sel.en + ':' + ui.smeth, stim:board, say:rec ? 'Show me the ' + sel.en + '.' : 'Point to it: “What is this?” (do not say the word)', n:1, i:0, speaking:false, sc, r, sel, pix, meta:{scene:k, obj:sel.en, ab:rec ? 'rec' : 'prod'}}; }
     const items = sceneItems(sc, r); ui.idx = Math.max(0, Math.min(ui.idx, items.length - 1)); const it = items[ui.idx], selx = ui.sel && sc.obj.find(o => o.en === ui.sel);
-    return {kind:'scene', area:'scene:' + k, key:it.key, stim:board, say:it.q.replace('{obj}', selx ? selx.en : 'the object').replace(/\{[^}]+\}/g, '…'), hint:it.hint || '', n:items.length, i:ui.idx, speaking:true, sc, r, pix, sceneItem:it, meta:it.meta};
+    return {kind:'scene', area:'scene:' + k, key:it.key, stim:board, say:sceneSay(it.q, null), hint:it.hint || '', n:items.length, i:ui.idx, speaking:true, sc, r, pix, sceneItem:it, meta:it.meta};
   }
   function skillModel0(k){
     const sk = T.SKILLS.find(x => x.k === k); ui.idx = Math.max(0, Math.min(ui.idx, sk.prompts.length - 1)); const p = sk.prompts[ui.idx];

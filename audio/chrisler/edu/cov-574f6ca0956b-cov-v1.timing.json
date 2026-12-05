@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.27,
+      "t1": 11.2,
+      "text": "How a hinge works. A hinge has two leaves joined by a pin. The leaves are screwed to the door and the frame. The door rotates around the pin, like a lever turning around a fulcrum."
+    }
+  ]
+}

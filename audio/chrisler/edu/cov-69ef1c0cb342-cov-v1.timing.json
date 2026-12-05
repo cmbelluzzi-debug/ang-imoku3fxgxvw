@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 11.94,
+      "text": "Why it matters. Scientists ask a question, make a prediction and test it fairly. In a fair test we change only one thing. We keep everything else the same. Then we measure and compare."
+    }
+  ]
+}

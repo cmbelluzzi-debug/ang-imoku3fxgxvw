@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 11.84,
+      "text": "Clear instructions. Good instructions are short, in the right order and use command verbs: turn, press, hold, check. Sequence words help the listener: first, then, next, after that, finally."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.19,
+      "t1": 7.74,
+      "text": "Prompt improver. Start with a vague prompt. Add who you are, what you want, details and format. Compare the two prompts."
+    }
+  ]
+}

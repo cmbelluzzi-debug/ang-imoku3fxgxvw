@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.01,
+      "t1": 2.65,
+      "text": "Which words or sentences do you want to practise?"
+    }
+  ]
+}

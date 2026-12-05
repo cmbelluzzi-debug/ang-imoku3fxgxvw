@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.13,
+      "t1": 4.26,
+      "text": "Go to Grammar and mistakes: pick the structure you suspect is weak."
+    }
+  ]
+}

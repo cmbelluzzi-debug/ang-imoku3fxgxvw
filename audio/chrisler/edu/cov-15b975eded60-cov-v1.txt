@@ -1,0 +1,1 @@
+Print a gear demonstrator. Print the gear pair (12 and 24 teeth). Mark one tooth on each gear and count the turns. Prediction first, then test.

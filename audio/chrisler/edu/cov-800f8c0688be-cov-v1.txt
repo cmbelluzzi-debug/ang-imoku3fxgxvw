@@ -1,0 +1,1 @@
+Prompt improver. Start with a vague prompt. Add who you are, what you want, details and format. Compare the two prompts.

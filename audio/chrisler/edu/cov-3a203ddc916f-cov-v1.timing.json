@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 14.49,
+      "text": "Why it matters. Look at a bridge, a crane or a bicycle frame. You can see triangles. A square can fold into a diamond when you push it. A triangle cannot change shape. This is why engineers use triangles to make things strong and light."
+    }
+  ]
+}

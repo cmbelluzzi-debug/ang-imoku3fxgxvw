@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 12.11,
+      "text": "The drivetrain. The drivetrain moves your bicycle forward. Your feet push the pedals. The pedals turn the crank and the front chainring. The chain carries the movement to the rear cog, and the rear cog turns the back wheel."
+    }
+  ]
+}

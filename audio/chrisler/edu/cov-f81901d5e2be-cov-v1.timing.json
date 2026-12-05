@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.05,
+      "t1": 8.98,
+      "text": "Choose your pathway. Tap a pathway to see the lessons inside. The pathways overlap — a bicycle lesson is also a science and an English lesson."
+    }
+  ]
+}
