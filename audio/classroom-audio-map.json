@@ -10773,8 +10773,8 @@
    },
    "current_playback": "Sound Lab (learn/textbook/js/audio.js): browser speech, en-GB",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "cov-35073c7a9373",
     "target": {
      "type": "word",
      "key": "the twenty-second of March"

@@ -3,9 +3,9 @@
   "method": "measured onset, canonical full prompt",
   "cues": [
     {
-      "t0": 0.2,
-      "t1": 0.54,
-      "text": "ch"
+      "t0": 0.0,
+      "t1": 4.1,
+      "text": "2 mm high, add a 5 mm hole."
     }
   ]
 }

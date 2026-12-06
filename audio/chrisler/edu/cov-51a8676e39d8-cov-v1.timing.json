@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.17,
+      "t1": 4.32,
+      "text": "Use THAN after a comparative: bigger than, more interesting than."
+    }
+  ]
+}

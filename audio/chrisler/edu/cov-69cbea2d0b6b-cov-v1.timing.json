@@ -3,9 +3,9 @@
   "method": "measured onset, canonical full prompt",
   "cues": [
     {
-      "t0": 0.2,
-      "t1": 1.03,
-      "text": "th"
+      "t0": 0.01,
+      "t1": 4.02,
+      "text": "| A2: Give a 30-second talk from a 3-line plan."
     }
   ]
 }

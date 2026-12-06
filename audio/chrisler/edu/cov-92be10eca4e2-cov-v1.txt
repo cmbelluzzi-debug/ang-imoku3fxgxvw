@@ -1,0 +1,1 @@
+| B1: Explain truss design with because/so.

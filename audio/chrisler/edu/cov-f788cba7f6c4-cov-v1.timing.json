@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.28,
+      "t1": 9.04,
+      "text": "TRAVEL is mostly a verb (I love to travel) or an uncountable noun for travelling in general (Travel broadens the mind)."
+    }
+  ]
+}
