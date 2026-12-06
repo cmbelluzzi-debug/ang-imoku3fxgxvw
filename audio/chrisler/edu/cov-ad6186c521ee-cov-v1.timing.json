@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.3,
+      "t1": 10.2,
+      "text": "Try these: I must never something while the printer is something If I smell burning, I something Only something can start the printer."
+    }
+  ]
+}

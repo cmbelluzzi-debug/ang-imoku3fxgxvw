@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.19,
+      "t1": 6.69,
+      "text": "Choose: name tag, star ornament, snowflake, gift box or a character miniature."
+    }
+  ]
+}

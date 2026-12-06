@@ -1,0 +1,1 @@
+Orientation and overhangs. Plastic cannot be printed in the air. Parts that lean out more than about 45 degrees usually need support. Turn the model so that the flattest, largest face is on the plate, and so that the strongest direction matches how it will be used: layers are weakest when pulled apart.

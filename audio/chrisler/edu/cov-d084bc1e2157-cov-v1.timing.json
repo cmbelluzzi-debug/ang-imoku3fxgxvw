@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.06,
+      "t1": 4.92,
+      "text": "CHECK: compare the answer with your textbook, your teacher or an official website."
+    }
+  ]
+}

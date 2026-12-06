@@ -1,0 +1,1 @@
+When dirty or under-extruding: clean the nozzle (heated to 200  degrees, heat-resistant gloves) or do a cold pull, following the official guide.

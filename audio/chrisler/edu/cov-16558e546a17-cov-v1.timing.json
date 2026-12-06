@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.16,
+      "t1": 6.14004,
+      "text": "Open the parametric file (name_tag / star_ornament / snowflake_ornament / gift_box)."
+    }
+  ]
+}

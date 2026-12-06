@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.24,
+      "t1": 18.77,
+      "text": "My trip list. Choose a trip (school day, sports practice, or a rainy walk). Write a list of 8 items. Pack a real bag or a classroom box from the list. Check each item: 'I have … / I need …'. Remove one thing you do not need and say why. Add a backup plan: 'If it rains, I will …'. Tell a partner your list in English."
+    }
+  ]
+}

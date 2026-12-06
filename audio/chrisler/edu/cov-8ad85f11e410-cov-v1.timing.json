@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.1,
+      "t1": 8.34,
+      "text": "ABS and ASA resist heat and sunlight but give off more fumes, so in school they need strong ventilation and an adult's decision."
+    }
+  ]
+}

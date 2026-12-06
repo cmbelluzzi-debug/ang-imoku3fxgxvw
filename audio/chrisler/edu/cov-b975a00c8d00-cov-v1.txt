@@ -1,0 +1,1 @@
+Measure a short walk or a desk-to-door time in seconds (3 repeats).

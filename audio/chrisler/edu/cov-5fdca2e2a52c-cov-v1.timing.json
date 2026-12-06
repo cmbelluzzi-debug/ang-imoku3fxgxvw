@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.01,
+      "t1": 17.80004,
+      "text": "Why it matters. A 3D printer builds an object in thin layers. First you design or choose a model. Then a slicer program cuts the model into layers and writes a path for the printer. Supports hold up overhangs that would otherwise fall. Always watch the first layers with an adult."
+    }
+  ]
+}

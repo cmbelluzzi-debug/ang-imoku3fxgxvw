@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.25,
+      "t1": 4.14,
+      "text": "A1: Copy a 4-word poster and a one-line credit."
+    }
+  ]
+}

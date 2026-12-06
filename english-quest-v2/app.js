@@ -32,6 +32,8 @@
   /* V5.4 audio standard: registered clips only (../shared/js/audio-registry.js), never browser text-to-speech */
   let eqAudio=null;
   function speak(){const AA=window.AngolonAudio,t=activity().instruction,f=AA&&AA.find(t,"en");if(eqAudio){eqAudio.pause();eqAudio=null}
+    /* Chrisler's recording for this exact instruction first (blanks read as the word blank) */
+    if(window.AngolonAuthentic&&AngolonAuthentic.playEdu(String(t).replace(/_{2,}/g,'blank')))return;
     if(f){eqAudio=new Audio("../"+f);eqAudio.play().catch(()=>soonNote());return}soonNote()}
   function soonNote(){let n=document.getElementById("eq-soon");if(!n){n=document.createElement("div");n.id="eq-soon";n.setAttribute("role","status");n.style.cssText="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#1d2b4f;color:#fff;padding:8px 14px;border-radius:10px;font:600 14px system-ui;z-index:9999";document.body.appendChild(n)}n.textContent="🔇 Audio coming soon";n.hidden=false;clearTimeout(soonNote.t);soonNote.t=setTimeout(()=>{n.hidden=true},1800)}
   function header(){return `<header class="topbar"><button class="brand" data-action="map" aria-label="Go to Quest Map"><span>Angol</span><strong>On</strong><b> English Quest</b></button><div class="top-actions"><div class="text-size" aria-label="Text size"><span aria-hidden="true">Aa</span><button data-action="smaller" aria-label="Make text smaller">−</button><button data-action="larger" aria-label="Make text larger">+</button></div>${saved.name?`<div class="player-pill"><span>${saved.avatar}</span><b>${esc(saved.name)}</b><span>⭐ ${saved.points}</span></div>`:""}</div></header>`}

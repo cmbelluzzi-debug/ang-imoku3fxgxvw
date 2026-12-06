@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 4.71,
+      "text": "Find 2 facts in the answer and check them in a book or a trusted website."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+A parametric model is built from numbers you can change, like the name tag where you type a new name.

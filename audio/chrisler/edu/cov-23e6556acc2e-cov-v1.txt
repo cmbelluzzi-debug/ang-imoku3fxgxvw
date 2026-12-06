@@ -1,0 +1,1 @@
+Printable geometry is watertight — a closed solid.

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 13.93,
+      "text": "Three parts of a lever. A lever is a stiff bar that turns around a point called the fulcrum. You push on one side — that is the effort. The thing you want to move is the load. A seesaw, a bottle opener and a pair of scissors are all levers."
+    }
+  ]
+}

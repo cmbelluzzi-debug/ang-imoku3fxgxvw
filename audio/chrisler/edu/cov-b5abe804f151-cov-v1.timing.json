@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 3.11,
+      "text": "Decide: how much do you save and how much do you spend?"
+    }
+  ]
+}

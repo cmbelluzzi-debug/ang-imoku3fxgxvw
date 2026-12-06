@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.02,
+      "t1": 3.62004,
+      "text": "Match each problem with the most likely cause and fix."
+    }
+  ]
+}

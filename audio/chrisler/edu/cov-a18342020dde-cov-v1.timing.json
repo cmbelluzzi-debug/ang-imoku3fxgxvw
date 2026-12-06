@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 15.34,
+      "text": "Quality control. Before a print goes to its owner, check it: Does it match the size? Measure one key size with the caliper. Are there stringing hairs, sharp edges or loose support pieces? Is it safe for the age of the person receiving it? Record pass or fail."
+    }
+  ]
+}

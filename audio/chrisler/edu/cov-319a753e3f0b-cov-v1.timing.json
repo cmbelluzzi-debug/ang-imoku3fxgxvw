@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.27,
+      "t1": 7.05,
+      "text": "| A2: Calculate 10%, 20%, 50% of 2000 and label save/spend/share."
+    }
+  ]
+}

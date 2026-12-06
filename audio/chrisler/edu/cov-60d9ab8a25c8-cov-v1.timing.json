@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.05,
+      "t1": 4.13,
+      "text": "| B1: Write a prediction and conclusion with because."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.1,
+      "t1": 2.99,
+      "text": "The scale is 1 square = 5 cm."
+    }
+  ]
+}

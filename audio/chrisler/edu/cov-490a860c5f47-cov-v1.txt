@@ -1,0 +1,1 @@
+Draw the character from the front and side.

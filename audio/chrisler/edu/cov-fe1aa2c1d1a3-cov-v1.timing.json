@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 5.81,
+      "text": "We choose designs that print in under one hour and use less than 15 grams each."
+    }
+  ]
+}

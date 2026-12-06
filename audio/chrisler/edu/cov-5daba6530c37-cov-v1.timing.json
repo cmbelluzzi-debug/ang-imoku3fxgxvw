@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.25,
+      "t1": 4.92,
+      "text": "A scale on a graph must be even, so the picture of the numbers is fair."
+    }
+  ]
+}

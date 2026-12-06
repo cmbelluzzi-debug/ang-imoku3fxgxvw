@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.1,
+      "t1": 20.98,
+      "text": "An enclosed printer is not automatically safe. The P1S has a closed box, a glass door and a carbon air filter. That helps, but it does not make the printer safe for anyone to use alone. The nozzle reaches up to 300 degrees. The bed reaches up to 100 degrees. The tool head moves fast. Plastic gives off fumes and tiny particles when it melts."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.21,
+      "t1": 2.67,
+      "text": "' | A2: 'After dinner I will practise ten words."
+    }
+  ]
+}

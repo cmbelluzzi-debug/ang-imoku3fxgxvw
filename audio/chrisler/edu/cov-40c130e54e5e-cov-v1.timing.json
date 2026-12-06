@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.14,
+      "t1": 25.21004,
+      "text": "Three-panel comic. Take a hero and a problem (new, or from B-STORY-01). Plan three panels: start, problem, solution. Write one or two short speech bubbles per panel. Add a caption only if the picture needs it. Show one feeling with an action, not only a feeling word. Draw the panels on paper (stick figures are fine). Read the comic aloud with a partner, each taking a role."
+    }
+  ]
+}

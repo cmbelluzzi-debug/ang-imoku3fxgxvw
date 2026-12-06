@@ -1,0 +1,1 @@
+Choose percentages for save, spend and share (they must add to 100%).

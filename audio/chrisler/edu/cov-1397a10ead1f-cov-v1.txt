@@ -1,0 +1,1 @@
+Hot parts: wait until the bed is cool before removing prints.

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.12,
+      "t1": 8.88,
+      "text": "Over four sessions every student designs one personal gift, the class makes one shared creation, and an adult prints everything on a fair schedule."
+    }
+  ]
+}

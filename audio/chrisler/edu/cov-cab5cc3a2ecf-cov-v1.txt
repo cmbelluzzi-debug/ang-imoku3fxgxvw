@@ -1,0 +1,1 @@
+Draw a bar graph with an even scale.

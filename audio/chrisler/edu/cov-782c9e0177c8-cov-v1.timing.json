@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.16,
+      "t1": 2.59,
+      "text": "CREDIT: write 'I used AI to help with …' on your work."
+    }
+  ]
+}

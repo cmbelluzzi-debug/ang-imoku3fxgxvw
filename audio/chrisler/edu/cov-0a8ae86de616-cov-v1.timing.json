@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.16,
+      "t1": 3.91,
+      "text": "Tolerance is the small gap we plan so that parts fit."
+    }
+  ]
+}

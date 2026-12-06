@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.06,
+      "t1": 23.03004,
+      "text": "Build a coin-bridge. Cut 4 strips of card and join the corners with paper fasteners to make a square. Push the corner. Say: 'It is not rigid.' Add one diagonal strip to make two triangles. Push again. Say: 'It is rigid.' Build a bridge between two books using strips. Predict how many coins it holds. Test with coins one by one. Write the real number. Improve the design and test again."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+| A2: Order and ask the price with 6 turns.

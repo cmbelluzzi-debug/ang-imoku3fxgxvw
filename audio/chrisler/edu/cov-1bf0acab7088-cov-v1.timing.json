@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 4.31,
+      "text": "Students never open the door or reach in while it is printing or hot."
+    }
+  ]
+}

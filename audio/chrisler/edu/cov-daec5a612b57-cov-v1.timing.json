@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.13,
+      "t1": 5.91,
+      "text": "Say it in English. A triangle is … because … My bridge holds … coins. I will improve it by …"
+    }
+  ]
+}

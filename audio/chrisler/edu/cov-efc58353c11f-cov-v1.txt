@@ -1,0 +1,1 @@
+Check layer height and bed temperature from a teacher card (do not invent settings).

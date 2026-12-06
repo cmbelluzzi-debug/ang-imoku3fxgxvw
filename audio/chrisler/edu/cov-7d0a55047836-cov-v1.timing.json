@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 4.78,
+      "text": "My poster is for … The prompt is … This part is mine / generated / copied."
+    }
+  ]
+}

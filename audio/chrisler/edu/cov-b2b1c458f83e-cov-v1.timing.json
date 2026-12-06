@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.17,
+      "t1": 3.61,
+      "text": "Listen: “Tom has two sisters and one dog."
+    }
+  ]
+}

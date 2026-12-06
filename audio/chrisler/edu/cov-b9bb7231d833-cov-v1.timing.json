@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 26.79,
+      "text": "One honest poster. Choose a classroom topic (safety, reading habit, sports day). Write a prompt: subject, style, three details. Add the poster text in English (max 8 words). Make a first draft on paper or a school computer (no personal photos). Write a credit line: what you made, what a tool made, what you copied. Ask a partner: is the message clear? Improve one thing and show the teacher."
+    }
+  ]
+}

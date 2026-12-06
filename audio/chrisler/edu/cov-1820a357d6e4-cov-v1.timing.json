@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.19,
+      "t1": 8.97,
+      "text": "Measure the outside with the big jaws, the inside of a hole with the small top jaws, and the depth with the rod at the end."
+    }
+  ]
+}

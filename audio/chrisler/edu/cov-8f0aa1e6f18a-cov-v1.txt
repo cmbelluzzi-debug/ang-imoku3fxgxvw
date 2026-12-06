@@ -1,0 +1,1 @@
+Move the sliders and watch the estimated time, grams and strength change.

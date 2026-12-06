@@ -1,0 +1,1 @@
+Wait for the heated bed to cool.

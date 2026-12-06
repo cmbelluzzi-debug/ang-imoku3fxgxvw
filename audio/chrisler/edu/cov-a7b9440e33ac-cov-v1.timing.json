@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 4.24,
+      "text": "Roll the car 3 times at each of 3 heights and write the times."
+    }
+  ]
+}

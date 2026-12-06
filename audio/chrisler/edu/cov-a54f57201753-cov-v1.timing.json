@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.06,
+      "t1": 17.82,
+      "text": "Read the print like a detective. Every failed print tells a story. Spaghetti means the print came loose from the plate. Gaps and thin lines mean under-extrusion. Thin hairs between parts are stringing. Corners lifting is warping. Find the cause before you change anything."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 23.47004,
+      "text": "Tighten a loose chair screw. Safety: Ask an adult first. Do not over-tighten — snug is enough. Step 1. Find the loose joint. Step 2. Look at the screw head and choose the tool. Step 3. Hold the tool straight in the head. Step 4. Turn clockwise until it is snug. Step 5. Test the chair gently. Step 6. Put the tool back where it belongs."
+    }
+  ]
+}

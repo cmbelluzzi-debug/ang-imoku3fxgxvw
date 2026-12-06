@@ -1,0 +1,1 @@
+A rigged model has bones so it can move.

@@ -1,0 +1,1 @@
+OBJ and GLB are mostly used for games and 3D viewers.

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.1,
+      "t1": 5.19004,
+      "text": "Choose what to change (ramp height) and what to keep the same (car, surface, start)."
+    }
+  ]
+}

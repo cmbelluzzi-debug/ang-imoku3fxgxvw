@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 5.34004,
+      "text": "Write a full lab report with evaluation of reliability and validity."
+    }
+  ]
+}

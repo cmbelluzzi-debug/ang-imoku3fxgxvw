@@ -1,0 +1,1 @@
+Grams times price per gram gives material cost.

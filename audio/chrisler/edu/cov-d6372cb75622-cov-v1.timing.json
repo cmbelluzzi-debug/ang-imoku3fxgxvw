@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 5.42,
+      "text": "Pitch and justify a business plan including risk and ethics (honesty."
+    }
+  ]
+}

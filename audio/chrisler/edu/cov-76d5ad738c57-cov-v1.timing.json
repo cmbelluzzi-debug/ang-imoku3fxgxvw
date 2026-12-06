@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.04,
+      "t1": 4.17,
+      "text": "Choose a topic you know (a hobby, a place, an object)."
+    }
+  ]
+}

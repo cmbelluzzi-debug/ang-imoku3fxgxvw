@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 6.11004,
+      "text": "In the country of Novara is the city of Torkvara, and on Mirror Hill stands Prime Academy."
+    }
+  ]
+}

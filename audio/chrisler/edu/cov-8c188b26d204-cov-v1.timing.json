@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.17,
+      "t1": 3.88,
+      "text": "Question: does a higher ramp make a toy car go faster?"
+    }
+  ]
+}
