@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 16.24,
+      "text": "WHAT means 'the thing that' and starts a clause on its own: What I need is sleep. THAT (or which) follows a noun or a word like everything, something, all: Everything that I need is here. So: everything that, all that, something that; but never 'everything what'."
+    }
+  ]
+}

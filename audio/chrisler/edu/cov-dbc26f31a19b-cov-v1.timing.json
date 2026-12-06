@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 2.36,
+      "text": "I wish I had more time (but I don't)."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.14,
+      "t1": 23.54,
+      "text": "Experiment with the printed lever kit. Step 1. Put the beam on the fulcrum at the middle hole. Step 2. Put one weight 4 holes left. Where must one weight go on the right to balance? Step 3. Now put two weights 2 holes left. Predict, then test. Step 4. Move the fulcrum. Record what changes. Step 5. Write your results in a table."
+    }
+  ]
+}

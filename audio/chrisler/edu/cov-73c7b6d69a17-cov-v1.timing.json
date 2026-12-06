@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 4.38004,
+      "text": "Past simple: finished actions at a finished time (I walked to school yesterday)."
+    }
+  ]
+}

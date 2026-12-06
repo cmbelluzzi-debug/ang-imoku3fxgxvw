@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.1,
+      "t1": 5.94,
+      "text": "WAIT (for) means you stay somewhere or don't act until something happens (I'm waiting for the bus)."
+    }
+  ]
+}

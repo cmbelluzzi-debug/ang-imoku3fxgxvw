@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 6.39,
+      "text": "every 3 months apply a thin coat of anti-rust oil or grease as the wiki describes."
+    }
+  ]
+}

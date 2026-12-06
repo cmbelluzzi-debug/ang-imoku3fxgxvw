@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.03,
+      "t1": 2.66,
+      "text": "But the real cost also includes electricity."
+    }
+  ]
+}

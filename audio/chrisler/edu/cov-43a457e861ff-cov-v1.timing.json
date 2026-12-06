@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 5.71,
+      "text": "Plan a fair test, measure with a ruler and timer, and show results in a table and graph."
+    }
+  ]
+}

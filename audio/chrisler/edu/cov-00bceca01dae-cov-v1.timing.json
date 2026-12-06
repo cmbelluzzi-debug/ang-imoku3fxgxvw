@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 6.72,
+      "text": "PLA is easy, low-odour and great for classroom models, but it softens in a hot car."
+    }
+  ]
+}

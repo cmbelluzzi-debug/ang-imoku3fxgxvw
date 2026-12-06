@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.12,
+      "t1": 8.39,
+      "text": "Ordering, Asking and Helping. Use polite questions and answers to order, ask for help and solve a problem in English."
+    }
+  ]
+}

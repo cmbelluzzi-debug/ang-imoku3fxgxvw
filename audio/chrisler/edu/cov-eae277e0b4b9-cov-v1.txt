@@ -1,0 +1,1 @@
+Choose layer height, infill, walls, supports and orientation for a given object and predict how each choice changes time, strength and quality.

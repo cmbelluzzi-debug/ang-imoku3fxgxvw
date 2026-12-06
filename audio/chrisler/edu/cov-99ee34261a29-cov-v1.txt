@@ -1,0 +1,1 @@
+Explaining a mechanism. To explain how something works, say what it is, what it does, its main parts and how they move. Engineers often use the passive: 'The chain is moved by the derailleur.' 'The filament is melted in the nozzle.'

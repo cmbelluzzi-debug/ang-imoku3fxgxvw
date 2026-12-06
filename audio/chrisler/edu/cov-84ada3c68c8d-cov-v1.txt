@@ -1,0 +1,1 @@
+Show a feeling with action: 'She closed the door quietly' can show she is sad or careful, not only the word 'sad'.

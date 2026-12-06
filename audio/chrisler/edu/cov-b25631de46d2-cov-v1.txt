@@ -1,0 +1,1 @@
+Find grams and print time in Bambu Studio.

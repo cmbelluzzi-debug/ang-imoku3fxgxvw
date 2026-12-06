@@ -1,0 +1,1 @@
+PROTECT: never type passwords, addresses, phone numbers or other people's private information.

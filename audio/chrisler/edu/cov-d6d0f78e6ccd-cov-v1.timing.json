@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 2.51,
+      "text": "If the order is obvious (e."
+    }
+  ]
+}

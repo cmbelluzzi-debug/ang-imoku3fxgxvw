@@ -1,0 +1,1 @@
+A comic uses panels (boxes), pictures and speech bubbles.

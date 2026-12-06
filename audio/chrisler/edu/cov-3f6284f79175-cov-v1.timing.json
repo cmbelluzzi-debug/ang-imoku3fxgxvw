@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.03,
+      "t1": 4.79,
+      "text": "useful object 3–4 walls / 15–25%."
+    }
+  ]
+}

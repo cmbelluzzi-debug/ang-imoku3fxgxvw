@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.04,
+      "t1": 13.07,
+      "text": "One Character, Many Uses. Explain the difference between game-ready, printable, textured, rigged and parametric 3D models, and follow how one TITAN Awakens character became a printable miniature."
+    }
+  ]
+}

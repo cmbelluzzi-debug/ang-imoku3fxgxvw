@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 7.98,
+      "text": "Explain the main hazards of a 3D printer and the classroom rules, and pass the safety check to earn Safety Certified."
+    }
+  ]
+}

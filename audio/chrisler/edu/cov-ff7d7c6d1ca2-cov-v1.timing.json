@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 8.87,
+      "text": "Mini Market: Price, Cost and Profit. Calculate cost, price and profit for a small product, and explain saving and budgeting in English."
+    }
+  ]
+}

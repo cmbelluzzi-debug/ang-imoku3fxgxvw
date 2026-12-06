@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 15.72,
+      "text": "Why it matters. Every story needs a hero, a problem and a solution. The hero wants something. A problem stops the hero. The hero tries, fails, tries again, and finds a solution. Good stories show feelings and make choices."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 7.23004,
+      "text": "Plan and give a short talk with a clear beginning, middle and end, and describe a person, place or object in English."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 16.98,
+      "text": "Why it matters. Stories are not only paragraphs. A comic uses panels (boxes), pictures and speech bubbles. Good dialogue is short and sounds like a real person. Show a feeling with action: 'She closed the door quietly' can show she is sad or careful, not only the word 'sad'."
+    }
+  ]
+}

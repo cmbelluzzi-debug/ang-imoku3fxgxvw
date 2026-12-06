@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 9.12,
+      "text": "Explain How It Works. Give clear spoken instructions and a 1-minute explanation of a mechanism using sequence words and the present simple passive."
+    }
+  ]
+}

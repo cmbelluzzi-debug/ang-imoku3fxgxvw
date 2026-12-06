@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.04,
+      "t1": 7.11,
+      "text": "Say it in English. In panel one, the hero says … The problem is in panel … I show the feeling by …"
+    }
+  ]
+}

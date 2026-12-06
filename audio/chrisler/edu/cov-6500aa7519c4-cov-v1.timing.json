@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 3.91,
+      "text": "GET DRESSED means putting on your clothes, for example in the morning."
+    }
+  ]
+}

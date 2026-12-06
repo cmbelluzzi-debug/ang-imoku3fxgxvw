@@ -1,0 +1,1 @@
+Calculate the material, energy and time cost of a printed product, set a fair price and present its value in English.

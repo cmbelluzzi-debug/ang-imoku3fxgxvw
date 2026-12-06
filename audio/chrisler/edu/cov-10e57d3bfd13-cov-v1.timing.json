@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 2.71,
+      "text": "To talk about a present situation you want to be different,"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 4.37004,
+      "text": "so in school they need strong ventilation and an adult's decision."
+    }
+  ]
+}

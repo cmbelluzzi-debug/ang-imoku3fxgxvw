@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 6.19,
+      "text": "Name the main parts of the P1S and AMS and explain the job of each part in English."
+    }
+  ]
+}

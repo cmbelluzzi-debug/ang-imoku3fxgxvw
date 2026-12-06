@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 9.29,
+      "text": "Look at the models. Rotate the model with your finger or mouse. The miniature was converted from the game file: it was made solid, smoothed and given a round base."
+    }
+  ]
+}

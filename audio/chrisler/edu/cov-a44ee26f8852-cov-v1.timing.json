@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.13,
+      "t1": 8.82,
+      "text": "STUDY means the activity of spending time on a subject, often at school or university (study for a test, study medicine)."
+    }
+  ]
+}

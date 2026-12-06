@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.24,
+      "t1": 11.57,
+      "text": "GET DRESSED means putting on your clothes, for example in the morning. DRESS UP means wearing special or formal clothes, or a costume (dress up for a wedding, dress up as a pirate)."
+    }
+  ]
+}

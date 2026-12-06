@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.02,
+      "t1": 13.14,
+      "text": "Explaining a mechanism. To explain how something works, say what it is, what it does, its main parts and how they move. Engineers often use the passive: 'The chain is moved by the derailleur.' 'The filament is melted in the nozzle.'"
+    }
+  ]
+}

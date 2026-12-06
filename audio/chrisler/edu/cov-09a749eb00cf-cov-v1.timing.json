@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.12,
+      "t1": 13.38,
+      "text": "HIT is the general word for touching something hard and fast with your hand, a tool or a ball (hit the ball, the car hit a tree). PUNCH means hitting with a closed fist. Use punch only for fists; hit for everything else."
+    }
+  ]
+}

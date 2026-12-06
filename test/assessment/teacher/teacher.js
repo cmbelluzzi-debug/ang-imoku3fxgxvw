@@ -317,7 +317,7 @@ const SW = {red:'#e0302b', blue:'#2a62d6', yellow:'#f6cf1d', green:'#2b9a48', or
     else if (it.kind === 'custom') Object.assign(o, {label:T_('Answer in English.','Válaszolj angolul.'), text:it.say, speak:it.say, skipStim:true});
     o.clip = it.clip || null; o.hidden = it.key && ui.qShow[it.key] !== undefined ? !ui.qShow[it.key] : o.hide; o.canHide = !!o.text && o.listen;
     const rec = !!(o.speak && /^en/i.test(o.lang) && window.AngolonAuthentic && AngolonAuthentic.hasText(o.speak));   /* recorded Chrisler voice available for this exact text */
-    o.canSpeak = !!(o.clip || rec || (o.speak && PREFS().voice !== false && window.speechSynthesis && hasVoice(o.lang)));
+    o.canSpeak = !!(rec || (o.clip && !/^en/i.test(o.lang) && 0) || (o.speak && !/^en/i.test(o.lang) && PREFS().voice !== false && window.speechSynthesis && hasVoice(o.lang)));
     return o;
   }
   /* Speaker: a recorded clip when one exists, otherwise the browser voice (setting in the menu). Needs a tap, as iPhone Safari requires. */
@@ -325,9 +325,9 @@ const SW = {red:'#e0302b', blue:'#2a62d6', yellow:'#f6cf1d', green:'#2b9a48', or
     const o = qInfo(it);
     /* Chrisler first (even before the legacy synthetic clip) */
     if (o.speak && /^en/i.test(o.lang) && window.AngolonAuthentic && AngolonAuthentic.playEdu(o.speak)) return;
-    if (o.clip) { C.play(o.clip, h('span')); return; }
     /* Chrisler's recorded voice (authentic, then Voice A) for exactly this English text, played silently: no bubble, no caption, so nothing is revealed that the teacher's own voice would not reveal. Browser voice only when no recording exists. */
-    if (!o.speak || !window.speechSynthesis) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(o.speak); u.lang = o.lang; u.rate = 0.9; const v = speechSynthesis.getVoices().find(x => x.lang && x.lang.toLowerCase().indexOf(o.lang.slice(0, 2).toLowerCase()) === 0 && (o.lang.length < 4 || x.lang.toLowerCase() === o.lang.toLowerCase())) || speechSynthesis.getVoices().find(x => x.lang && x.lang.toLowerCase().indexOf(o.lang.slice(0, 2).toLowerCase()) === 0); if (v) u.voice = v; speechSynthesis.speak(u); } catch(e){}
+    if (!o.speak || !window.speechSynthesis || /^en/i.test(o.lang)) return;   /* English is never spoken by the computer voice; Hungarian prompts use the device's Hungarian voice */
+    try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(o.speak); u.lang = o.lang; u.rate = 0.9; const v = speechSynthesis.getVoices().find(x => x.lang && x.lang.toLowerCase().indexOf(o.lang.slice(0, 2).toLowerCase()) === 0 && (o.lang.length < 4 || x.lang.toLowerCase() === o.lang.toLowerCase())) || speechSynthesis.getVoices().find(x => x.lang && x.lang.toLowerCase().indexOf(o.lang.slice(0, 2).toLowerCase()) === 0); if (v) u.voice = v; speechSynthesis.speak(u); } catch(e){}
   }
   const toggleQ = it => { if (!it.key) return; const o = qInfo(it); ui.qShow[it.key] = o.hidden; render(); };
   const ORDER = () => { const out = []; NAVGROUPS().forEach(g => g[1].forEach(x => { if (x[0] === 'custom' && !S.custom.length) return; if (x[0] === '_review' || x[0] === '_notes') return; if (out.indexOf(x[0]) < 0) out.push(x[0]); })); return out; };

@@ -542,10 +542,7 @@ function speakLetter(letter) {
 }
 function speakLetterFallback(letter) {
   const status = $('#alphabet-current');
-  if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) { status.textContent = textFor(i18n('Speech is not available in this browser.','A beszédhang nem érhető el ebben a böngészőben.')); return; }
-  const utterance = new SpeechSynthesisUtterance(letter); utterance.lang = 'en-US'; utterance.rate = .72; utterance.pitch = 1.05;
-  const voice = speechSynthesis.getVoices().find(item => /^en[-_]/i.test(item.lang)); if (voice) utterance.voice = voice;
-  speechSynthesis.cancel(); speechSynthesis.speak(utterance); status.innerHTML = `<strong>${letter}</strong> · ${textFor(i18n('Listen and repeat.','Hallgasd meg és ismételd.'))}`;
+  status.innerHTML = `<strong>${letter}</strong> · ${textFor(i18n('Chrisler recording not available yet.','A Chrisler-felvétel még nem érhető el.'))}`;
 }
 function startLesson(id) {
   const lesson = LESSONS.find(x => x.id === id); if (!lesson) return miniLessons();

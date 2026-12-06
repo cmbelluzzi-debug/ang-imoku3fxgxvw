@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.06,
+      "t1": 12.81,
+      "text": "Team language. Try these: I'm good at something so I can something Could you help me with something? I agree because something / I see it differently because something Let's decide by something"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.13,
+      "t1": 13.96,
+      "text": "LEARN means you get new knowledge or a skill (learn to swim, learn a new word). STUDY means the activity of spending time on a subject, often at school or university (study for a test, study medicine). You can study all evening and still not learn the words!"
+    }
+  ]
+}

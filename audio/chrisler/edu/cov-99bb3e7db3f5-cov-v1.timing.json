@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 6.05,
+      "text": "TRIP is a countable noun for going somewhere and coming back (a school trip, a business trip)."
+    }
+  ]
+}

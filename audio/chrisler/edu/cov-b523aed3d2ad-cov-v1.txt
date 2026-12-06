@@ -1,0 +1,1 @@
+Name the main 3D-printing steps, choose layer height and supports for a simple model, and explain a failed print in English.

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 10.75,
+      "text": "Explain it. Try these: A game model is different from a printable model because something A parametric model is useful when something I would print something as a miniature because something"
+    }
+  ]
+}

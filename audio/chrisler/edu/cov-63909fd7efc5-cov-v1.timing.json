@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.12,
+      "t1": 5.51,
+      "text": "or what will happen to someone in their life (It was her destiny to become a writer)."
+    }
+  ]
+}

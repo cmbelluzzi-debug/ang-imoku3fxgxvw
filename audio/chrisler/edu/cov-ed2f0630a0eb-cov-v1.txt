@@ -1,0 +1,1 @@
+Habit streak tracker. Type your habit and time. Tick each day you do it. Watch your streak grow.

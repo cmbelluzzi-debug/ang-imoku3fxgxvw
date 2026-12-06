@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 7.79,
+      "text": "MAKE is for creating or producing something: make a cake, make a mistake, make a decision, make noise, make money."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 6.73004,
+      "text": "Pack, Plan, Be Ready. Make a packing list, explain choices in English, and check a bag before leaving."
+    }
+  ]
+}

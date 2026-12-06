@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.34,
+      "t1": 3.62,
+      "text": "Learn them in small groups and say them aloud."
+    }
+  ]
+}

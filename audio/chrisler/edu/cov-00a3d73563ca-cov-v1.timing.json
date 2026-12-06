@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.02,
+      "t1": 8.7,
+      "text": "My Daily Habit Planner. Design one small daily habit, plan when and where to do it, and describe it in English using time expressions."
+    }
+  ]
+}

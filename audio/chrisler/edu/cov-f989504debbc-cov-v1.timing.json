@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 5.52,
+      "text": "and follow how one TITAN Awakens character became a printable miniature."
+    }
+  ]
+}

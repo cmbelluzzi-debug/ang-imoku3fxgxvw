@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 4.91,
+      "text": "Ask: does it continue (until) or must it be done before a point (by)?"
+    }
+  ]
+}

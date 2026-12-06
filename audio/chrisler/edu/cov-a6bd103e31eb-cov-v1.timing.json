@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.09,
+      "t1": 9.57,
+      "text": "Bicycle Gears and Chains. Explain how gear size changes speed and effort, calculate a gear ratio and do a supervised chain check on a real bicycle."
+    }
+  ]
+}

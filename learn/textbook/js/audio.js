@@ -23,11 +23,8 @@
         if (AngolonAuthentic.play(text, end)) { ui(title || text); setPlaying(true); return; }
         if (AngolonAuthentic.playEdu(text, end)) { ui(title || text); setPlaying(true); return; }
       }
-      if (!('speechSynthesis' in window) || !text) return soon(title);
-      const t = String(text).replace(/…/g,' ').replace(/^([A-Za-z])(\s*,\s*[A-Za-z])+$/, m => m.replace(/,/g,'.'));
-      speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = parseFloat((document.getElementById('ab-rate')||{}).value) || .9;
-      const vs = speechSynthesis.getVoices().filter(v => /^en[-_]GB/i.test(v.lang)), pick = vs.find(v => /female|serena|kate|martha|stephanie|amy|emma|libby|sonia|google uk english female/i.test(v.name)) || vs[0] || speechSynthesis.getVoices().find(v => /^en/i.test(v.lang));
-      if (pick) u.voice = pick; u.onend = () => { setPlaying(false); onEnd && onEnd(); }; ui(title || text); setPlaying(true); speechSynthesis.speak(u);
+      /* Policy: Chrisler only. No recording for this text = a visible "coming soon" note, never the computer voice. */
+      return soon(title);
     },
     play(src, text, title, onEnd){
       if (!AP.studio()) { return window.AngolonAuthentic ? AngolonAuthentic.playEdu(text || title, onEnd) : false; }   /* recordings only outside Sound Lab */

@@ -14,7 +14,9 @@
   const pref = () => { try { return localStorage.getItem(KEY) === 'on'; } catch(e){ return false; } };
   const setPref = on => { try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch(e){} window.dispatchEvent(new CustomEvent('angolon:voicepref', {detail:{on}})); };
   const usVoice = () => { try { const v = speechSynthesis.getVoices(); return v.find(x => /^en[-_]US/i.test(x.lang) && /female|samantha|aria|jenny|zira|google us/i.test(x.name)) || v.find(x => /^en[-_]US/i.test(x.lang)) || v.find(x => /^en/i.test(x.lang)) || null; } catch(e){ return null; } };
-  const canSpeak = () => 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  /* Policy 2026-12-06: every intended English target has a Chrisler recording, so the temporary computer voice is retired. Missing recording = silence, never another voice. */
+  const COMPUTER_VOICE = false;
+  const canSpeak = () => COMPUTER_VOICE && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   function stop(){ try { speechSynthesis.cancel(); } catch(e){} utter = null; }
   async function speak(o){
     o = o || {}; await loadMap();
@@ -24,7 +26,7 @@
     return {via:'none'};
   }
   A.speak = speak; A.speakStop = stop;
-  A.voiceHub = {pref, setPref, canSpeak, loadMap, items: () => (map && map.items) || [], stop};
+  A.voiceHub = {computerVoice: COMPUTER_VOICE, pref, setPref, canSpeak, loadMap, items: () => (map && map.items) || [], stop};
   if (canSpeak()) { try { speechSynthesis.getVoices(); } catch(e){} }
   window.addEventListener('pagehide', stop);
 })();

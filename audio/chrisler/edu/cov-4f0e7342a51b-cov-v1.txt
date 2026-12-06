@@ -1,0 +1,1 @@
+Choose a model to start from: a pawn for a board game, or a miniature.

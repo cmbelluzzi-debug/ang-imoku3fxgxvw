@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 6.82,
+      "text": "Write a vague prompt, then an improved prompt (role, task, details, format)."
+    }
+  ]
+}

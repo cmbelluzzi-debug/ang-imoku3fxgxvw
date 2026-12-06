@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.07,
+      "t1": 10.11,
+      "text": "Choose layer height, infill, walls, supports and orientation for a given object and predict how each choice changes time, strength and quality."
+    }
+  ]
+}

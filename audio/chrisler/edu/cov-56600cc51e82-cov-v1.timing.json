@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.01,
+      "t1": 8.96,
+      "text": "Screws, Bolts and Nuts. Identify common fasteners, choose the right tool, and tighten or loosen them correctly (righty-tighty, lefty-loosey)."
+    }
+  ]
+}

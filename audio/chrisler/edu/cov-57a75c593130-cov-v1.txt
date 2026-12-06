@@ -1,0 +1,1 @@
+Write a vague prompt, then an improved prompt (role, task, details, format).

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.04,
+      "t1": 12.88,
+      "text": "Most nouns add -s, but some common nouns change: man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice, sheep → sheep, fish → fish (usually)."
+    }
+  ]
+}

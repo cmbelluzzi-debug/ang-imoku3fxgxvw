@@ -20,7 +20,7 @@
 
   /* ---------- shared chrome ---------- */
   function voiceSwitch(){
-    if (!A.voiceHub || !A.voiceHub.canSpeak()) return h('span', {class: 'cls-voice'}, L('Sound: you say it. (No audio in this browser.)', 'Hang: te mondod ki. (Ebben a böngészőben nincs hang.)'));
+    if (!A.voiceHub || !A.voiceHub.canSpeak()) return h('span', {class: 'cls-voice'}, L('Voice: Chrisler', 'Hang: Chrisler'));
     const on = A.voiceHub.pref();
     const b = h('button', {type: 'button', class: 'cls-tool sm', 'aria-pressed': String(on), title: L('Temporary computer voice, for when Chrisler recordings are not ready', 'Ideiglenes számítógépes hang, amíg nincs kész Chrisler-felvétel')}, (on ? '🔊 ' : '🔇 ') + L(on ? 'Computer voice: on (temporary)' : 'Computer voice: off', on ? 'Számítógépes hang: be (ideiglenes)' : 'Számítógépes hang: ki'));
     b.onclick = () => { A.voiceHub.setPref(!on); A.voiceHub.stop(); render(); };

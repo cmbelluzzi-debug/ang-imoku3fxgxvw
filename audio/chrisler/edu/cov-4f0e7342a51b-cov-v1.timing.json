@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.11,
+      "t1": 4.1,
+      "text": "Choose a model to start from: a pawn for a board game, or a miniature."
+    }
+  ]
+}

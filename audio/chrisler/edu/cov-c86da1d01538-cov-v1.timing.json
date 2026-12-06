@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.11,
+      "t1": 5.39,
+      "text": "wash the textured PEI plate with warm water and dish soap when prints stop sticking;"
+    }
+  ]
+}

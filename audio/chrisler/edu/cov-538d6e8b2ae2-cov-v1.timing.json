@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 7.87004,
+      "text": "DRESS UP means wearing special or formal clothes, or a costume (dress up for a wedding, dress up as a pirate)."
+    }
+  ]
+}
