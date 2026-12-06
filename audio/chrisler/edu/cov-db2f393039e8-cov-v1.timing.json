@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.2,
+      "t1": 7.04,
+      "text": "GET USED TO + noun/-ing = the process of becoming familiar (I'm getting used to the cold)."
+    }
+  ]
+}

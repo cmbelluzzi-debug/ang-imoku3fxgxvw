@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.2,
+      "t1": 8.56,
+      "text": "Explain why triangles make structures strong, predict which truss carries more weight, and test a printed or paper model."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+DESTINATION is the place you are travelling to (Our destination is Rome).

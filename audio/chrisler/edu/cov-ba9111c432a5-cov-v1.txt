@@ -1,0 +1,1 @@
+Print seven pawns in different colours — one for each team role.

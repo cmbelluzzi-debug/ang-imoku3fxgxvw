@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.11,
+      "t1": 11.06,
+      "text": "Collocations are words that naturally go together: have time, take a photo, make a mistake, pay attention, heavy rain, fast food, strong coffee."
+    }
+  ]
+}

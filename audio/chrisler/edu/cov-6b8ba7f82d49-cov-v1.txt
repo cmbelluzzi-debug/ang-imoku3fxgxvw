@@ -1,0 +1,1 @@
+Multicolour prints add purge waste and time for every colour change; Bambu Studio shows this as flushed filament.

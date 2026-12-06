@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.19,
+      "t1": 10.88,
+      "text": "Calculate cost per item: total cost ÷ number of items. Calculate profit = price − cost per item."
+    }
+  ]
+}

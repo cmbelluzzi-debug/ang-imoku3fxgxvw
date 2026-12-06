@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.29,
+      "t1": 4.64,
+      "text": "drag a box 70 by 22 by 3 mm,"
+    }
+  ]
+}

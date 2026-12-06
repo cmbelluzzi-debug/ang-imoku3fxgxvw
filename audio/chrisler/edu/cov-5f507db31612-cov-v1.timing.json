@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.25,
+      "t1": 9.36,
+      "text": "the bike goes something but pedalling is something I use a low gear when something The gear ratio of 40 to 20 is something because something"
+    }
+  ]
+}

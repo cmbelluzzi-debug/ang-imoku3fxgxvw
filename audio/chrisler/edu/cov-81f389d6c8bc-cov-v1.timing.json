@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.29,
+      "t1": 11.76,
+      "text": "Option B — OpenSCAD: open name_tag. scad, change name = \"ANNA\", press F6 then export STL."
+    }
+  ]
+}

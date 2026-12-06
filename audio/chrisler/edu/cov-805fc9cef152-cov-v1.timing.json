@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.28,
+      "t1": 4.13,
+      "text": "Turn the model upright and scale it to 50 mm."
+    }
+  ]
+}

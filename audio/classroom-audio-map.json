@@ -3987,8 +3987,8 @@
    "legacy_recording": null,
    "current_playback": "none (teacher says it; optional teacher assessment speaks with browser speech en-GB when no clip)",
    "chrisler": {
-    "status": "needed",
-    "track": null,
+    "status": "approved",
+    "track": "cov-6fa11fb296a8",
     "target": {
      "type": "word",
      "key": "sea"

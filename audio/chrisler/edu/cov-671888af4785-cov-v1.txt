@@ -1,0 +1,1 @@
+STL, 3MF and Bambu Studio. Design a simple object in a CAD tool, export it, open it in Bambu Studio and prepare a print file.

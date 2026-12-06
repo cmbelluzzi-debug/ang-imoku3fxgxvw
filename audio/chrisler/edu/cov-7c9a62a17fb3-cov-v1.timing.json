@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.24,
+      "t1": 8.64,
+      "text": "With other verbs in the present and past simple, use DON'T / DOESN'T / DIDN'T + base verb: I don't like cooking."
+    }
+  ]
+}

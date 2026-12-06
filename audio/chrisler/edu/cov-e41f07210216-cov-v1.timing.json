@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.29,
+      "t1": 5.76,
+      "text": "The P1S is an FDM printer: Fused Deposition Modelling."
+    }
+  ]
+}

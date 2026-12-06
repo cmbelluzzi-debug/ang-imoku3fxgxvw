@@ -1,0 +1,1 @@
+Open the STL or 3MF in Bambu Studio.

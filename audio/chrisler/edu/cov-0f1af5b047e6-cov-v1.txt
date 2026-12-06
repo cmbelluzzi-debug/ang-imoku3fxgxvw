@@ -1,0 +1,1 @@
+Count how many turns it takes for the nut to travel 4 mm (one pitch).

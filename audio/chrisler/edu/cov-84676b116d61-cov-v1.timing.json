@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.27,
+      "t1": 5.52,
+      "text": "Her greatest skill is something She is afraid of something One day she something"
+    }
+  ]
+}

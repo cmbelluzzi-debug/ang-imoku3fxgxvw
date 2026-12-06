@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.17,
+      "t1": 10.32,
+      "text": "AMS Colour and Estimating Time and Material. Choose a suitable filament, plan an AMS colour print and estimate print time, grams and cost before printing."
+    }
+  ]
+}

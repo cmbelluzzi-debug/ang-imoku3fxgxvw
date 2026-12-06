@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.17,
+      "t1": 7.12,
+      "text": "Use TOLD + person or SAID (to + person). For questions use statement word order: She asked where I lived."
+    }
+  ]
+}

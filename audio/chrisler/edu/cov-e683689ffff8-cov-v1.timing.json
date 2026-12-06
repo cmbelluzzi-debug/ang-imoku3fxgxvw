@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.35,
+      "t1": 10.88,
+      "text": "' | A2: Fill a 3-row table with units and one conversion. | B1: Draw a labelled bar graph and write a 3-sentence comment."
+    }
+  ]
+}

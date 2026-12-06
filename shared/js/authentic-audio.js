@@ -33,8 +33,11 @@
     const put = (k, t, pri) => { k = nrm(k); if (!k) return; const o = tidx.get(k); if (!o || pri > o.pri) tidx.set(k, {t, pri}); };
     lib.tracks.filter(ok).forEach(t => { const au = /authentic/i.test(t.voice || ''); (t.targets || []).forEach(g => { if (g.type === 'word' || g.type === 'letter-name') put(g.key, t, au ? 3 : 2); }); if (t.edu && t.title && t.title.en) put(t.title.en, t, 1); }); };
   const findText = text => { if (!lib) return null; if (!tidx) buildIdx(); const o = tidx.get(nrm(text)); return o ? o.t : null; };
-  const sentences = text => (String(text || '').match(/[^.!?]+[.!?]*/g) || []).map(x => x.trim()).filter(Boolean);
-  const plan = text => { const w = findText(text); if (w) return [w]; const ss = sentences(text); if (ss.length < 2) return null; const ts = ss.map(findText); return ts.every(Boolean) ? ts : null; };
+  /* Long texts: split into clause units (after . ! ? ; : ,) and find the shortest chain of consecutive spans that each have a recording (dynamic programming), so a paragraph plays as a sequence of recorded sentences/clauses. */
+  const units = text => (String(text || '').replace(/(\d),(?=\d)/g, '$1\u0001').match(/[^.!?;:,]+[.!?;:,]*/g) || []).map(x => x.replace(/\u0001/g, ',').trim()).filter(Boolean);
+  const plan = text => { const w = findText(text); if (w) return [w]; const u = units(text); if (u.length < 2) return null; const n = u.length, best = new Array(n + 1).fill(null); best[0] = [];
+    for (let i = 0; i < n; i++) { if (!best[i]) continue; let acc = ''; for (let j = i; j < Math.min(n, i + 8); j++) { acc = (acc + ' ' + u[j]).trim(); const t = findText(acc); if (t && (!best[j + 1] || best[j + 1].length > best[i].length + 1)) best[j + 1] = best[i].concat([t]); } }
+    return best[n]; };
   function playEdu(text, onEnd){ const ts = plan(text); if (!ts) return false; try { if (a) a.pause(); } catch(e){} try { speechSynthesis.cancel(); } catch(e){} clearTimeout(seqTimer);
     let i = 0; const step = () => { if (i >= ts.length) { onEnd && onEnd(); return; } const t = ts[i++]; a = new Audio(base + t.src); a.onended = () => { if (i < ts.length) seqTimer = setTimeout(step, 260); else onEnd && onEnd(); }; a.onerror = () => { onEnd && onEnd(); }; a.play().catch(() => { onEnd && onEnd(); }); }; step(); return true; }
   const findEdu = text => { const ts = plan(text); return ts ? ts[0] : null; };

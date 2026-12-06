@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.2,
+      "t1": 10.8,
+      "text": "Basic order: subject + verb + object + place + time: I met my friend at the café yesterday. Frequency adverbs (always,"
+    }
+  ]
+}

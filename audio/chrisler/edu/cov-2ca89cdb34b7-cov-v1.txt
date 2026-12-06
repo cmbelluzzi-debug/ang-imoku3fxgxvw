@@ -1,0 +1,1 @@
+| A2: Fill a 3-row table and say the result.

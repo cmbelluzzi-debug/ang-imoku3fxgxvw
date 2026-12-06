@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.42,
+      "t1": 4.48,
+      "text": "'I am tired' → She said (that) she was tired."
+    }
+  ]
+}

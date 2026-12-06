@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.27,
+      "t1": 8.56,
+      "text": "Balance a lever using the rule effort × distance = load × distance, and find levers in everyday tools."
+    }
+  ]
+}

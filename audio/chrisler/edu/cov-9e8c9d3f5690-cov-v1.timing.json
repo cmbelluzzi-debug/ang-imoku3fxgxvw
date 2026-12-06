@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.28,
+      "t1": 4.72,
+      "text": "A1: Describe an object with 4 words: size,"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+| B1: Write a prompt with role, task, format; check 2 facts.

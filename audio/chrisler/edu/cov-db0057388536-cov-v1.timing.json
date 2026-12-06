@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.17,
+      "t1": 6.80004,
+      "text": "USED TO + verb = a past habit or state that is not true now (I used to live in Pécs)."
+    }
+  ]
+}

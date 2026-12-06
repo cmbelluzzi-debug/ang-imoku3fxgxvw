@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.24,
+      "t1": 4.72,
+      "text": "Check size: under 70 mm, thickness 2–4 mm."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Turn the model upright and scale it to 50 mm.

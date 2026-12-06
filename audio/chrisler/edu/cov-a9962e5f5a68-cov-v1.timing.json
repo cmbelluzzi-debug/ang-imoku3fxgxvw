@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 4.66004,
+      "text": "In negatives and questions use DOES and the base verb: She doesn't play."
+    }
+  ]
+}

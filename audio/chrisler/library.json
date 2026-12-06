@@ -81929,6 +81929,4310 @@
    "edu": true,
    "source": "Codex bulk coverage cov230",
    "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e39aea2d4662",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "at night, at the weekend in British English), ON for days and dates (on Monday,",
+    "hu": "at night, at the weekend in British English), ON for days and dates (on Monday,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e39aea2d4662-cov-v1.mp3",
+   "transcript": "edu/cov-e39aea2d4662-cov-v1.txt",
+   "timing": "edu/cov-e39aea2d4662-cov-v1.timing.json",
+   "duration": 5.71,
+   "sha256": "26dfeffc455a4d8f566fc23d4e4eb7c6cd1d014505a103519d87eb4c07f2162a",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "at night, at the weekend in British English), ON for days and dates (on Monday,"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov232",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-fbc4d2097ad5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "because two modal verbs cannot stand together: They will be able to produce more (not 'will can').",
+    "hu": "because two modal verbs cannot stand together: They will be able to produce more (not 'will can')."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-fbc4d2097ad5-cov-v1.mp3",
+   "transcript": "edu/cov-fbc4d2097ad5-cov-v1.txt",
+   "timing": "edu/cov-fbc4d2097ad5-cov-v1.timing.json",
+   "duration": 5.95,
+   "sha256": "2aa715c6519a020817e31d60e1ade641d76748e88dbd982b439bcb867a0583f1",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "because two modal verbs cannot stand together: They will be able to produce more (not 'will can')."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov232",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-89d7ed4d7ee0",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Use GET for receiving something (a grade, a present, a message) and, in everyday English, for changes: get tired, get better, get married.",
+    "hu": "Use GET for receiving something (a grade, a present, a message) and, in everyday English, for changes: get tired, get better, get married."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-89d7ed4d7ee0-cov-v1.mp3",
+   "transcript": "edu/cov-89d7ed4d7ee0-cov-v1.txt",
+   "timing": "edu/cov-89d7ed4d7ee0-cov-v1.timing.json",
+   "duration": 9.26,
+   "sha256": "8ed548db2ffa8829aceba95ad0fa9e63e2e0135731c909c62dbf768e5be70080",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Use GET for receiving something (a grade, a present, a message) and, in everyday English, for changes: get tired, get better, get married."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov233",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-93445ae2e7c8",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Collocations are words that naturally go together: have time, take a photo, make a mistake, pay attention, heavy rain, fast food, strong coffee.",
+    "hu": "Collocations are words that naturally go together: have time, take a photo, make a mistake, pay attention, heavy rain, fast food, strong coffee."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-93445ae2e7c8-cov-v1.mp3",
+   "transcript": "edu/cov-93445ae2e7c8-cov-v1.txt",
+   "timing": "edu/cov-93445ae2e7c8-cov-v1.timing.json",
+   "duration": 11.06,
+   "sha256": "b6c50bd787e81fee329fedfcaebe05b001adb03eb39016b63258c5bf7b48eccc",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Collocations are words that naturally go together: have time, take a photo, make a mistake, pay attention, heavy rain, fast food, strong coffee."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov233",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c9a0fb71cec2",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "DESTINY is the power that some people believe controls the future, or what will happen to someone in their life (It was her destiny to become a writer).",
+    "hu": "DESTINY is the power that some people believe controls the future, or what will happen to someone in their life (It was her destiny to become a writer)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c9a0fb71cec2-cov-v1.mp3",
+   "transcript": "edu/cov-c9a0fb71cec2-cov-v1.txt",
+   "timing": "edu/cov-c9a0fb71cec2-cov-v1.timing.json",
+   "duration": 8.85,
+   "sha256": "2ad3acb7b0bf796bc77fa0c16e5e0f7d3a29f86f84afc3c5d31011e78c5d6fae",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "DESTINY is the power that some people believe controls the future, or what will happen to someone in their life (It was her destiny to become a writer)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage cov233",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d22dda44c8bc",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "knee",
+    "hu": "knee"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d22dda44c8bc-cov-v1.mp3",
+   "transcript": "edu/cov-d22dda44c8bc-cov-v1.txt",
+   "timing": "edu/cov-d22dda44c8bc-cov-v1.timing.json",
+   "duration": 0.81,
+   "sha256": "267be45affdfbb26f6d1326a11d36036f73db1a4855ac7e1cd5fca1a8e7e561c",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "knee"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "single_word_asr_unverified"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covT002",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-46016c6cf26e",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "a hundred",
+    "hu": "a hundred"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-46016c6cf26e-cov-v1.mp3",
+   "transcript": "edu/cov-46016c6cf26e-cov-v1.txt",
+   "timing": "edu/cov-46016c6cf26e-cov-v1.timing.json",
+   "duration": 1.39,
+   "sha256": "e60dd1ad6ebc5c7f7d6efa5965b6fdd4987e560f181d8ff89c3fd20a3d919499",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "a hundred"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covT008",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-6fa11fb296a8",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "sea",
+    "hu": "sea"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-6fa11fb296a8-cov-v1.mp3",
+   "transcript": "edu/cov-6fa11fb296a8-cov-v1.txt",
+   "timing": "edu/cov-6fa11fb296a8-cov-v1.timing.json",
+   "duration": 1.06,
+   "sha256": "98cc57d7aa334eae419c5f87594c7422143d7bb9556d1feeb912e646bf233be7",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "sea"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covT012",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c357863a0d8e",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "PETG",
+    "hu": "PETG"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c357863a0d8e-cov-v1.mp3",
+   "transcript": "edu/cov-c357863a0d8e-cov-v1.txt",
+   "timing": "edu/cov-c357863a0d8e-cov-v1.timing.json",
+   "duration": 0.66,
+   "sha256": "e7f7afdd003c1c262205d5e9551bbe7df9c111ee4e7a7bf975b37515a32f40f9",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "PETG"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "single_word_asr_unverified"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covT013",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-62341ffcbb52",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "BORROW means you take something from someone and give it back later (Can I borrow your pen?",
+    "hu": "BORROW means you take something from someone and give it back later (Can I borrow your pen?"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-62341ffcbb52-cov-v1.mp3",
+   "transcript": "edu/cov-62341ffcbb52-cov-v1.txt",
+   "timing": "edu/cov-62341ffcbb52-cov-v1.timing.json",
+   "duration": 4.92,
+   "sha256": "d8f4e139d9bf05f9cc248c18a9effd9eaa0eeed872061961bdc8f45f5dabb6e0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "BORROW means you take something from someone and give it back later (Can I borrow your pen?"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-ef29f4d8db49",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "and how you behave (She has a positive attitude).",
+    "hu": "and how you behave (She has a positive attitude)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-ef29f4d8db49-cov-v1.mp3",
+   "transcript": "edu/cov-ef29f4d8db49-cov-v1.txt",
+   "timing": "edu/cov-ef29f4d8db49-cov-v1.timing.json",
+   "duration": 4.36004,
+   "sha256": "89e5d041c250947d110b4253c99b926e4b3dafc35b85c047734542064c557c1a",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "and how you behave (She has a positive attitude)."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d9683056955a",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Your FOOT is the part below the ankle that you stand on.",
+    "hu": "Your FOOT is the part below the ankle that you stand on."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d9683056955a-cov-v1.mp3",
+   "transcript": "edu/cov-d9683056955a-cov-v1.txt",
+   "timing": "edu/cov-d9683056955a-cov-v1.timing.json",
+   "duration": 3.4,
+   "sha256": "09e8249a6121d67e56684bcff05f60911311c86c6bd2ed31aaee9bd3468f496f",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Your FOOT is the part below the ankle that you stand on."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-78816952c7ea",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "UNTIL (or till) means something continues up to a point in time (I'll wait until six). BY means something happens at or before a deadline,",
+    "hu": "UNTIL (or till) means something continues up to a point in time (I'll wait until six). BY means something happens at or before a deadline,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-78816952c7ea-cov-v1.mp3",
+   "transcript": "edu/cov-78816952c7ea-cov-v1.txt",
+   "timing": "edu/cov-78816952c7ea-cov-v1.timing.json",
+   "duration": 9.08004,
+   "sha256": "d059e9f63a627dc183b488788692538992d3959a01e890e8dc18f0ef1b3f2e39",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "UNTIL (or till) means something continues up to a point in time (I'll wait until six). BY means something happens at or before a deadline,"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-739a0c6ef755",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "not later (Finish it by Friday).",
+    "hu": "not later (Finish it by Friday)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-739a0c6ef755-cov-v1.mp3",
+   "transcript": "edu/cov-739a0c6ef755-cov-v1.txt",
+   "timing": "edu/cov-739a0c6ef755-cov-v1.timing.json",
+   "duration": 2.4,
+   "sha256": "c132c93370bf6ae89a3f30dab740cb5a4aef0b120e71db8a1e5c01463aeb6526",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "not later (Finish it by Friday)."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e21ee77d5009",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "years,",
+    "hu": "years,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e21ee77d5009-cov-v1.mp3",
+   "transcript": "edu/cov-e21ee77d5009-cov-v1.txt",
+   "timing": "edu/cov-e21ee77d5009-cov-v1.timing.json",
+   "duration": 1.22,
+   "sha256": "3eddfb93f4c8f5b01d699ffeb2b8c529583fd758864662dd88f6774632378b80",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "years,"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e1e42b17ee58",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "AS to say two things are equal: as tall as.",
+    "hu": "AS to say two things are equal: as tall as."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e1e42b17ee58-cov-v1.mp3",
+   "transcript": "edu/cov-e1e42b17ee58-cov-v1.txt",
+   "timing": "edu/cov-e1e42b17ee58-cov-v1.timing.json",
+   "duration": 3.47,
+   "sha256": "a36bdda343e29a5aab2b2635fc71b0da521f12d91bc880506fcc50e82197e65d",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "AS to say two things are equal: as tall as."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-a9962e5f5a68",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "In negatives and questions use DOES and the base verb: She doesn't play.",
+    "hu": "In negatives and questions use DOES and the base verb: She doesn't play."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-a9962e5f5a68-cov-v1.mp3",
+   "transcript": "edu/cov-a9962e5f5a68-cov-v1.txt",
+   "timing": "edu/cov-a9962e5f5a68-cov-v1.timing.json",
+   "duration": 4.66004,
+   "sha256": "9fbaa7c9f9ffe40afe99234c3e2cbd229cf819d6a36ff94b6d84c20169733215",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "In negatives and questions use DOES and the base verb: She doesn't play."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-1d31bbb015ce",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "After phrases like Do you know...,",
+    "hu": "After phrases like Do you know...,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-1d31bbb015ce-cov-v1.mp3",
+   "transcript": "edu/cov-1d31bbb015ce-cov-v1.txt",
+   "timing": "edu/cov-1d31bbb015ce-cov-v1.timing.json",
+   "duration": 2.42,
+   "sha256": "cd420bde165ea62e53d8ac9615cb96a42c836cb91cda7225cdff66db32c8ac53",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "After phrases like Do you know...,"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c07eeef51731",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Present simple: habits, routines and facts (I walk to school every day).",
+    "hu": "Present simple: habits, routines and facts (I walk to school every day)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c07eeef51731-cov-v1.mp3",
+   "transcript": "edu/cov-c07eeef51731-cov-v1.txt",
+   "timing": "edu/cov-c07eeef51731-cov-v1.timing.json",
+   "duration": 4.29,
+   "sha256": "dc1b35936c2446eec22e1f3806ea84e2f624285180cc4f7787678846148dc852",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Present simple: habits, routines and facts (I walk to school every day)."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-1e73a8df30a6",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Time words help:",
+    "hu": "Time words help:"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-1e73a8df30a6-cov-v1.mp3",
+   "transcript": "edu/cov-1e73a8df30a6-cov-v1.txt",
+   "timing": "edu/cov-1e73a8df30a6-cov-v1.timing.json",
+   "duration": 1.06,
+   "sha256": "8e42ff88d90a5d689d38d66f9b852633d3a7ab26c8e0f88b19c882313f3c2eee",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Time words help:"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-88ca89f23fe6",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "use BE ABLE TO,",
+    "hu": "use BE ABLE TO,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-88ca89f23fe6-cov-v1.mp3",
+   "transcript": "edu/cov-88ca89f23fe6-cov-v1.txt",
+   "timing": "edu/cov-88ca89f23fe6-cov-v1.timing.json",
+   "duration": 1.9,
+   "sha256": "9e8b481faf9bf01788599051c0ca2e487d14644bcd9dede432fde395f2f4fb07",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "use BE ABLE TO,"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-22b2c8f7b43d",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "From Idea to Print:",
+    "hu": "From Idea to Print:"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-22b2c8f7b43d-cov-v1.mp3",
+   "transcript": "edu/cov-22b2c8f7b43d-cov-v1.txt",
+   "timing": "edu/cov-22b2c8f7b43d-cov-v1.timing.json",
+   "duration": 1.56,
+   "sha256": "7924d2223959945bc108003bf34789240c657641c17ab4829810cb95fbc6637d",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "From Idea to Print:"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f5a7363b31a1",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "English and teamwork — with modest print times and filament.",
+    "hu": "English and teamwork — with modest print times and filament."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f5a7363b31a1-cov-v1.mp3",
+   "transcript": "edu/cov-f5a7363b31a1-cov-v1.txt",
+   "timing": "edu/cov-f5a7363b31a1-cov-v1.timing.json",
+   "duration": 4.59,
+   "sha256": "15209a928fdb02f1ad86fef92fd5610631100efbd0c1361eda88c7c091b878ae",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "English and teamwork — with modest print times and filament."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-77b5b4f4e359",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Write a critical comparison of two AI answers and defend a conclusion.",
+    "hu": "Write a critical comparison of two AI answers and defend a conclusion."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-77b5b4f4e359-cov-v1.mp3",
+   "transcript": "edu/cov-77b5b4f4e359-cov-v1.txt",
+   "timing": "edu/cov-77b5b4f4e359-cov-v1.timing.json",
+   "duration": 4.5,
+   "sha256": "020d092ea701e5d79b52ce035687361a16dc441ddf3e60d52a7ad230f67ceab8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Write a critical comparison of two AI answers and defend a conclusion."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f7694cab53b1",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Write a short engineering report: hypothesis, method,",
+    "hu": "Write a short engineering report: hypothesis, method,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f7694cab53b1-cov-v1.mp3",
+   "transcript": "edu/cov-f7694cab53b1-cov-v1.txt",
+   "timing": "edu/cov-f7694cab53b1-cov-v1.timing.json",
+   "duration": 4.25,
+   "sha256": "794989a148220df9579e3e0ddaf43ee0de02f28c7092de6242eeb071a9724686",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Write a short engineering report: hypothesis, method,"
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-a1e3124328de",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "improvement.",
+    "hu": "improvement."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-a1e3124328de-cov-v1.mp3",
+   "transcript": "edu/cov-a1e3124328de-cov-v1.txt",
+   "timing": "edu/cov-a1e3124328de-cov-v1.timing.json",
+   "duration": 0.89,
+   "sha256": "c87be7829b40804e4911d3108ed0593bb698aebaffbc3f7e9d78c0b9784077a4",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "improvement."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-6d0d5876e671",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "print,",
+    "hu": "print,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-6d0d5876e671-cov-v1.mp3",
+   "transcript": "edu/cov-6d0d5876e671-cov-v1.txt",
+   "timing": "edu/cov-6d0d5876e671-cov-v1.timing.json",
+   "duration": 0.45,
+   "sha256": "c0ed778b632fb07537c0a3dbab5e9c012e8054d24a763f6e4eb3f07f975c6d32",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "print,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "short_or_low_energy_lead_in_boundary"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage cov262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-5a55614b1945",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Write a methods paragraph: tools, units, repeats, limitations.",
+    "hu": "Write a methods paragraph: tools, units, repeats, limitations."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-5a55614b1945-cov-v1.mp3",
+   "transcript": "edu/cov-5a55614b1945-cov-v1.txt",
+   "timing": "edu/cov-5a55614b1945-cov-v1.timing.json",
+   "duration": 5.14,
+   "sha256": "10f3b5ebb4a1949ad7b183e8b9aa2c80a7cad3624d5bedb20e32d5fce02f5abe",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Write a methods paragraph: tools, units, repeats, limitations."
+    }
+   ],
+   "routes": [],
+   "flags": [],
+   "edu": true,
+   "source": "Codex bulk coverage cov262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-ea2a54e82e97",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "anna, underscore, k, at, school, dot, o r g",
+    "hu": "anna, underscore, k, at, school, dot, o r g"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-ea2a54e82e97-cov-v1.mp3",
+   "transcript": "edu/cov-ea2a54e82e97-cov-v1.txt",
+   "timing": "edu/cov-ea2a54e82e97-cov-v1.timing.json",
+   "duration": 5.92,
+   "sha256": "ae37c98803c0dd9bc93a00c0049170c73607d91fa82401f6c1cf411ca7a0d00f",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "anna, underscore, k, at, school, dot, o r g"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.97"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e7c85b2037ea",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Would you rather build a treehouse or a 3D-printed castle?",
+    "hu": "Would you rather build a treehouse or a 3D-printed castle?"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e7c85b2037ea-cov-v1.mp3",
+   "transcript": "edu/cov-e7c85b2037ea-cov-v1.txt",
+   "timing": "edu/cov-e7c85b2037ea-cov-v1.timing.json",
+   "duration": 4.24,
+   "sha256": "89f4fbaabea3ffd155cbcb3f53d562ac1a992a8204f081d05bca727220e181af",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Would you rather build a treehouse or a 3D-printed castle?"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-6d55cb79ff85",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "BECOME is more formal and is used for changes of identity or role: become a doctor, become famous.",
+    "hu": "BECOME is more formal and is used for changes of identity or role: become a doctor, become famous."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-6d55cb79ff85-cov-v1.mp3",
+   "transcript": "edu/cov-6d55cb79ff85-cov-v1.txt",
+   "timing": "edu/cov-6d55cb79ff85-cov-v1.timing.json",
+   "duration": 8.0,
+   "sha256": "687567bbf472c5006dcbfad855390654533115877f290ccb67917986306603f0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "BECOME is more formal and is used for changes of identity or role: become a doctor, become famous."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-4e0fd1c65b32",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "TAKE means moving something away, to another place (Take an umbrella when you go out). Think: bring = here, take = there.",
+    "hu": "TAKE means moving something away, to another place (Take an umbrella when you go out). Think: bring = here, take = there."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-4e0fd1c65b32-cov-v1.mp3",
+   "transcript": "edu/cov-4e0fd1c65b32-cov-v1.txt",
+   "timing": "edu/cov-4e0fd1c65b32-cov-v1.timing.json",
+   "duration": 9.79,
+   "sha256": "967a2d5e16218d03d868c7d0d6790d75f47f9785a598ce0b372a5ecee4f3b07a",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "TAKE means moving something away, to another place (Take an umbrella when you go out). Think: bring = here, take = there."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d3f8b8284823",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "JOURNEY is the act of travelling from one place to another, especially a long one (The journey took six hours).",
+    "hu": "JOURNEY is the act of travelling from one place to another, especially a long one (The journey took six hours)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d3f8b8284823-cov-v1.mp3",
+   "transcript": "edu/cov-d3f8b8284823-cov-v1.txt",
+   "timing": "edu/cov-d3f8b8284823-cov-v1.timing.json",
+   "duration": 7.6,
+   "sha256": "31826d1052a29e9fb1a27aa6d285581aaa0cbbfb83fd1a1ee8e409b92659bc7d",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "JOURNEY is the act of travelling from one place to another, especially a long one (The journey took six hours)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d476843c6751",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "With verbs of movement we say go home, come home, get home, with no preposition and no 'the'.",
+    "hu": "With verbs of movement we say go home, come home, get home, with no preposition and no 'the'."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d476843c6751-cov-v1.mp3",
+   "transcript": "edu/cov-d476843c6751-cov-v1.txt",
+   "timing": "edu/cov-d476843c6751-cov-v1.timing.json",
+   "duration": 7.04,
+   "sha256": "0c292806808d21fd62b0ec9d448e4f9b9c44c1e8dea3bcd0ae425f7aeb1c33c8",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "With verbs of movement we say go home, come home, get home, with no preposition and no 'the'."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_exact"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-2267720e5409",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "EXPECT means you think something will probably happen (I expect it will rain). Hungarian 'vár' can mean both, so check: are you passing time, or predicting?",
+    "hu": "EXPECT means you think something will probably happen (I expect it will rain). Hungarian 'vár' can mean both, so check: are you passing time, or predicting?"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-2267720e5409-cov-v1.mp3",
+   "transcript": "edu/cov-2267720e5409-cov-v1.txt",
+   "timing": "edu/cov-2267720e5409-cov-v1.timing.json",
+   "duration": 9.92,
+   "sha256": "87094e8f2eb0738026adba6ccdf14653d06c4202f2b8c8614945a39adfb47fb3",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "EXPECT means you think something will probably happen (I expect it will rain). Hungarian 'vár' can mean both, so check: are you passing time, or predicting?"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e5b00a52e79b",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "DESTINATION is the place you are travelling to (Our destination is Rome).",
+    "hu": "DESTINATION is the place you are travelling to (Our destination is Rome)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e5b00a52e79b-cov-v1.mp3",
+   "transcript": "edu/cov-e5b00a52e79b-cov-v1.txt",
+   "timing": "edu/cov-e5b00a52e79b-cov-v1.timing.json",
+   "duration": 5.12,
+   "sha256": "79815197fd27ec9219eeb93b0ba5f2447493a8c0da4f991395c9ba9e69e98be4",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "DESTINATION is the place you are travelling to (Our destination is Rome)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.97"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f49096641a08",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "ALTITUDE is height above sea level (The plane is flying at an altitude of 10,000 metres). ATTITUDE is the way you think and feel about something,",
+    "hu": "ALTITUDE is height above sea level (The plane is flying at an altitude of 10,000 metres). ATTITUDE is the way you think and feel about something,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f49096641a08-cov-v1.mp3",
+   "transcript": "edu/cov-f49096641a08-cov-v1.txt",
+   "timing": "edu/cov-f49096641a08-cov-v1.timing.json",
+   "duration": 11.08,
+   "sha256": "d12c76c8d0fd679f43bf8b871978e6dd8ee17481ca507a4b51b1ec61246857db",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "ALTITUDE is height above sea level (The plane is flying at an altitude of 10,000 metres). ATTITUDE is the way you think and feel about something,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c87b4d909926",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "PRODUCE (verb, stress on -DUCE) means to make or grow something.",
+    "hu": "PRODUCE (verb, stress on -DUCE) means to make or grow something."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c87b4d909926-cov-v1.mp3",
+   "transcript": "edu/cov-c87b4d909926-cov-v1.txt",
+   "timing": "edu/cov-c87b4d909926-cov-v1.timing.json",
+   "duration": 5.44,
+   "sha256": "7c59f76a91edbb5b66f5d97343d477cce039680b89036924d3a3cf2afc46bdfa",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "PRODUCE (verb, stress on -DUCE) means to make or grow something."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-9a79ece1b4d1",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "PRODUCE (noun, stress on PRO-) means fruit and vegetables from farms.",
+    "hu": "PRODUCE (noun, stress on PRO-) means fruit and vegetables from farms."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-9a79ece1b4d1-cov-v1.mp3",
+   "transcript": "edu/cov-9a79ece1b4d1-cov-v1.txt",
+   "timing": "edu/cov-9a79ece1b4d1-cov-v1.timing.json",
+   "duration": 5.84,
+   "sha256": "8bbad242775b8996f6942940295c81bfadda751ae3029e5b71188b06ad272764",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "PRODUCE (noun, stress on PRO-) means fruit and vegetables from farms."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.97"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f30337b22643",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "GAME is more general:",
+    "hu": "GAME is more general:"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f30337b22643-cov-v1.mp3",
+   "transcript": "edu/cov-f30337b22643-cov-v1.txt",
+   "timing": "edu/cov-f30337b22643-cov-v1.timing.json",
+   "duration": 1.76,
+   "sha256": "8539bb01008ba9f2cdc6c4654656dd2c7ba814ffcd34ce6d104133c0645f6854",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "GAME is more general:"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.91",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-0b90caaeca87",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "and also sport (in American English 'game' is common for sports). A PLAY is a story performed in a theatre.",
+    "hu": "and also sport (in American English 'game' is common for sports). A PLAY is a story performed in a theatre."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-0b90caaeca87-cov-v1.mp3",
+   "transcript": "edu/cov-0b90caaeca87-cov-v1.txt",
+   "timing": "edu/cov-0b90caaeca87-cov-v1.timing.json",
+   "duration": 7.2,
+   "sha256": "8639aae88d3e8a445f75ee50b1409119d2d6645a245d8d40da15e0d47cd8c49e",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "and also sport (in American English 'game' is common for sports). A PLAY is a story performed in a theatre."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-5d1bc01451a1",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Countable nouns have a plural and take a/an: a chair, two chairs.",
+    "hu": "Countable nouns have a plural and take a/an: a chair, two chairs."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-5d1bc01451a1-cov-v1.mp3",
+   "transcript": "edu/cov-5d1bc01451a1-cov-v1.txt",
+   "timing": "edu/cov-5d1bc01451a1-cov-v1.timing.json",
+   "duration": 5.6,
+   "sha256": "358f2ea858063741c4e42f575a64b2d7a0e9e1f2e1bd6c873f3a598faf7d22d9",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Countable nouns have a plural and take a/an: a chair, two chairs."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.94"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-bf31f3d106f5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "swim → swam, eat → ate, see → saw, buy → bought, think → thought, write → wrote, take → took.",
+    "hu": "swim → swam, eat → ate, see → saw, buy → bought, think → thought, write → wrote, take → took."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-bf31f3d106f5-cov-v1.mp3",
+   "transcript": "edu/cov-bf31f3d106f5-cov-v1.txt",
+   "timing": "edu/cov-bf31f3d106f5-cov-v1.timing.json",
+   "duration": 8.93,
+   "sha256": "2c7d73af30e6316c0f673433b5b78b0d56345827488060ba1fcb97088b9ad973",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "swim → swam, eat → ate, see → saw, buy → bought, think → thought, write → wrote, take → took."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-304f5f2a7ee5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "add -s or -es to the verb after he,",
+    "hu": "add -s or -es to the verb after he,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-304f5f2a7ee5-cov-v1.mp3",
+   "transcript": "edu/cov-304f5f2a7ee5-cov-v1.txt",
+   "timing": "edu/cov-304f5f2a7ee5-cov-v1.timing.json",
+   "duration": 4.4,
+   "sha256": "d7686e9350e09d0e7d6f8bfeb147b6de6c284d704bb7b4cd66b42aca5d0f8521",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "add -s or -es to the verb after he,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.88"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-8fc64654c471",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Be careful with be: he is, we/they/you are, and the past: I/he/she was, we/they/you were.",
+    "hu": "Be careful with be: he is, we/they/you are, and the past: I/he/she was, we/they/you were."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-8fc64654c471-cov-v1.mp3",
+   "transcript": "edu/cov-8fc64654c471-cov-v1.txt",
+   "timing": "edu/cov-8fc64654c471-cov-v1.timing.json",
+   "duration": 7.28,
+   "sha256": "90f5afb1803299fc41532dfe4508e6165dce297864d2944c1f341bd0e2b69b00",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Be careful with be: he is, we/they/you are, and the past: I/he/she was, we/they/you were."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f05734b91d0b",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "English questions usually follow: (question word) + auxiliary + subject + main verb.",
+    "hu": "English questions usually follow: (question word) + auxiliary + subject + main verb."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f05734b91d0b-cov-v1.mp3",
+   "transcript": "edu/cov-f05734b91d0b-cov-v1.txt",
+   "timing": "edu/cov-f05734b91d0b-cov-v1.timing.json",
+   "duration": 7.63,
+   "sha256": "e3e297940aa35241a3c53502ea0e8a8423f141ee0dfa867411538aef861972fb",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "English questions usually follow: (question word) + auxiliary + subject + main verb."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-8527a7800a08",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "use normal statement word order (subject + verb), with no do/does/did: Do you know where the station is?",
+    "hu": "use normal statement word order (subject + verb), with no do/does/did: Do you know where the station is?"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-8527a7800a08-cov-v1.mp3",
+   "transcript": "edu/cov-8527a7800a08-cov-v1.txt",
+   "timing": "edu/cov-8527a7800a08-cov-v1.timing.json",
+   "duration": 7.04,
+   "sha256": "720ddc149980612a4d9c4da8e5b4f6074551f16a81ce94450349166f1486cfc4",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "use normal statement word order (subject + verb), with no do/does/did: Do you know where the station is?"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-aa316ae2c827",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "a question word + TO + verb is very natural:",
+    "hu": "a question word + TO + verb is very natural:"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-aa316ae2c827-cov-v1.mp3",
+   "transcript": "edu/cov-aa316ae2c827-cov-v1.txt",
+   "timing": "edu/cov-aa316ae2c827-cov-v1.timing.json",
+   "duration": 3.6,
+   "sha256": "04849d88d1a67da7385ea3d22183e38262b8ebece81e3290a19dc928d4d5c07a",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "a question word + TO + verb is very natural:"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e015d59764f6",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "always → present;",
+    "hu": "always → present;"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e015d59764f6-cov-v1.mp3",
+   "transcript": "edu/cov-e015d59764f6-cov-v1.txt",
+   "timing": "edu/cov-e015d59764f6-cov-v1.timing.json",
+   "duration": 1.64,
+   "sha256": "6dddf3501e19615b83f8fdbce9b6309becd8d5d1531ef3033bbaca84d2b17c67",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "always → present;"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.87",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-ff57ef35fe71",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "last week, in 2020, ago → past.",
+    "hu": "last week, in 2020, ago → past."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-ff57ef35fe71-cov-v1.mp3",
+   "transcript": "edu/cov-ff57ef35fe71-cov-v1.txt",
+   "timing": "edu/cov-ff57ef35fe71-cov-v1.timing.json",
+   "duration": 3.52,
+   "sha256": "e65aa90747ec6ed68609c9ea5905fab3e0b1b6b5979fc204e6685bc55b70a1b0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "last week, in 2020, ago → past."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-21ec02dd7b36",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Use the present perfect (have/has + past participle) for life experience (I have been to London),",
+    "hu": "Use the present perfect (have/has + past participle) for life experience (I have been to London),"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-21ec02dd7b36-cov-v1.mp3",
+   "transcript": "edu/cov-21ec02dd7b36-cov-v1.txt",
+   "timing": "edu/cov-21ec02dd7b36-cov-v1.timing.json",
+   "duration": 8.88,
+   "sha256": "8249f8163fafcb34ab8824585a28bf2a12f519f07d54326088f19573c0254975",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Use the present perfect (have/has + past participle) for life experience (I have been to London),"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-993276110ac5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "for actions with a result now (I've lost my keys) and with for/since for situations that continue to now (I have lived here for five years).",
+    "hu": "for actions with a result now (I've lost my keys) and with for/since for situations that continue to now (I have lived here for five years)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-993276110ac5-cov-v1.mp3",
+   "transcript": "edu/cov-993276110ac5-cov-v1.txt",
+   "timing": "edu/cov-993276110ac5-cov-v1.timing.json",
+   "duration": 10.32,
+   "sha256": "904ccdf6d4653240f94300de1f8e9bc0aeab382a74c4ae2e7074c83a8895fbae",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "for actions with a result now (I've lost my keys) and with for/since for situations that continue to now (I have lived here for five years)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.97"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c9da82fde67c",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Don't use it with a finished time like yesterday or in 2020: use the past simple instead.",
+    "hu": "Don't use it with a finished time like yesterday or in 2020: use the past simple instead."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c9da82fde67c-cov-v1.mp3",
+   "transcript": "edu/cov-c9da82fde67c-cov-v1.txt",
+   "timing": "edu/cov-c9da82fde67c-cov-v1.timing.json",
+   "duration": 6.32,
+   "sha256": "cae8ef7054e7e17ad6e15c4c627d8120d71f7dfba195fdeb2ac78313b7b26304",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Don't use it with a finished time like yesterday or in 2020: use the past simple instead."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c553e0c6d3c4",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Use the past perfect (had + past participle) to show that one past action happened before another past action: When I arrived,",
+    "hu": "Use the past perfect (had + past participle) to show that one past action happened before another past action: When I arrived,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c553e0c6d3c4-cov-v1.mp3",
+   "transcript": "edu/cov-c553e0c6d3c4-cov-v1.txt",
+   "timing": "edu/cov-c553e0c6d3c4-cov-v1.timing.json",
+   "duration": 10.08,
+   "sha256": "0dbeb8f73f0bf391fd1340f87c01dd9746ff563fb752c26d3e0dc0f81d62524b",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Use the past perfect (had + past participle) to show that one past action happened before another past action: When I arrived,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-304290991077",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "'I am tired' → She said (that) she was tired.",
+    "hu": "'I am tired' → She said (that) she was tired."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-304290991077-cov-v1.mp3",
+   "transcript": "edu/cov-304290991077-cov-v1.txt",
+   "timing": "edu/cov-304290991077-cov-v1.timing.json",
+   "duration": 4.48,
+   "sha256": "8fac1ef502718a8a7f8762e81f2489e4f111012a82489a4c23a05dba42d4dcdf",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "'I am tired' → She said (that) she was tired."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-29643e41ede5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Use TOLD + person or SAID (to + person). For questions use statement word order: She asked where I lived.",
+    "hu": "Use TOLD + person or SAID (to + person). For questions use statement word order: She asked where I lived."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-29643e41ede5-cov-v1.mp3",
+   "transcript": "edu/cov-29643e41ede5-cov-v1.txt",
+   "timing": "edu/cov-29643e41ede5-cov-v1.timing.json",
+   "duration": 7.12,
+   "sha256": "ad953d6293f1f9a39cf72a6169e0d710425c534c5d5af45d3820a975dc31c66d",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Use TOLD + person or SAID (to + person). For questions use statement word order: She asked where I lived."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-db0057388536",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "USED TO + verb = a past habit or state that is not true now (I used to live in Pécs).",
+    "hu": "USED TO + verb = a past habit or state that is not true now (I used to live in Pécs)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-db0057388536-cov-v1.mp3",
+   "transcript": "edu/cov-db0057388536-cov-v1.txt",
+   "timing": "edu/cov-db0057388536-cov-v1.timing.json",
+   "duration": 6.80004,
+   "sha256": "c4bb43735f0f75683c09c50d508277a828e69942cf73f29e0793d47e2f7ef32a",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "USED TO + verb = a past habit or state that is not true now (I used to live in Pécs)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f5dd87112e6b",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "BE USED TO + noun/-ing = something is normal and familiar for you (I'm used to getting up early).",
+    "hu": "BE USED TO + noun/-ing = something is normal and familiar for you (I'm used to getting up early)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f5dd87112e6b-cov-v1.mp3",
+   "transcript": "edu/cov-f5dd87112e6b-cov-v1.txt",
+   "timing": "edu/cov-f5dd87112e6b-cov-v1.timing.json",
+   "duration": 7.84,
+   "sha256": "56f07897a77b57806e7ea64ec4e351ffaa888391c8e398d96cadfdec5215cc95",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "BE USED TO + noun/-ing = something is normal and familiar for you (I'm used to getting up early)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.95",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-db2f393039e8",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "GET USED TO + noun/-ing = the process of becoming familiar (I'm getting used to the cold).",
+    "hu": "GET USED TO + noun/-ing = the process of becoming familiar (I'm getting used to the cold)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-db2f393039e8-cov-v1.mp3",
+   "transcript": "edu/cov-db2f393039e8-cov-v1.txt",
+   "timing": "edu/cov-db2f393039e8-cov-v1.timing.json",
+   "duration": 7.04,
+   "sha256": "a3328dec7e0177907c18a16a7f38eed4ece2e4e2eaf5831fa2b73b58ae5910de",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "GET USED TO + noun/-ing = the process of becoming familiar (I'm getting used to the cold)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-63c58b7189e3",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "For past regrets use WISH + past perfect: I wish I had studied harder (but I didn't).",
+    "hu": "For past regrets use WISH + past perfect: I wish I had studied harder (but I didn't)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-63c58b7189e3-cov-v1.mp3",
+   "transcript": "edu/cov-63c58b7189e3-cov-v1.txt",
+   "timing": "edu/cov-63c58b7189e3-cov-v1.timing.json",
+   "duration": 6.24,
+   "sha256": "e30c67692891b153e8cab629fdc68524ab030de6f813088b40cce2e8e8e67960",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "For past regrets use WISH + past perfect: I wish I had studied harder (but I didn't)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU260",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-32cc4ace6e1a",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Basic order: subject + verb + object + place + time: I met my friend at the café yesterday. Frequency adverbs (always,",
+    "hu": "Basic order: subject + verb + object + place + time: I met my friend at the café yesterday. Frequency adverbs (always,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-32cc4ace6e1a-cov-v1.mp3",
+   "transcript": "edu/cov-32cc4ace6e1a-cov-v1.txt",
+   "timing": "edu/cov-32cc4ace6e1a-cov-v1.timing.json",
+   "duration": 10.8,
+   "sha256": "ff06cb505bab583af1868364f70c475ecbc3e886dfb79b83d1f25538adf15e3e",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Basic order: subject + verb + object + place + time: I met my friend at the café yesterday. Frequency adverbs (always,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-ad0884fce41d",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "never) go before the main verb but after be: I always walk.",
+    "hu": "never) go before the main verb but after be: I always walk."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-ad0884fce41d-cov-v1.mp3",
+   "transcript": "edu/cov-ad0884fce41d-cov-v1.txt",
+   "timing": "edu/cov-ad0884fce41d-cov-v1.timing.json",
+   "duration": 5.6,
+   "sha256": "3ca0f96178c8ae40d9f7695673a3e70bdf992d2ce957f120f316221d7a294535",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "never) go before the main verb but after be: I always walk."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-7c9a62a17fb3",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "With other verbs in the present and past simple, use DON'T / DOESN'T / DIDN'T + base verb: I don't like cooking.",
+    "hu": "With other verbs in the present and past simple, use DON'T / DOESN'T / DIDN'T + base verb: I don't like cooking."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-7c9a62a17fb3-cov-v1.mp3",
+   "transcript": "edu/cov-7c9a62a17fb3-cov-v1.txt",
+   "timing": "edu/cov-7c9a62a17fb3-cov-v1.timing.json",
+   "duration": 8.64,
+   "sha256": "b592c9c4aae98579d0e92ded078beccdf841a5e447734cefecdab457dfa04a0e",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "With other verbs in the present and past simple, use DON'T / DOESN'T / DIDN'T + base verb: I don't like cooking."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-6f2b4d2361a4",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Also: have no time TO do something (not 'for do'), and look forward to + -ing. Learn words in pairs, not alone.",
+    "hu": "Also: have no time TO do something (not 'for do'), and look forward to + -ing. Learn words in pairs, not alone."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-6f2b4d2361a4-cov-v1.mp3",
+   "transcript": "edu/cov-6f2b4d2361a4-cov-v1.txt",
+   "timing": "edu/cov-6f2b4d2361a4-cov-v1.timing.json",
+   "duration": 8.27,
+   "sha256": "05ddf38ba36eb22fad57ef6861f813cc9b0d4e8382ddb36959026449f8685a3f",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Also: have no time TO do something (not 'for do'), and look forward to + -ing. Learn words in pairs, not alone."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.92"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-b6ae606278b3",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Your teacher uses the full Angolon level test for your official level.",
+    "hu": "Your teacher uses the full Angolon level test for your official level."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-b6ae606278b3-cov-v1.mp3",
+   "transcript": "edu/cov-b6ae606278b3-cov-v1.txt",
+   "timing": "edu/cov-b6ae606278b3-cov-v1.timing.json",
+   "duration": 5.44,
+   "sha256": "e686fe734a4d2f4ee4f4c48a7eb3781f803c304de347109ddeecedd2a3d16502",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Your teacher uses the full Angolon level test for your official level."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-503a3c2812d0",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "every lesson has an Angolon Words list (English = Hungarian).",
+    "hu": "every lesson has an Angolon Words list (English = Hungarian)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-503a3c2812d0-cov-v1.mp3",
+   "transcript": "edu/cov-503a3c2812d0-cov-v1.txt",
+   "timing": "edu/cov-503a3c2812d0-cov-v1.timing.json",
+   "duration": 5.12,
+   "sha256": "dd6fe89f6707508270c3a24e6a0923bf3412c089b55171f2e434c4c52f6a4eec",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "every lesson has an Angolon Words list (English = Hungarian)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f3031bde17eb",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "A big chainring at the front and a small cog at the back give a high ratio:",
+    "hu": "A big chainring at the front and a small cog at the back give a high ratio:"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f3031bde17eb-cov-v1.mp3",
+   "transcript": "edu/cov-f3031bde17eb-cov-v1.txt",
+   "timing": "edu/cov-f3031bde17eb-cov-v1.timing.json",
+   "duration": 4.72,
+   "sha256": "1ab0de9b95046adb0e8e913a5434ef1123ad308b670b0d654213198c50fc6fd4",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "A big chainring at the front and a small cog at the back give a high ratio:"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-900586e601f5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Shift through the gears and say the gear ratio aloud.",
+    "hu": "Shift through the gears and say the gear ratio aloud."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-900586e601f5-cov-v1.mp3",
+   "transcript": "edu/cov-900586e601f5-cov-v1.txt",
+   "timing": "edu/cov-900586e601f5-cov-v1.timing.json",
+   "duration": 3.76,
+   "sha256": "a037b8aa877fd3a73cd6321e82b88a852c9724046c3f332ec13791ae6a0f56ef",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Shift through the gears and say the gear ratio aloud."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-5f507db31612",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "the bike goes something but pedalling is something I use a low gear when something The gear ratio of 40 to 20 is something because something",
+    "hu": "the bike goes something but pedalling is something I use a low gear when something The gear ratio of 40 to 20 is something because something"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-5f507db31612-cov-v1.mp3",
+   "transcript": "edu/cov-5f507db31612-cov-v1.txt",
+   "timing": "edu/cov-5f507db31612-cov-v1.timing.json",
+   "duration": 9.36,
+   "sha256": "4ba72d563c762d2693dde6a469b79e87b72cf1e018ae14e5a9945bf67577d913",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "the bike goes something but pedalling is something I use a low gear when something The gear ratio of 40 to 20 is something because something"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-5fee2f5c754d",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Turn the bolt clockwise to tighten it and anticlockwise to loosen it.",
+    "hu": "Turn the bolt clockwise to tighten it and anticlockwise to loosen it."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-5fee2f5c754d-cov-v1.mp3",
+   "transcript": "edu/cov-5fee2f5c754d-cov-v1.txt",
+   "timing": "edu/cov-5fee2f5c754d-cov-v1.timing.json",
+   "duration": 4.88,
+   "sha256": "8ec6a5f260db790187be892084b21aef125ea3046cd9fa5baf607fa7bc933863",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Turn the bolt clockwise to tighten it and anticlockwise to loosen it."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-0f1af5b047e6",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Count how many turns it takes for the nut to travel 4 mm (one pitch).",
+    "hu": "Count how many turns it takes for the nut to travel 4 mm (one pitch)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-0f1af5b047e6-cov-v1.mp3",
+   "transcript": "edu/cov-0f1af5b047e6-cov-v1.txt",
+   "timing": "edu/cov-0f1af5b047e6-cov-v1.timing.json",
+   "duration": 4.88,
+   "sha256": "a1ffab9e92e10873bda3eb1c8b2caf5ac4b5a293480c9c2723d29f38c0c1d090",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Count how many turns it takes for the nut to travel 4 mm (one pitch)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-8dec31b9f14c",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Balance a lever using the rule effort × distance = load × distance, and find levers in everyday tools.",
+    "hu": "Balance a lever using the rule effort × distance = load × distance, and find levers in everyday tools."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-8dec31b9f14c-cov-v1.mp3",
+   "transcript": "edu/cov-8dec31b9f14c-cov-v1.txt",
+   "timing": "edu/cov-8dec31b9f14c-cov-v1.timing.json",
+   "duration": 8.56,
+   "sha256": "b59640221f5a649e98f25de92678b7fabc6c6a4f3a3edf0e8b096a2eaa03b7c9",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Balance a lever using the rule effort × distance = load × distance, and find levers in everyday tools."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-4ca7a23815c4",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "1 mm with a caliper, record measurements correctly and understand why tolerance matters for 3D printing.",
+    "hu": "1 mm with a caliper, record measurements correctly and understand why tolerance matters for 3D printing."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-4ca7a23815c4-cov-v1.mp3",
+   "transcript": "edu/cov-4ca7a23815c4-cov-v1.txt",
+   "timing": "edu/cov-4ca7a23815c4-cov-v1.timing.json",
+   "duration": 8.0,
+   "sha256": "f09acfaf857127fe36102c2aba2292d2815b855660ed7da6d2a98f41336b1823",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "1 mm with a caliper, record measurements correctly and understand why tolerance matters for 3D printing."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-62e0dcb52565",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Engineers measure carefully and write every size in millimetres.",
+    "hu": "Engineers measure carefully and write every size in millimetres."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-62e0dcb52565-cov-v1.mp3",
+   "transcript": "edu/cov-62e0dcb52565-cov-v1.txt",
+   "timing": "edu/cov-62e0dcb52565-cov-v1.timing.json",
+   "duration": 3.92,
+   "sha256": "dc8ef8bbfcd5455b1b6a3da9576d35e2acc2e710c0eb1966aebf23aa8b221180",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Engineers measure carefully and write every size in millimetres."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-ab70df70f58f",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "A textured model has an image wrapped on it for colour.",
+    "hu": "A textured model has an image wrapped on it for colour."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-ab70df70f58f-cov-v1.mp3",
+   "transcript": "edu/cov-ab70df70f58f-cov-v1.txt",
+   "timing": "edu/cov-ab70df70f58f-cov-v1.timing.json",
+   "duration": 3.76,
+   "sha256": "d7ee7ff32056e21f0ccbf48a5366922f6ebcb19d46d8cf9f1a984f1afec4cece",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "A textured model has an image wrapped on it for colour."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-805fc9cef152",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Turn the model upright and scale it to 50 mm.",
+    "hu": "Turn the model upright and scale it to 50 mm."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-805fc9cef152-cov-v1.mp3",
+   "transcript": "edu/cov-805fc9cef152-cov-v1.txt",
+   "timing": "edu/cov-805fc9cef152-cov-v1.timing.json",
+   "duration": 4.13,
+   "sha256": "0f5334a651367484282d142ec1c519b46cc53818768e3c6793187d97ee2a68bb",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Turn the model upright and scale it to 50 mm."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-b5c7314b7623",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Make it solid (voxelise) so there are no holes.",
+    "hu": "Make it solid (voxelise) so there are no holes."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-b5c7314b7623-cov-v1.mp3",
+   "transcript": "edu/cov-b5c7314b7623-cov-v1.txt",
+   "timing": "edu/cov-b5c7314b7623-cov-v1.timing.json",
+   "duration": 4.16,
+   "sha256": "8871f9c1a7cc1a5bdbb8db2b2ab854e3f34be6f6e353287f241b3fed03957ee1",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Make it solid (voxelise) so there are no holes."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.92"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-75fc85b41fb4",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Print the Chrisler, Beni, Ezra, Titan, Murka or Hoofkoff miniature at 0.",
+    "hu": "Print the Chrisler, Beni, Ezra, Titan, Murka or Hoofkoff miniature at 0."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-75fc85b41fb4-cov-v1.mp3",
+   "transcript": "edu/cov-75fc85b41fb4-cov-v1.txt",
+   "timing": "edu/cov-75fc85b41fb4-cov-v1.timing.json",
+   "duration": 5.12,
+   "sha256": "4c9de2d028b60f5eb79a7fa1257bdf0529eaf9e74768e7d205a7eb0162ceea7c",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Print the Chrisler, Beni, Ezra, Titan, Murka or Hoofkoff miniature at 0."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.90"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-a80c07184fbf",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Create a character card for a new Bobül citizen of Novara — appearance,",
+    "hu": "Create a character card for a new Bobül citizen of Novara — appearance,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-a80c07184fbf-cov-v1.mp3",
+   "transcript": "edu/cov-a80c07184fbf-cov-v1.txt",
+   "timing": "edu/cov-a80c07184fbf-cov-v1.timing.json",
+   "duration": 5.44,
+   "sha256": "519e8157f4c3b5d6b5c0c41866feacf3d870e5461ef7b67b935b954f52113727",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Create a character card for a new Bobül citizen of Novara — appearance,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-1e99672f0851",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "voice and story hook — and plan it as a drawing,",
+    "hu": "voice and story hook — and plan it as a drawing,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-1e99672f0851-cov-v1.mp3",
+   "transcript": "edu/cov-1e99672f0851-cov-v1.txt",
+   "timing": "edu/cov-1e99672f0851-cov-v1.timing.json",
+   "duration": 3.76,
+   "sha256": "563f7292a95a475e73170418ac0ebe48d29a138e5c92f5099af2e98e78e6f0b2",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "voice and story hook — and plan it as a drawing,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.94"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d8a56446e3d4",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Bobül is the world where all the stories of the Chrisler take place.",
+    "hu": "Bobül is the world where all the stories of the Chrisler take place."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d8a56446e3d4-cov-v1.mp3",
+   "transcript": "edu/cov-d8a56446e3d4-cov-v1.txt",
+   "timing": "edu/cov-d8a56446e3d4-cov-v1.timing.json",
+   "duration": 4.0,
+   "sha256": "dbc8b2c385d71992e394a068268b51eae298b3f055900c844419cb5d6a8f4217",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Bobül is the world where all the stories of the Chrisler take place."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-1ea4ae85e1e3",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Hoofkoff turned against the Light, and his shadow spreads. Beni, the Chrisler's son, travels with his robot Titan.",
+    "hu": "Hoofkoff turned against the Light, and his shadow spreads. Beni, the Chrisler's son, travels with his robot Titan."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-1ea4ae85e1e3-cov-v1.mp3",
+   "transcript": "edu/cov-1ea4ae85e1e3-cov-v1.txt",
+   "timing": "edu/cov-1ea4ae85e1e3-cov-v1.timing.json",
+   "duration": 8.48,
+   "sha256": "d6b5ddf7cce8d9bc399b2e3e186583ec308cbcba122e67b09e77b8344925e219",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Hoofkoff turned against the Light, and his shadow spreads. Beni, the Chrisler's son, travels with his robot Titan."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.94"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-84676b116d61",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Her greatest skill is something She is afraid of something One day she something",
+    "hu": "Her greatest skill is something She is afraid of something One day she something"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-84676b116d61-cov-v1.mp3",
+   "transcript": "edu/cov-84676b116d61-cov-v1.txt",
+   "timing": "edu/cov-84676b116d61-cov-v1.timing.json",
+   "duration": 5.52,
+   "sha256": "34e6bdd6d2ccad07b7a91d8b8a70599d8cfbe001581e3975a1b8554f5bfd6d9b",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Her greatest skill is something She is afraid of something One day she something"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-22ce548ac3e2",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities:",
+    "hu": "In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities:"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-22ce548ac3e2-cov-v1.mp3",
+   "transcript": "edu/cov-22ce548ac3e2-cov-v1.txt",
+   "timing": "edu/cov-22ce548ac3e2-cov-v1.timing.json",
+   "duration": 9.87,
+   "sha256": "0f819a59699ca384a840d8bb0560cc6d879d275a4abecf9f9a33f1455258bba2",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities:"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.97"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-ba9111c432a5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Print seven pawns in different colours — one for each team role.",
+    "hu": "Print seven pawns in different colours — one for each team role."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-ba9111c432a5-cov-v1.mp3",
+   "transcript": "edu/cov-ba9111c432a5-cov-v1.txt",
+   "timing": "edu/cov-ba9111c432a5-cov-v1.timing.json",
+   "duration": 5.0,
+   "sha256": "453edc4d67d43d84340888d59fbc1dff1ef841ef1979549f4540496321919ca7",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Print seven pawns in different colours — one for each team role."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-a6821cb0d26d",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Write a one-sentence value promise: 'Our ornament is personalised, so …'",
+    "hu": "Write a one-sentence value promise: 'Our ornament is personalised, so …'"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-a6821cb0d26d-cov-v1.mp3",
+   "transcript": "edu/cov-a6821cb0d26d-cov-v1.txt",
+   "timing": "edu/cov-a6821cb0d26d-cov-v1.timing.json",
+   "duration": 6.0,
+   "sha256": "47b616277c1a7e5bce20eed8ac02d5430e324ffb94cce26faf4169687a4d7dc0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Write a one-sentence value promise: 'Our ornament is personalised, so …'"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-44d395155569",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Only authorised adults start, stop or maintain the printer.",
+    "hu": "Only authorised adults start, stop or maintain the printer."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-44d395155569-cov-v1.mp3",
+   "transcript": "edu/cov-44d395155569-cov-v1.txt",
+   "timing": "edu/cov-44d395155569-cov-v1.timing.json",
+   "duration": 5.04,
+   "sha256": "2e46909b9cb7942db395942814ea3afe4661f4fd8d932bdd66b9ddaac35a85b0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Only authorised adults start, stop or maintain the printer."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e41f07210216",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "The P1S is an FDM printer: Fused Deposition Modelling.",
+    "hu": "The P1S is an FDM printer: Fused Deposition Modelling."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e41f07210216-cov-v1.mp3",
+   "transcript": "edu/cov-e41f07210216-cov-v1.txt",
+   "timing": "edu/cov-e41f07210216-cov-v1.timing.json",
+   "duration": 5.76,
+   "sha256": "4363d702996c6bc982a33d95415bab6588fa7d2876c5fcbcf176b1d89ab71382",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "The P1S is an FDM printer: Fused Deposition Modelling."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-a5e9934e16d8",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "so multicolour prints use more filament and more time.",
+    "hu": "so multicolour prints use more filament and more time."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-a5e9934e16d8-cov-v1.mp3",
+   "transcript": "edu/cov-a5e9934e16d8-cov-v1.txt",
+   "timing": "edu/cov-a5e9934e16d8-cov-v1.timing.json",
+   "duration": 4.0,
+   "sha256": "244ba0b7c3dee6496718e2389be19613605fef6070e92d4ce89ed88c05eda0fa",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "so multicolour prints use more filament and more time."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-671888af4785",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "STL, 3MF and Bambu Studio. Design a simple object in a CAD tool, export it, open it in Bambu Studio and prepare a print file.",
+    "hu": "STL, 3MF and Bambu Studio. Design a simple object in a CAD tool, export it, open it in Bambu Studio and prepare a print file."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-671888af4785-cov-v1.mp3",
+   "transcript": "edu/cov-671888af4785-cov-v1.txt",
+   "timing": "edu/cov-671888af4785-cov-v1.timing.json",
+   "duration": 10.32,
+   "sha256": "c3ec163374f362a2330afc37e18a450de6bad8a145f862c11877b56187a663aa",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "STL, 3MF and Bambu Studio. Design a simple object in a CAD tool, export it, open it in Bambu Studio and prepare a print file."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-61d066ed76a8",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "STL stores only the shape as triangles — no colour,",
+    "hu": "STL stores only the shape as triangles — no colour,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-61d066ed76a8-cov-v1.mp3",
+   "transcript": "edu/cov-61d066ed76a8-cov-v1.txt",
+   "timing": "edu/cov-61d066ed76a8-cov-v1.timing.json",
+   "duration": 3.92,
+   "sha256": "3637d62ee0176ebc81b349b2ef8189064e4678e9b5f8f459c32650ec59a2aecb",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "STL stores only the shape as triangles — no colour,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-3f5827882951",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "3MF stores the shape and can also store colours,",
+    "hu": "3MF stores the shape and can also store colours,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-3f5827882951-cov-v1.mp3",
+   "transcript": "edu/cov-3f5827882951-cov-v1.txt",
+   "timing": "edu/cov-3f5827882951-cov-v1.timing.json",
+   "duration": 4.16,
+   "sha256": "9e9099366e30f151871e275d3f0734ac218a8e325e22842d267bafde6cc47884",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "3MF stores the shape and can also store colours,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.95"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c32d2755a5e5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "which is why Bambu Studio saves projects as 3MF.",
+    "hu": "which is why Bambu Studio saves projects as 3MF."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c32d2755a5e5-cov-v1.mp3",
+   "transcript": "edu/cov-c32d2755a5e5-cov-v1.txt",
+   "timing": "edu/cov-c32d2755a5e5-cov-v1.timing.json",
+   "duration": 4.08,
+   "sha256": "94447faee74efd20139eea97f68ea5446663f1fbe11378a81a4aa0afbc1acb1d",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "which is why Bambu Studio saves projects as 3MF."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.97"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-00a8d11936f4",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "drag a box 70 by 22 by 3 mm,",
+    "hu": "drag a box 70 by 22 by 3 mm,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-00a8d11936f4-cov-v1.mp3",
+   "transcript": "edu/cov-00a8d11936f4-cov-v1.txt",
+   "timing": "edu/cov-00a8d11936f4-cov-v1.timing.json",
+   "duration": 4.64,
+   "sha256": "1c9d02bece165657e31257af29476309c5b2859d3b3daf6182612742d354b7a0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "drag a box 70 by 22 by 3 mm,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-81f389d6c8bc",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Option B — OpenSCAD: open name_tag. scad, change name = \"ANNA\", press F6 then export STL.",
+    "hu": "Option B — OpenSCAD: open name_tag. scad, change name = \"ANNA\", press F6 then export STL."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-81f389d6c8bc-cov-v1.mp3",
+   "transcript": "edu/cov-81f389d6c8bc-cov-v1.txt",
+   "timing": "edu/cov-81f389d6c8bc-cov-v1.timing.json",
+   "duration": 11.76,
+   "sha256": "020ff9b117f40a9dd6098850d7dbf0cfcaaa4d60840c296d3374bb7393bd4319",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Option B — OpenSCAD: open name_tag. scad, change name = \"ANNA\", press F6 then export STL."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-48504d8901cd",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Open the STL or 3MF in Bambu Studio.",
+    "hu": "Open the STL or 3MF in Bambu Studio."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-48504d8901cd-cov-v1.mp3",
+   "transcript": "edu/cov-48504d8901cd-cov-v1.txt",
+   "timing": "edu/cov-48504d8901cd-cov-v1.timing.json",
+   "duration": 4.16,
+   "sha256": "2a106f500efb5558e37a402e426dd678f50a4d7ddd762ac861fc4d58eafe05dd",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Open the STL or 3MF in Bambu Studio."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.89"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-7ab8f9841c47",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "I exported my model as something because something STL is different from 3MF because something Bambu Studio told me it will take something minutes and something grams.",
+    "hu": "I exported my model as something because something STL is different from 3MF because something Bambu Studio told me it will take something minutes and something grams."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-7ab8f9841c47-cov-v1.mp3",
+   "transcript": "edu/cov-7ab8f9841c47-cov-v1.txt",
+   "timing": "edu/cov-7ab8f9841c47-cov-v1.timing.json",
+   "duration": 11.28,
+   "sha256": "126c0a29b92c3b9930a9f411a48ca5053f2144f628477878cb1ceb1fbf2ea0b9",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "I exported my model as something because something STL is different from 3MF because something Bambu Studio told me it will take something minutes and something grams."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-88c51ed3749d",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "not Bambu Studio — always check the real numbers in Bambu Studio.",
+    "hu": "not Bambu Studio — always check the real numbers in Bambu Studio."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-88c51ed3749d-cov-v1.mp3",
+   "transcript": "edu/cov-88c51ed3749d-cov-v1.txt",
+   "timing": "edu/cov-88c51ed3749d-cov-v1.timing.json",
+   "duration": 5.31,
+   "sha256": "b881e6cfa279af5a4948c5e59af091b35573e7d53cc21adc5b289f555582a271",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "not Bambu Studio — always check the real numbers in Bambu Studio."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.95"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-adafa5069cb9",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "16 mm for miniatures; 0.",
+    "hu": "16 mm for miniatures; 0."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-adafa5069cb9-cov-v1.mp3",
+   "transcript": "edu/cov-adafa5069cb9-cov-v1.txt",
+   "timing": "edu/cov-adafa5069cb9-cov-v1.timing.json",
+   "duration": 4.16,
+   "sha256": "8f3d76e4bf4f305ea6c503dc29272266457e3773a156b8f506364416a6ea0e36",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "16 mm for miniatures; 0."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.90"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f9292e2df345",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "decoration 2 walls / 10–15%;",
+    "hu": "decoration 2 walls / 10–15%;"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f9292e2df345-cov-v1.mp3",
+   "transcript": "edu/cov-f9292e2df345-cov-v1.txt",
+   "timing": "edu/cov-f9292e2df345-cov-v1.timing.json",
+   "duration": 3.68,
+   "sha256": "e1dcb8759b56b69e8f8bb1b4911744d69114099575242cd9c23e2bc1b636e02f",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "decoration 2 walls / 10–15%;"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-3182262bfeb0",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "12 mm layers because something I didn't use supports because something If I increase the infill,",
+    "hu": "12 mm layers because something I didn't use supports because something If I increase the infill,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-3182262bfeb0-cov-v1.mp3",
+   "transcript": "edu/cov-3182262bfeb0-cov-v1.txt",
+   "timing": "edu/cov-3182262bfeb0-cov-v1.timing.json",
+   "duration": 8.0,
+   "sha256": "68adaece7fc39c0e554c379a6ff0eaf818db2195fa5e0467428265036725bc8f",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "12 mm layers because something I didn't use supports because something If I increase the infill,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c9526e15811a",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "AMS Colour and Estimating Time and Material. Choose a suitable filament, plan an AMS colour print and estimate print time, grams and cost before printing.",
+    "hu": "AMS Colour and Estimating Time and Material. Choose a suitable filament, plan an AMS colour print and estimate print time, grams and cost before printing."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c9526e15811a-cov-v1.mp3",
+   "transcript": "edu/cov-c9526e15811a-cov-v1.txt",
+   "timing": "edu/cov-c9526e15811a-cov-v1.timing.json",
+   "duration": 10.32,
+   "sha256": "46550bfc7751bbaab1b2d2c490378016aeb862e5595b80fe026c53c6d052094a",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "AMS Colour and Estimating Time and Material. Choose a suitable filament, plan an AMS colour print and estimate print time, grams and cost before printing."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-fa0c0122210f",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Bambu Studio shows the time and the grams after slicing.",
+    "hu": "Bambu Studio shows the time and the grams after slicing."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-fa0c0122210f-cov-v1.mp3",
+   "transcript": "edu/cov-fa0c0122210f-cov-v1.txt",
+   "timing": "edu/cov-fa0c0122210f-cov-v1.timing.json",
+   "duration": 4.62,
+   "sha256": "cd3e6c8161573d0c21b50f0c76a150ab503813301a3872128443bf2b8f6ce95d",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Bambu Studio shows the time and the grams after slicing."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.94",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-6b8ba7f82d49",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Multicolour prints add purge waste and time for every colour change; Bambu Studio shows this as flushed filament.",
+    "hu": "Multicolour prints add purge waste and time for every colour change; Bambu Studio shows this as flushed filament."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-6b8ba7f82d49-cov-v1.mp3",
+   "transcript": "edu/cov-6b8ba7f82d49-cov-v1.txt",
+   "timing": "edu/cov-6b8ba7f82d49-cov-v1.timing.json",
+   "duration": 8.88,
+   "sha256": "1986f1fbdb690d60ee5142a4fb1c852215a66f86a28321e603abffc726d16d92",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Multicolour prints add purge waste and time for every colour change; Bambu Studio shows this as flushed filament."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d45b1fe49841",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Paint the name in a second colour (or use the colour change at layer height).",
+    "hu": "Paint the name in a second colour (or use the colour change at layer height)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d45b1fe49841-cov-v1.mp3",
+   "transcript": "edu/cov-d45b1fe49841-cov-v1.txt",
+   "timing": "edu/cov-d45b1fe49841-cov-v1.timing.json",
+   "duration": 5.2,
+   "sha256": "699b6378717d58d8776e5c461d7fb7a6d565345928c9d28813b81cfee612077c",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Paint the name in a second colour (or use the colour change at layer height)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU261",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e4c424a362c0",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Slice and compare grams with the one-colour version.",
+    "hu": "Slice and compare grams with the one-colour version."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e4c424a362c0-cov-v1.mp3",
+   "transcript": "edu/cov-e4c424a362c0-cov-v1.txt",
+   "timing": "edu/cov-e4c424a362c0-cov-v1.timing.json",
+   "duration": 4.0,
+   "sha256": "e2db9d5772e54d2b927e37e5090ea401efaca6e6dffcfc8d5c0f75f093050486",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Slice and compare grams with the one-colour version."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-08b04546227a",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "I chose PETG because something The second colour adds something grams and something minutes.",
+    "hu": "I chose PETG because something The second colour adds something grams and something minutes."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-08b04546227a-cov-v1.mp3",
+   "transcript": "edu/cov-08b04546227a-cov-v1.txt",
+   "timing": "edu/cov-08b04546227a-cov-v1.timing.json",
+   "duration": 6.16,
+   "sha256": "e2a5860cc276377c5e40192cfaffa5a9b8a7c783b28a0e6187f18f778bcdc86e",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "I chose PETG because something The second colour adds something grams and something minutes."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.92"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-14be8cfff0ed",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Power off and unplug the printer before any maintenance (Bambu Lab wiki).",
+    "hu": "Power off and unplug the printer before any maintenance (Bambu Lab wiki)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-14be8cfff0ed-cov-v1.mp3",
+   "transcript": "edu/cov-14be8cfff0ed-cov-v1.txt",
+   "timing": "edu/cov-14be8cfff0ed-cov-v1.timing.json",
+   "duration": 5.6,
+   "sha256": "8ebc8ed7484f8a6d2520988d86a927cfdeba022ec3ecfcd648367c27a745a7bf",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Power off and unplug the printer before any maintenance (Bambu Lab wiki)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-fd82c0c70d49",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Design, print and give a personalised gift, practising measuring,",
+    "hu": "Design, print and give a personalised gift, practising measuring,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-fd82c0c70d49-cov-v1.mp3",
+   "transcript": "edu/cov-fd82c0c70d49-cov-v1.txt",
+   "timing": "edu/cov-fd82c0c70d49-cov-v1.timing.json",
+   "duration": 4.88,
+   "sha256": "ba46dc886b37929188c6027f92b70fa3077dc819bd01ee0471cb994ed4f98d38",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Design, print and give a personalised gift, practising measuring,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.94",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-2f3072533524",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Check size: under 70 mm, thickness 2–4 mm.",
+    "hu": "Check size: under 70 mm, thickness 2–4 mm."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-2f3072533524-cov-v1.mp3",
+   "transcript": "edu/cov-2f3072533524-cov-v1.txt",
+   "timing": "edu/cov-2f3072533524-cov-v1.timing.json",
+   "duration": 4.72,
+   "sha256": "85dbd6c88b95ec257fdcc5e089cb31058d1f26accbf811ad7378f9b2b3dccbc9",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Check size: under 70 mm, thickness 2–4 mm."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_1.00"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d82a3558c53b",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Session 3 — Printing and English (60 min).",
+    "hu": "Session 3 — Printing and English (60 min)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d82a3558c53b-cov-v1.mp3",
+   "transcript": "edu/cov-d82a3558c53b-cov-v1.txt",
+   "timing": "edu/cov-d82a3558c53b-cov-v1.timing.json",
+   "duration": 3.2,
+   "sha256": "68b19ded8a875f2f279152e320b3936fbee1ed794356a610b3adf336df5443f2",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Session 3 — Printing and English (60 min)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.92"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-fde2ff10d2b4",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Session 4 — Finish, present and give (60 min).",
+    "hu": "Session 4 — Finish, present and give (60 min)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-fde2ff10d2b4-cov-v1.mp3",
+   "transcript": "edu/cov-fde2ff10d2b4-cov-v1.txt",
+   "timing": "edu/cov-fde2ff10d2b4-cov-v1.timing.json",
+   "duration": 4.48,
+   "sha256": "93dabfe630c63275b5cf11141d0e4c51bb993502ac55bde98d961de5f7492fcb",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Session 4 — Finish, present and give (60 min)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d83e45798cd2",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "The planner packs them onto plates and shows the total time and grams.",
+    "hu": "The planner packs them onto plates and shows the total time and grams."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d83e45798cd2-cov-v1.mp3",
+   "transcript": "edu/cov-d83e45798cd2-cov-v1.txt",
+   "timing": "edu/cov-d83e45798cd2-cov-v1.timing.json",
+   "duration": 5.26,
+   "sha256": "dd970eac1abd68976361ff4473234b24f50be087ff4da03818db2d132f477d22",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "The planner packs them onto plates and shows the total time and grams."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-f72303e8dc7d",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Prompts and Checking: Using AI Wisely.",
+    "hu": "Prompts and Checking: Using AI Wisely."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-f72303e8dc7d-cov-v1.mp3",
+   "transcript": "edu/cov-f72303e8dc7d-cov-v1.txt",
+   "timing": "edu/cov-f72303e8dc7d-cov-v1.timing.json",
+   "duration": 3.47,
+   "sha256": "decd63ba9ad5468b916a3f40684f8a1558edb75d6104367f9b1e3de0d25893d7",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Prompts and Checking: Using AI Wisely."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-b9c08ade6698",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "| B1: Write a prompt with role, task, format; check 2 facts.",
+    "hu": "| B1: Write a prompt with role, task, format; check 2 facts."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-b9c08ade6698-cov-v1.mp3",
+   "transcript": "edu/cov-b9c08ade6698-cov-v1.txt",
+   "timing": "edu/cov-b9c08ade6698-cov-v1.timing.json",
+   "duration": 4.88,
+   "sha256": "4b3d04fdb75b3d94eba8c710d4c5fc44aba987bdf6c7bd4c0c298e5fd43a2e10",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "| B1: Write a prompt with role, task, format; check 2 facts."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.96"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-d4608c7b93ff",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "| A2: Write a prompt with 3 details and a credit sentence. | B1: Explain the message and the credit choices to a partner.",
+    "hu": "| A2: Write a prompt with 3 details and a credit sentence. | B1: Explain the message and the credit choices to a partner."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-d4608c7b93ff-cov-v1.mp3",
+   "transcript": "edu/cov-d4608c7b93ff-cov-v1.txt",
+   "timing": "edu/cov-d4608c7b93ff-cov-v1.timing.json",
+   "duration": 10.32,
+   "sha256": "5bd0d14085d52bd2a18c5cbb4573e14ebcae315e43f7ce350b60955fe0d7d262",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "| A2: Write a prompt with 3 details and a credit sentence. | B1: Explain the message and the credit choices to a partner."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.91",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-9e8c9d3f5690",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "A1: Describe an object with 4 words: size,",
+    "hu": "A1: Describe an object with 4 words: size,"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-9e8c9d3f5690-cov-v1.mp3",
+   "transcript": "edu/cov-9e8c9d3f5690-cov-v1.txt",
+   "timing": "edu/cov-9e8c9d3f5690-cov-v1.timing.json",
+   "duration": 4.72,
+   "sha256": "540aa7370dc422d15e2c95cee8b034d8319ec7c2ed141255734ba26f6952c3e3",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "A1: Describe an object with 4 words: size,"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.94"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-cc03d5258806",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Explain why triangles make structures strong, predict which truss carries more weight, and test a printed or paper model.",
+    "hu": "Explain why triangles make structures strong, predict which truss carries more weight, and test a printed or paper model."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-cc03d5258806-cov-v1.mp3",
+   "transcript": "edu/cov-cc03d5258806-cov-v1.txt",
+   "timing": "edu/cov-cc03d5258806-cov-v1.timing.json",
+   "duration": 8.56,
+   "sha256": "86d7042f719f39bd2b7254836a52dd3d28994c16511f1f4fb593c22a2fee898f",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Explain why triangles make structures strong, predict which truss carries more weight, and test a printed or paper model."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.99",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-fef8de6d46d3",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "| A2: Write 4 steps:",
+    "hu": "| A2: Write 4 steps:"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-fef8de6d46d3-cov-v1.mp3",
+   "transcript": "edu/cov-fef8de6d46d3-cov-v1.txt",
+   "timing": "edu/cov-fef8de6d46d3-cov-v1.timing.json",
+   "duration": 2.32,
+   "sha256": "e25e58180925a0ed36fc0324059fdb07dcaeab119463d33dbd6fcb7c55f19079",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "| A2: Write 4 steps:"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.83"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-c7884beb2419",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "' | A2: Write 8 items with a/an and 'I need / I have'.",
+    "hu": "' | A2: Write 8 items with a/an and 'I need / I have'."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-c7884beb2419-cov-v1.mp3",
+   "transcript": "edu/cov-c7884beb2419-cov-v1.txt",
+   "timing": "edu/cov-c7884beb2419-cov-v1.timing.json",
+   "duration": 7.26,
+   "sha256": "2afa6dead6f0c26b2c9f37932f05ffdca1dd45bd6d844e5a43d073648174dfd3",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "' | A2: Write 8 items with a/an and 'I need / I have'."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.78"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-8fb9b6757649",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Calculate cost per item: total cost ÷ number of items. Calculate profit = price − cost per item.",
+    "hu": "Calculate cost per item: total cost ÷ number of items. Calculate profit = price − cost per item."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-8fb9b6757649-cov-v1.mp3",
+   "transcript": "edu/cov-8fb9b6757649-cov-v1.txt",
+   "timing": "edu/cov-8fb9b6757649-cov-v1.timing.json",
+   "duration": 10.88,
+   "sha256": "2a37ad213287ba49c4e6eff3556bee1fa8eadbbc3f35eb4252f6766ee806600e",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Calculate cost per item: total cost ÷ number of items. Calculate profit = price − cost per item."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.84"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-41c670395a57",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "| B1: Write a week plan with needs vs wants and because.",
+    "hu": "| B1: Write a week plan with needs vs wants and because."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-41c670395a57-cov-v1.mp3",
+   "transcript": "edu/cov-41c670395a57-cov-v1.txt",
+   "timing": "edu/cov-41c670395a57-cov-v1.timing.json",
+   "duration": 4.08,
+   "sha256": "f2608a01f372de4b4e60778e11e8db2f4461886a27df87d213a9b46e795eded1",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "| B1: Write a week plan with needs vs wants and because."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.91"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-2ca89cdb34b7",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "| A2: Fill a 3-row table and say the result.",
+    "hu": "| A2: Fill a 3-row table and say the result."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-2ca89cdb34b7-cov-v1.mp3",
+   "transcript": "edu/cov-2ca89cdb34b7-cov-v1.txt",
+   "timing": "edu/cov-2ca89cdb34b7-cov-v1.timing.json",
+   "duration": 4.32,
+   "sha256": "0aeba4bdfa8a93ad1d4de7a804baf566d7456c6e8eb1dd0f9e830a7443437279",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "| A2: Fill a 3-row table and say the result."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.95"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-03e76fc5f6f5",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Measure length and time with the correct unit, convert centimetres and metres, and present results in a table and a simple graph.",
+    "hu": "Measure length and time with the correct unit, convert centimetres and metres, and present results in a table and a simple graph."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-03e76fc5f6f5-cov-v1.mp3",
+   "transcript": "edu/cov-03e76fc5f6f5-cov-v1.txt",
+   "timing": "edu/cov-03e76fc5f6f5-cov-v1.timing.json",
+   "duration": 8.47,
+   "sha256": "9c4eb4c747397943498d5d9da135ff367efb1b163445b447456c03b8cf777905",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Measure length and time with the correct unit, convert centimetres and metres, and present results in a table and a simple graph."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.98"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-35b46c683328",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Convert one length to metres (100 cm = 1 m).",
+    "hu": "Convert one length to metres (100 cm = 1 m)."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-35b46c683328-cov-v1.mp3",
+   "transcript": "edu/cov-35b46c683328-cov-v1.txt",
+   "timing": "edu/cov-35b46c683328-cov-v1.timing.json",
+   "duration": 4.0,
+   "sha256": "3893b18fe1d9a59286fb40233dd5149353879f53c084289b25160f3c576d3a41",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Convert one length to metres (100 cm = 1 m)."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.95"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-e683689ffff8",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "' | A2: Fill a 3-row table with units and one conversion. | B1: Draw a labelled bar graph and write a 3-sentence comment.",
+    "hu": "' | A2: Fill a 3-row table with units and one conversion. | B1: Draw a labelled bar graph and write a 3-sentence comment."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-e683689ffff8-cov-v1.mp3",
+   "transcript": "edu/cov-e683689ffff8-cov-v1.txt",
+   "timing": "edu/cov-e683689ffff8-cov-v1.timing.json",
+   "duration": 10.88,
+   "sha256": "daf13bf14e655ea5283cefe622b03c343d7771fa6ba1d1e6426ccaa5cd34e0ba",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "' | A2: Fill a 3-row table with units and one conversion. | B1: Draw a labelled bar graph and write a 3-sentence comment."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.91"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-7969969b35c2",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "A1: 5 words and a picture: 'The hero.",
+    "hu": "A1: 5 words and a picture: 'The hero."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-7969969b35c2-cov-v1.mp3",
+   "transcript": "edu/cov-7969969b35c2-cov-v1.txt",
+   "timing": "edu/cov-7969969b35c2-cov-v1.timing.json",
+   "duration": 4.0,
+   "sha256": "6874fc2814d46b23c32809b8be11986effb5cecf9a0ea19d80b98c04a0832d74",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "A1: 5 words and a picture: 'The hero."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.89",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-252ea7bfd4b1",
+   "category": "vocabulary",
+   "kind": "phrase",
+   "menu": false,
+   "title": {
+    "en": "Write a polished short story with narrative voice and theme.",
+    "hu": "Write a polished short story with narrative voice and theme."
+   },
+   "lang": "en-US",
+   "src": "edu/cov-252ea7bfd4b1-cov-v1.mp3",
+   "transcript": "edu/cov-252ea7bfd4b1-cov-v1.txt",
+   "timing": "edu/cov-252ea7bfd4b1-cov-v1.timing.json",
+   "duration": 3.76,
+   "sha256": "9244856d04ae56a56c406d2838e7ee0750b963d82eb2804d8e6828ff5423d8b0",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "Write a polished short story with narrative voice and theme."
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.97"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-16795633e2c1",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "sh",
+    "hu": "sh"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-16795633e2c1-cov-v1.mp3",
+   "transcript": "edu/cov-16795633e2c1-cov-v1.txt",
+   "timing": "edu/cov-16795633e2c1-cov-v1.timing.json",
+   "duration": 0.96,
+   "sha256": "9cf76e9f200f87302dcbbc32253e22a3ec079d448cacd973658cdc4025e4af5a",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "sh"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_exact",
+    "acoustic_onset_flag"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-482bd64c6c9f",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "ch",
+    "hu": "ch"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-482bd64c6c9f-cov-v1.mp3",
+   "transcript": "edu/cov-482bd64c6c9f-cov-v1.txt",
+   "timing": "edu/cov-482bd64c6c9f-cov-v1.timing.json",
+   "duration": 0.54,
+   "sha256": "d71adbfeec003b3650b755e6fe65867a553ba8a1c1a8ab3e8ddef02a9578c5cf",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "ch"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "single_word_asr_unverified"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-fa6af6e97d01",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "th",
+    "hu": "th"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-fa6af6e97d01-cov-v1.mp3",
+   "transcript": "edu/cov-fa6af6e97d01-cov-v1.txt",
+   "timing": "edu/cov-fa6af6e97d01-cov-v1.timing.json",
+   "duration": 1.03,
+   "sha256": "2560dca18b74408ad85d12cc1d9e0bb092f56ce9ee2bf2c2eae2cde9bbcf0a31",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "th"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "single_word_asr_unverified"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
+  },
+  {
+   "id": "cov-1f444844b1ca",
+   "category": "vocabulary",
+   "kind": "word",
+   "menu": false,
+   "title": {
+    "en": "ee",
+    "hu": "ee"
+   },
+   "lang": "en-US",
+   "src": "edu/cov-1f444844b1ca-cov-v1.mp3",
+   "transcript": "edu/cov-1f444844b1ca-cov-v1.txt",
+   "timing": "edu/cov-1f444844b1ca-cov-v1.timing.json",
+   "duration": 0.97,
+   "sha256": "99917219246f6b6f67f7831cfba9b7bad48b94652cdffeaf258252a16060c530",
+   "voice": "Voice A (Chrisler Voice V2, frozen)",
+   "status": "approved",
+   "approval": "Chris 2026-12-05: full-coverage; minor onset/naturalness artifacts accepted for now",
+   "targets": [
+    {
+     "type": "word",
+     "key": "ee"
+    }
+   ],
+   "routes": [],
+   "flags": [
+    "lenient_carrier_boundary",
+    "segment_asr_similarity_0.67"
+   ],
+   "edu": true,
+   "source": "Codex bulk coverage covU262",
+   "fallback": "existing playback"
   }
  ],
  "kinds": [
@@ -81955,5 +86259,5 @@
  },
  "targets_doc": "targets: [{type:'word'|'grammar'|'assessment-item'|'lesson'|'topic', key:'<canonical id or exact text>'}]. Angolon.voice.find({type,key}) returns the matching track; none is a normal answer (the page then stays silent, never speaks with another voice).",
  "edu_package": "Codex Onset Review final-v2 (overlay sha fae5913...)",
- "edu_bulk_package": "Claude coverage run (Voice A frozen profile), 209 batches"
+ "edu_bulk_package": "Claude coverage run (Voice A frozen profile), 300 batches"
 }

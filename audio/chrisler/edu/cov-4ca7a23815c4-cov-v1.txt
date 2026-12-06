@@ -1,0 +1,1 @@
+1 mm with a caliper, record measurements correctly and understand why tolerance matters for 3D printing.

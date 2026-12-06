@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.28,
+      "t1": 7.6,
+      "text": "JOURNEY is the act of travelling from one place to another, especially a long one (The journey took six hours)."
+    }
+  ]
+}

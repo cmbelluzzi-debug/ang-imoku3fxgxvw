@@ -1,0 +1,1 @@
+Calculate cost per item: total cost ÷ number of items. Calculate profit = price − cost per item.

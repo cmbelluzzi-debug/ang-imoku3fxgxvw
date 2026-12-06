@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.49,
+      "t1": 11.28,
+      "text": "I exported my model as something because something STL is different from 3MF because something Bambu Studio told me it will take something minutes and something grams."
+    }
+  ]
+}

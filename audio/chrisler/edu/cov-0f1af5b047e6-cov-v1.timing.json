@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.21,
+      "t1": 4.88,
+      "text": "Count how many turns it takes for the nut to travel 4 mm (one pitch)."
+    }
+  ]
+}

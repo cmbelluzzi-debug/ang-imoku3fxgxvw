@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.08,
+      "t1": 9.26,
+      "text": "Use GET for receiving something (a grade, a present, a message) and, in everyday English, for changes: get tired, get better, get married."
+    }
+  ]
+}

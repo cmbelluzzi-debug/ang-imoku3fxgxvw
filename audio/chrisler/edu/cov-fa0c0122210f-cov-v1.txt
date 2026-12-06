@@ -1,0 +1,1 @@
+Bambu Studio shows the time and the grams after slicing.

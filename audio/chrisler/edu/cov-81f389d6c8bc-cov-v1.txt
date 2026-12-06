@@ -1,0 +1,1 @@
+Option B — OpenSCAD: open name_tag. scad, change name = "ANNA", press F6 then export STL.

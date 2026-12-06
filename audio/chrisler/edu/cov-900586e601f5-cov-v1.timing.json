@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.15,
+      "t1": 3.76,
+      "text": "Shift through the gears and say the gear ratio aloud."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.24,
+      "t1": 4.08,
+      "text": "| B1: Write a week plan with needs vs wants and because."
+    }
+  ]
+}

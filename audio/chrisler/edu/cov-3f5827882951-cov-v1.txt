@@ -1,0 +1,1 @@
+3MF stores the shape and can also store colours,

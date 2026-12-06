@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.25,
+      "t1": 8.88,
+      "text": "Use the present perfect (have/has + past participle) for life experience (I have been to London),"
+    }
+  ]
+}

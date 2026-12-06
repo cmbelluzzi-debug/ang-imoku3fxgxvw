@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.37,
+      "t1": 8.48,
+      "text": "Hoofkoff turned against the Light, and his shadow spreads. Beni, the Chrisler's son, travels with his robot Titan."
+    }
+  ]
+}

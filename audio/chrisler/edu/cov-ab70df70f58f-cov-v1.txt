@@ -1,0 +1,1 @@
+A textured model has an image wrapped on it for colour.

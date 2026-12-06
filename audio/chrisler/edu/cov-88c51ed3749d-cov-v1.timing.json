@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.22,
+      "t1": 5.31,
+      "text": "not Bambu Studio — always check the real numbers in Bambu Studio."
+    }
+  ]
+}

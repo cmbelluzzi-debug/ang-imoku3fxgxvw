@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.2,
+      "t1": 8.0,
+      "text": "BECOME is more formal and is used for changes of identity or role: become a doctor, become famous."
+    }
+  ]
+}

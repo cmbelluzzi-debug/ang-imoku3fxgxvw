@@ -1,0 +1,1 @@
+use normal statement word order (subject + verb), with no do/does/did: Do you know where the station is?

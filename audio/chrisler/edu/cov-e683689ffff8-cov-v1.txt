@@ -1,0 +1,1 @@
+' | A2: Fill a 3-row table with units and one conversion. | B1: Draw a labelled bar graph and write a 3-sentence comment.

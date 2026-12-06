@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "measured onset, canonical full prompt",
+  "cues": [
+    {
+      "t0": 0.27,
+      "t1": 9.79,
+      "text": "TAKE means moving something away, to another place (Take an umbrella when you go out). Think: bring = here, take = there."
+    }
+  ]
+}
